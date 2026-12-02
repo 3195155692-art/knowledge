@@ -10,7 +10,7 @@ SuSiE（**S**Um of **S**ingle **E**ffects）是一种用于遗传精细定位的
 
 ### 原理：Sum of Single Effects 模型与 IBSS 算法
 
-SuSiE的统计基础是**“单效应之和”模型**。它将回归系数向量 $\boldsymbol{\beta}$ 写成 $L$ 个“单效应”向量之和：
+SuSiE的统计基础是**单效应之和模型**。它将回归系数向量 $\boldsymbol{\beta}$ 写成 $L$ 个“单效应”向量之和：
 
 $$
 \boldsymbol{\beta} = \sum_{l=1}^{L} \boldsymbol{\beta}_l
