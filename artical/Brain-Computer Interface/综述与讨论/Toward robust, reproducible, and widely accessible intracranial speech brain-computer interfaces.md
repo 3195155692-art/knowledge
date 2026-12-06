@@ -1,16 +1,12 @@
-
 ---
 tags:
+  - 脑机接口
   - Artificial-Intelligence-Review
-  - 颅内语音脑机接口
+  - 语音脑机接口
   - 语言神经假体
-  - 叙述性综述
-  - 皮层脑电
-  - 立体定向脑电
-  - 微电极阵列
   - 跨被试泛化
   - 临床转化
-  - 评估框架
+  - 叙述性综述
 年份: 2026
 作者: [Dongyi He, Wai Ting Siok, Nizhuan Wang]
 摘要: >-

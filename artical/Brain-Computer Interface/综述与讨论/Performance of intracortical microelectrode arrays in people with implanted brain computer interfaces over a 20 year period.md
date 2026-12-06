@@ -1,14 +1,11 @@
 ---
 tags:
-  - Nature-Medicine
   - 脑机接口
+  - Nature-Medicine
   - Utah微电极阵列
   - 长期植入稳定性
   - 运动意图解码
-  - 离线线性解码
   - 解码信噪比
-  - 瘫痪
-  - 人体临床试验
   - 临床转化
 年份: 2026
 作者: [Nick V. Hahn, Elias Stein, BrainGate Consortium, John P. Donoghue, John D. Simeral, Leigh R. Hochberg, Francis R. Willett]
