@@ -1,0 +1,504 @@
+{
+  "project": "失语症全病因流行病学与疾病负担/2026-12-17_失语症全病因流行病学与疾病负担_6",
+  "generatedAt": "2026-12-17T21:49:16+08:00",
+  "tool": "lky-search v1.0.0",
+  "kind": "search",
+  "query": "(\"primary progressive aphasia\"[Title/Abstract]) AND (prevalence[Title/Abstract] OR incidence[Title/Abstract] OR epidemiology[Title/Abstract])",
+  "sources": [
+    "pubmed"
+  ],
+  "sort": "relevance",
+  "filters": {
+    "year_from": 1990,
+    "year_to": null
+  },
+  "outputLayout": {
+    "notes": "*.md",
+    "pdfs": "PDFs/",
+    "data": "results.{csv,ris,bib,json}"
+  },
+  "fullTextPolicy": "本技能只判定 OA；付费与 CNKI 全文由 nature-downloader 获取",
+  "summary": {
+    "total": 25,
+    "with_doi": 25,
+    "open_access": 0
+  },
+  "errors": [],
+  "results": [
+    {
+      "index": 1,
+      "title": "Incidence and Prevalence of Frontotemporal Dementia: A Systematic Review and Meta-Analysis.",
+      "authors": "Daniele Urso; Stefano Giannoni-Luza; Carol Brayne; Nicolas Ray; Giancarlo Logroscino",
+      "journal": "JAMA Neurol",
+      "year": 2025,
+      "doi": "10.1001/jamaneurol.2025.3307",
+      "pmid": "40920400",
+      "pmcid": "PMC12418226",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40920400/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 2,
+      "title": "Parkinsonism in frontotemporal dementias.",
+      "authors": "James B Rowe",
+      "journal": "Int Rev Neurobiol",
+      "year": 2019,
+      "doi": "10.1016/bs.irn.2019.10.012",
+      "pmid": "31779815",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31779815/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 3,
+      "title": "Echolalia in patients with primary progressive aphasia.",
+      "authors": "Shoko Ota; Shigenori Kanno; Ayumi Morita; Wataru Narita; Nobuko Kawakami; Kazuo Kakinuma; Yumiko Saito; Erena Kobayashi; Toru Baba; Osamu Iizuka; Yoshiyuki Nishio; Minoru Matsuda; Hayato Odagiri; Keiko Endo; Kentaro Takanami; Etsuro Mori; Kyoko Suzuki",
+      "journal": "Eur J Neurol",
+      "year": 2021,
+      "doi": "10.1111/ene.14673",
+      "pmid": "33305428",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33305428/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 4,
+      "title": "Cognitive Phenotyping and Interpretation of Alzheimer Blood Biomarkers.",
+      "authors": "Vincent Bouteloup; Nicolas Villain; Jean Sebastien Vidal; Fernando Gonzalez-Ortiz; Idil Yuksekel; Cristiano Santos; Susanna Schraen-Maschken; Isabelle Pellegrin; Sylvain Lehmann; Kaj Blennow; Geneviève Chêne; Olivier Hanon; Carole Dufouil; Vincent Planche; MEMENTO and the BALTAZAR Study Groups",
+      "journal": "JAMA Neurol",
+      "year": 2025,
+      "doi": "10.1001/jamaneurol.2025.0142",
+      "pmid": "40181683",
+      "pmcid": "PMC11971688",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40181683/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 5,
+      "title": "Phonological Errors in Posterior Cortical Atrophy.",
+      "authors": "Katerina A Tetzloff; Joseph R Duffy; Edythe A Strand; Mary M Machulda; Christopher G Schwarz; Matthew L Senjem; Clifford R Jack; Keith A Josephs; Jennifer L Whitwell",
+      "journal": "Dement Geriatr Cogn Disord",
+      "year": 2021,
+      "doi": "10.1159/000516481",
+      "pmid": "34274933",
+      "pmcid": "PMC8376759",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34274933/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 6,
+      "title": "Inappropriate trusting behaviour in dementia.",
+      "authors": "Anthipa Chokesuwattanaskul; Dexter Penn; Claudia Albero; Jeremy C S Johnson; Elia Benhamou; Lucy L Russell; Chris J D Hardy; Charles R Marshall; Jonathan D Rohrer; Jason D Warren",
+      "journal": "Front Neurol",
+      "year": 2024,
+      "doi": "10.3389/fneur.2024.1433135",
+      "pmid": "39309264",
+      "pmcid": "PMC11414237",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39309264/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 7,
+      "title": "The language profile of progressive supranuclear palsy.",
+      "authors": "Eleonora Catricalà; Veronica Boschi; Sofia Cuoco; Francesco Galiano; Marina Picillo; Elena Gobbi; Antonio Miozzo; Cristiano Chesi; Valentina Esposito; Gabriella Santangelo; Maria Teresa Pellecchia; Virginia M Borsa; Paolo Barone; Peter Garrard; Sandro Iannaccone; Stefano F Cappa",
+      "journal": "Cortex",
+      "year": 2019,
+      "doi": "10.1016/j.cortex.2019.02.013",
+      "pmid": "30884283",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30884283/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 8,
+      "title": "[Aphasia in elderly patients].",
+      "authors": "Olivier Moreaud; Danielle David; Marie-Pierre Brutti-Mairesse; Matthieu Debray; Armelle Mémin",
+      "journal": "Psychol Neuropsychiatr Vieil",
+      "year": 2010,
+      "doi": "10.1684/pnv.2009.0185",
+      "pmid": "20215098",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20215098/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 9,
+      "title": "[Speech and Language Disorders in the Elderly].",
+      "authors": "Arno Olthoff",
+      "journal": "Laryngorhinootologie",
+      "year": 2018,
+      "doi": "10.1055/a-0652-7074",
+      "pmid": "30536283",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30536283/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 10,
+      "title": "Frontotemporal lobar degeneration: current perspectives.",
+      "authors": "Lina Riedl; Ian R Mackenzie; Hans Förstl; Alexander Kurz; Janine Diehl-Schmid",
+      "journal": "Neuropsychiatr Dis Treat",
+      "year": 2014,
+      "doi": "10.2147/ndt.s38706",
+      "pmid": "24600223",
+      "pmcid": "PMC3928059",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24600223/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 11,
+      "title": "Detecting frontotemporal dementia syndromes using MRI biomarkers.",
+      "authors": "Marie Bruun; Juha Koikkalainen; Hanneke F M Rhodius-Meester; Marta Baroni; Le Gjerum; Mark van Gils; Hilkka Soininen; Anne M Remes; Päivi Hartikainen; Gunhild Waldemar; Patrizia Mecocci; Frederik Barkhof; Yolande Pijnenburg; Wiesje M van der Flier; Steen G Hasselbalch; Jyrki Lötjönen; Kristian S Frederiksen",
+      "journal": "Neuroimage Clin",
+      "year": 2019,
+      "doi": "10.1016/j.nicl.2019.101711",
+      "pmid": "30743135",
+      "pmcid": "PMC6369219",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30743135/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 12,
+      "title": "The underacknowledged PPA-ALS: A unique clinicopathologic subtype with strong heritability.",
+      "authors": "Rachel H Tan; Boris Guennewig; Carol Dobson-Stone; John B J Kwok; Jillian J Kril; Matthew C Kiernan; John R Hodges; Olivier Piguet; Glenda M Halliday",
+      "journal": "Neurology",
+      "year": 2019,
+      "doi": "10.1212/wnl.0000000000007146",
+      "pmid": "30770429",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30770429/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 13,
+      "title": "Semantic variant primary progressive aphasia with ANXA11 p.D40G.",
+      "authors": "Sun Min Lee; Soo Jin Yoon; Kyung Won Park; Ahro Kim; Hee Jin Kim; Na-Yeon Jung; Hyemin Jang; William W Seeley; Young-Eun Kim; So Young Moon; Eun-Joo Kim; Longitudinal study of Early onset dementia And Family members (LEAF) investigators",
+      "journal": "Alzheimers Dement",
+      "year": 2025,
+      "doi": "10.1002/alz.14566",
+      "pmid": "40042459",
+      "pmcid": "PMC11881632",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40042459/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 14,
+      "title": "18F-FDG PET Imaging in Neurodegenerative Dementing Disorders: Insights into Subtype Classification, Emerging Disease Categories, and Mixed Dementia with Copathologies.",
+      "authors": "Satoshi Minoshima; Donna Cross; Tanyaluck Thientunyakit; Norman L Foster; Alexander Drzezga",
+      "journal": "J Nucl Med",
+      "year": 2022,
+      "doi": "10.2967/jnumed.121.263194",
+      "pmid": "35649653",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35649653/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 15,
+      "title": "Utility of testing for apraxia and associated features in dementia.",
+      "authors": "Samrah Ahmed; Ian Baker; Sian Thompson; Masud Husain; Christopher R Butler",
+      "journal": "J Neurol Neurosurg Psychiatry",
+      "year": 2016,
+      "doi": "10.1136/jnnp-2015-312945",
+      "pmid": "27251676",
+      "pmcid": "PMC5099316",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27251676/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 16,
+      "title": "Dysgraphia Phenotypes in Native Chinese Speakers With Primary Progressive Aphasia.",
+      "authors": "Boon Lead Tee; Li Ying Lorinda Kwan-Chen; Ta-Fu Chen; Connie T Y Yan; Joshua Tsoh; Andrew Lung-Tat Chan; Adrian Wong; Raymond Y Lo; Chien Long Lu; Pei-Ning Wang; YiChen Lee; Fanpei G Yang; Giovanni Battistella; Isabel Elaine Allen; Nina F Dronkers; Bruce L Miller; Maria Luisa Gorno-Tempini",
+      "journal": "Neurology",
+      "year": 2022,
+      "doi": "10.1212/wnl.0000000000200350",
+      "pmid": "35410909",
+      "pmcid": "PMC9162166",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35410909/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 17,
+      "title": "GBA-associated parkinsonism and dementia: beyond α-synucleinopathies?",
+      "authors": "A Pilotto; C Schulte; A K Hauser; S Biskup; M Munz; K Brockmann; E Schaeffer; M Synofzik; W Maetzler; U Suenkel; K Srulijes; T Gasser; D Berg",
+      "journal": "Eur J Neurol",
+      "year": 2016,
+      "doi": "10.1111/ene.12894",
+      "pmid": "26549049",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26549049/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 18,
+      "title": "Clinical characteristics of Japanese patients with corticobasal degeneration.",
+      "authors": "Daisuke Tahara; Nao Tahara; Akio Akagi; Yuichi Riku; Jun Sone; Hiroaki Miyahara; Atsushi Nagai; Mari Yoshida; Yasushi Iwasaki",
+      "journal": "J Neurol Sci",
+      "year": 2024,
+      "doi": "10.1016/j.jns.2024.123212",
+      "pmid": "39243604",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39243604/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 19,
+      "title": "Neuropsychiatric Symptoms in Frontotemporal Dementia: More Than Just Noise?",
+      "authors": "Daniele Altomare; Jasmine Rivolta; Ilenia Libri; Irene Mattioli; Valentina Cantoni; Alessandro Padovani; Barbara Borroni",
+      "journal": "J Alzheimers Dis",
+      "year": 2024,
+      "doi": "10.3233/jad-231256",
+      "pmid": "38363612",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38363612/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 20,
+      "title": "The applause sign in frontotemporal lobar degeneration and related conditions.",
+      "authors": "Sonja Schönecker; Franz Hell; Kai Bötzel; Elisabeth Wlasich; Nibal Ackl; Christine Süßmair; German FTLD Consortium; Markus Otto; Sarah Anderl-Straub; Albert Ludolph; Jan Kassubek; Hans-Jürgen Huppertz; Janine Diehl-Schmid; Lina Riedl; Carola Roßmeier; Klaus Fassbender; Epameinondas Lyros; Johannes Kornhuber; Timo Jan Oberstein; Klaus Fliessbach; Anja Schneider; Matthias L Schroeter; Johannes Prudlo; Martin Lauer; Holger Jahn; Johannes Levin; Adrian Danek",
+      "journal": "J Neurol",
+      "year": 2019,
+      "doi": "10.1007/s00415-018-9134-y",
+      "pmid": "30506397",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30506397/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 21,
+      "title": "Neuropsychiatric symptoms in primary progressive aphasia and apraxia of speech.",
+      "authors": "Tarun D Singh; Joseph R Duffy; Edythe A Strand; Mary M Machulda; Jennifer L Whitwell; Keith A Josephs",
+      "journal": "Dement Geriatr Cogn Disord",
+      "year": 2015,
+      "doi": "10.1159/000369062",
+      "pmid": "25613190",
+      "pmcid": "PMC4464666",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25613190/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 22,
+      "title": "Memory Resilience in Alzheimer Disease With Primary Progressive Aphasia.",
+      "authors": "M-Marsel Mesulam; Christina Coventry; Alan Kuang; Eileen H Bigio; Qinwen Mao; Margaret E Flanagan; Tamar Gefen; Jaiashre Sridhar; Changiz Geula; Hui Zhang; Sandra Weintraub; Emily J Rogalski",
+      "journal": "Neurology",
+      "year": 2021,
+      "doi": "10.1212/wnl.0000000000011397",
+      "pmid": "33441454",
+      "pmcid": "PMC8105903",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33441454/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 23,
+      "title": "Single-word comprehension deficits in the nonfluent variant of primary progressive aphasia.",
+      "authors": "Jolien Schaeverbeke; Silvy Gabel; Karen Meersmans; Rose Bruffaerts; Antonietta Gabriella Liuzzi; Charlotte Evenepoel; Eva Dries; Karen Van Bouwel; Anne Sieben; Yolande Pijnenburg; Ronald Peeters; Guy Bormans; Koen Van Laere; Michel Koole; Patrick Dupont; Rik Vandenberghe",
+      "journal": "Alzheimers Res Ther",
+      "year": 2018,
+      "doi": "10.1186/s13195-018-0393-8",
+      "pmid": "30021613",
+      "pmcid": "PMC6052568",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30021613/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 24,
+      "title": "Cerebrospinal fluid biomarkers and cerebral atrophy in distinct clinical variants of probable Alzheimer's disease.",
+      "authors": "Rik Ossenkoppele; Niklas Mattsson; Charlotte E Teunissen; Frederik Barkhof; Yolande Pijnenburg; Philip Scheltens; Wiesje M van der Flier; Gil D Rabinovici",
+      "journal": "Neurobiol Aging",
+      "year": 2015,
+      "doi": "10.1016/j.neurobiolaging.2015.04.011",
+      "pmid": "25990306",
+      "pmcid": "PMC4465267",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25990306/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 25,
+      "title": "The course of primary progressive aphasia diagnosis: a cross-sectional study.",
+      "authors": "A Mouton; A Plonka; R Fabre; T M Tran; P Robert; J Macoir; V Manera; A Gros",
+      "journal": "Alzheimers Res Ther",
+      "year": 2022,
+      "doi": "10.1186/s13195-022-01007-6",
+      "pmid": "35538502",
+      "pmcid": "PMC9092839",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35538502/",
+      "file": null,
+      "note": null
+    }
+  ]
+}

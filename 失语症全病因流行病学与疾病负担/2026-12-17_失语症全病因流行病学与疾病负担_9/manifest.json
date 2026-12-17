@@ -1,0 +1,352 @@
+{
+  "project": "失语症全病因流行病学与疾病负担/2026-12-17_失语症全病因流行病学与疾病负担_9",
+  "generatedAt": "2026-12-17T21:49:25+08:00",
+  "tool": "lky-search v1.0.0",
+  "kind": "search",
+  "query": "(\"global burden\"[Title/Abstract] OR \"disease burden\"[Title/Abstract] OR DALY[Title/Abstract]) AND (aphasia[Title/Abstract])",
+  "sources": [
+    "pubmed"
+  ],
+  "sort": "relevance",
+  "filters": {
+    "year_from": 1990,
+    "year_to": null
+  },
+  "outputLayout": {
+    "notes": "*.md",
+    "pdfs": "PDFs/",
+    "data": "results.{csv,ris,bib,json}"
+  },
+  "fullTextPolicy": "本技能只判定 OA；付费与 CNKI 全文由 nature-downloader 获取",
+  "summary": {
+    "total": 17,
+    "with_doi": 17,
+    "open_access": 0
+  },
+  "errors": [],
+  "results": [
+    {
+      "index": 1,
+      "title": "Incidence and Prevalence of Frontotemporal Dementia: A Systematic Review and Meta-Analysis.",
+      "authors": "Daniele Urso; Stefano Giannoni-Luza; Carol Brayne; Nicolas Ray; Giancarlo Logroscino",
+      "journal": "JAMA Neurol",
+      "year": 2025,
+      "doi": "10.1001/jamaneurol.2025.3307",
+      "pmid": "40920400",
+      "pmcid": "PMC12418226",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40920400/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 2,
+      "title": "Assessment of language impairment and function.",
+      "authors": "Jessica D Richardson; Sarah Grace Dalton",
+      "journal": "Handb Clin Neurol",
+      "year": 2022,
+      "doi": "10.1016/b978-0-12-823384-9.00009-8",
+      "pmid": "35078598",
+      "pmcid": "PMC11363586",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35078598/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 3,
+      "title": "Neuroimaging patterns along the ALS-FTD spectrum: a multiparametric imaging study.",
+      "authors": "Taha Omer; Eoin Finegan; Siobhan Hutchinson; Mark Doherty; Alice Vajda; Russell L McLaughlin; Niall Pender; Orla Hardiman; Peter Bede",
+      "journal": "Amyotroph Lateral Scler Frontotemporal Degener",
+      "year": 2017,
+      "doi": "10.1080/21678421.2017.1332077",
+      "pmid": "28562080",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28562080/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 4,
+      "title": "Embracing virtual reality in rehabilitation of post-stroke aphasia.",
+      "authors": "Vanja Kljajevic",
+      "journal": "Digit Health",
+      "year": 2024,
+      "doi": "10.1177/20552076241271823",
+      "pmid": "39221089",
+      "pmcid": "PMC11363242",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39221089/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 5,
+      "title": "Focal thalamus pathology in frontotemporal dementia: Phenotype-associated thalamic profiles.",
+      "authors": "Mary Clare McKenna; Stacey Li Hi Shing; Aizuri Murad; Jasmin Lope; Orla Hardiman; Siobhan Hutchinson; Peter Bede",
+      "journal": "J Neurol Sci",
+      "year": 2022,
+      "doi": "10.1016/j.jns.2022.120221",
+      "pmid": "35279595",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35279595/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 6,
+      "title": "An Unusual Location for a Nonurachal Bladder Adenocarcinoma.",
+      "authors": "George Khludenev; Akshay Reddy; Sinan Akosman; Michael J Whalen",
+      "journal": "Case Rep Urol",
+      "year": 2021,
+      "doi": "10.1155/2021/5827120",
+      "pmid": "34603813",
+      "pmcid": "PMC8483930",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34603813/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 7,
+      "title": "Longitudinal Progression of White Matter Hyperintensity Severity in Chronic Stroke Aphasia.",
+      "authors": "Natalie Busby; Roger Newman-Norlund; Janina Wilmskoetter; Lisa Johnson; Chris Rorden; Makayla Gibson; Rebecca Roth; Sarah Wilson; Julius Fridriksson; Leonardo Bonilha",
+      "journal": "Arch Rehabil Res Clin Transl",
+      "year": 2023,
+      "doi": "10.1016/j.arrct.2023.100302",
+      "pmid": "38163020",
+      "pmcid": "PMC10757197",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38163020/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 8,
+      "title": "Identifying unmet needs in long-term stroke care using in-depth assessment and the Post-Stroke Checklist - The Managing Aftercare for Stroke (MAS-I) study.",
+      "authors": "Benjamin Hotter; Inken Padberg; Andrea Liebenau; Petra Knispel; Sabine Heel; Diethard Steube; Jörg Wissel; Ian Wellwood; Andreas Meisel",
+      "journal": "Eur Stroke J",
+      "year": 2018,
+      "doi": "10.1177/2396987318771174",
+      "pmid": "31008354",
+      "pmcid": "PMC6453198",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31008354/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 9,
+      "title": "Cerebellar dysfunction in frontotemporal dementia: intra-cerebellar pathology and cerebellar network degeneration.",
+      "authors": "Jana Kleinerova; Marlene Tahedl; Mary Clare McKenna; Angela Garcia-Gallardo; Siobhan Hutchinson; Orla Hardiman; Cédric Raoul; Fabrice Ango; Bernard Schneider; Pierre-Francois Pradat; Ee Ling Tan; Peter Bede",
+      "journal": "J Neurol",
+      "year": 2025,
+      "doi": "10.1007/s00415-025-13046-8",
+      "pmid": "40131525",
+      "pmcid": "PMC11937067",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40131525/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 10,
+      "title": "Neuropsychological decline in frontotemporal lobar degeneration: a longitudinal analysis.",
+      "authors": "David J Libon; Sharon X Xie; Xingmei Wang; Lauren Massimo; Peachie Moore; Luisa Vesely; Alea Khan; Anjan Chatterjee; H Branch Coslett; Howard I Hurtig; Tsao-Wei Liang; Murray Grossman",
+      "journal": "Neuropsychology",
+      "year": 2009,
+      "doi": "10.1037/a0014995",
+      "pmid": "19413447",
+      "pmcid": "PMC2740854",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19413447/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 11,
+      "title": "An unexpected evolution of symptomatic mild middle cerebral artery (MCA) stenosis: asymptomatic occlusion.",
+      "authors": "Giovanni Malferrari; Marialuisa Zedde; Gianni De Berti; Massimo Maggi; Norina Marcello",
+      "journal": "BMC Neurol",
+      "year": 2011,
+      "doi": "10.1186/1471-2377-11-154",
+      "pmid": "22165899",
+      "pmcid": "PMC3270006",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22165899/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 12,
+      "title": "Regenerative stem cell therapy for stroke in Europe (RESSTORE): a multicenter randomized controlled efficacy clinical trial.",
+      "authors": "Loïc Legris; Anaick Moisan; Assia Jaillard; Louise Bonnet; Thierry Moulin; Igor Sibon; Emmanuel Touzé; Isabelle Favre-Wiki; Charlotte Cordonnier; Lucie Dellaschiava; Mikael Mazighi; Charlotte Rosso; Sonia Alamowitch; David Calvet; Marianne Barbieux-Guillot; Stephan Roux; Alain-Ali Mojallal; Fabien Boucher; Antoine Thuriot; Julie Soulard; Bernadette Naegele; Dominic Perennou; Matthieu Roustit; Zaza Putkaradze; Marc Hommel; Audrey Lehmann; Julien Colombat; Fatima Chorfa; Delphine Maucort-Boulch; Laurent Lamalle; Sylvie Grand; Alexandre Krainik; Olivier Detante",
+      "journal": "Front Stroke",
+      "year": 2024,
+      "doi": "10.3389/fstro.2024.1416490",
+      "pmid": "41542240",
+      "pmcid": "PMC12802603",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41542240/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 13,
+      "title": "Clinical marker for Alzheimer disease pathology in logopenic primary progressive aphasia.",
+      "authors": "Lucia A A Giannini; David J Irwin; Corey T McMillan; Sharon Ash; Katya Rascovsky; David A Wolk; Vivianna M Van Deerlin; Edward B Lee; John Q Trojanowski; Murray Grossman",
+      "journal": "Neurology",
+      "year": 2017,
+      "doi": "10.1212/wnl.0000000000004034",
+      "pmid": "28515265",
+      "pmcid": "PMC5567322",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28515265/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 14,
+      "title": "Impact of brain frailty on language recovery in patients with acute post-stroke aphasia: a post-hoc analysis of the LEXI randomized controlled trial.",
+      "authors": "Johannes Wischmann; Robert Forbrig; Julia Franzen; Leanna Brasch; Friederike Häfner; Katharina Feil; Lars Kellert; LEXI Investigators",
+      "journal": "Neurol Res Pract",
+      "year": 2026,
+      "doi": "10.1186/s42466-026-00516-1",
+      "pmid": "42533365",
+      "pmcid": "PMC13425768",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42533365/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 15,
+      "title": "Cerebral Small Vessel Disease Burden: An Independent Biomarker for Anomia Treatment Responsiveness in Chronic Stroke Patients With Aphasia.",
+      "authors": "Maria Varkanitsa; Claudia Peñaloza; Andreas Charidimou; Swathi Kiran",
+      "journal": "Arch Phys Med Rehabil",
+      "year": 2023,
+      "doi": "10.1016/j.apmr.2023.05.008",
+      "pmid": "37290492",
+      "pmcid": "PMC10543408",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37290492/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 16,
+      "title": "Neurotransmitter-defined cerebral vulnerability patterns in frontotemporal lobar degeneration (FTLD).",
+      "authors": "Marlene Tahedl; Alison Toomey; Naser Mandal; Sarah Mangan; We Fong Siah; Ee Ling Tan; Orla Hardiman; Jana Kleinerova; Mary Clare McKenna; Siobhan Hutchinson; Jasmin Lope; Peter Bede",
+      "journal": "J Neurol",
+      "year": 2026,
+      "doi": "10.1007/s00415-026-14216-y",
+      "pmid": "42905272",
+      "pmcid": "PMC13736313",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42905272/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 17,
+      "title": "Health-related quality of life in chronic stroke: Translation and validation of the Romanian stroke and aphasia quality of life scale-39 g (RO-SAQOL-39 g) questionnaire.",
+      "authors": "Ioan Chirap-Mitulschi; Bogdan Ignat; Daniel Alexa; Andreea Chirap-Mitulschi; Sabina Antoniu",
+      "journal": "Neuropsychol Rehabil",
+      "year": 2025,
+      "doi": "10.1080/09602011.2024.2447298",
+      "pmid": "39778111",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39778111/",
+      "file": null,
+      "note": null
+    }
+  ]
+}

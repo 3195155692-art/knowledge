@@ -1,0 +1,610 @@
+{
+  "project": "失语症全病因流行病学与疾病负担/2026-12-17_失语症全病因流行病学与疾病负担",
+  "generatedAt": "2026-12-17T21:48:48+08:00",
+  "tool": "lky-search v1.0.0",
+  "kind": "search",
+  "query": "aphasia prevalence incidence epidemiology systematic review meta-analysis",
+  "sources": [
+    "pubmed",
+    "europepmc",
+    "openalex",
+    "crossref",
+    "arxiv",
+    "semanticscholar"
+  ],
+  "sort": "relevance",
+  "filters": {
+    "year_from": 2000,
+    "year_to": null
+  },
+  "outputLayout": {
+    "notes": "*.md",
+    "pdfs": "PDFs/",
+    "data": "results.{csv,ris,bib,json}"
+  },
+  "fullTextPolicy": "本技能只判定 OA；付费与 CNKI 全文由 nature-downloader 获取",
+  "summary": {
+    "total": 30,
+    "with_doi": 30,
+    "open_access": 21
+  },
+  "errors": [],
+  "results": [
+    {
+      "index": 1,
+      "title": "Post-stroke headache in Africa: an overlooked complication and a framework for future research.",
+      "authors": "Aderinto N; Oyediran T; Oyedele TJ",
+      "journal": "Frontiers in neurology",
+      "year": 2026,
+      "doi": "10.3389/fneur.2026.1946241",
+      "pmid": "43151609",
+      "pmcid": "PMC13842305",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "europepmc"
+      ],
+      "url": "https://europepmc.org/article/MED/43151609",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 2,
+      "title": "Prevalence, incidence, systemic, behavioral, and patient‐related risk factors and indicators for peri‐implant diseases: An AO/AAP systematic review and meta‐analysis",
+      "authors": "M. Galárraga-Vinueza; S. Pagni; M. Finkelman; Todd R. Schoenbaum; L. Chambrone",
+      "journal": "The Journal of Periodontology",
+      "year": 2025,
+      "doi": "10.1002/jper.24-0154",
+      "pmid": "40489307",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 77,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/36b615d84211b1b63c2159d47978501f5ec213ed",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 3,
+      "title": "Prevalence and natural history of depression after stroke: A systematic review and meta-analysis of observational studies.",
+      "authors": "Lu Liu; Min Xu; Iain J Marshall; Charles DA Wolfe; Yanzhong Wang; Matthew Dl O'Connell",
+      "journal": "PLoS Med",
+      "year": 2023,
+      "doi": "10.1371/journal.pmed.1004200",
+      "pmid": "36976794",
+      "pmcid": "PMC10047522",
+      "arxiv": "",
+      "citations": 316,
+      "openAccess": true,
+      "sources": [
+        "pubmed",
+        "openalex"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36976794/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 4,
+      "title": "Incidence and Prevalence of Hidradenitis Suppurativa: A Systematic Review and Meta-analysis",
+      "authors": "N. Gill; R. Gniadecki",
+      "journal": "",
+      "year": 2019,
+      "doi": "10.1101/19012559",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1101/19012559",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 5,
+      "title": "Cognitive impairment after lacunar stroke: systematic review and meta-analysis of incidence, prevalence and comparison with other stroke subtypes",
+      "authors": "Stephen Makin; Sarah Turpin; Martin S. Dennis; Joanna Marguerite Wardlaw",
+      "journal": "Journal of Neurology Neurosurgery & Psychiatry",
+      "year": 2013,
+      "doi": "10.1136/jnnp-2012-303645",
+      "pmid": "23457225",
+      "pmcid": "3717603",
+      "arxiv": "",
+      "citations": 296,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1136/jnnp-2012-303645",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 6,
+      "title": "Cancer-related ischemic stroke: epidemiology, classification, treatment-related risks, and management-a narrative review.",
+      "authors": "Noblejas-Sanchez G; Rakusa E; Oswald M; Krause V; Wagner-Altendorf T; Royl G; Minnerup J; Werring N",
+      "journal": "Neurological research and practice",
+      "year": 2026,
+      "doi": "10.1186/s42466-026-00555-8",
+      "pmid": "43173463",
+      "pmcid": "PMC13863233",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "europepmc"
+      ],
+      "url": "https://europepmc.org/article/MED/43173463",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 7,
+      "title": "Global Patterns of Clostridioides difficile Infection in Patients with Inflammatory Bowel Disease: A Systematic Review and Meta-Analysis of Prevalence, Epidemiology, and Risk Factors",
+      "authors": "Dominic O. Amakye; P. Ssentongo; Swapnil Patel; Shannon Dalessio; S. Kochhar; Arsh Momin; Kofi Clarke",
+      "journal": "Crohn's & Colitis 360",
+      "year": 2025,
+      "doi": "10.1093/crocol/otaf024",
+      "pmid": "40321839",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 13,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/f79e8411ebddbed5c8da2164ad33c552b6c1203f",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 8,
+      "title": "Poststroke Aphasia Frequency, Recovery, and Outcomes: A Systematic Review and Meta-Analysis.",
+      "authors": "Heather L Flowers; Stacey A Skoretz; Frank L Silver; Elizabeth Rochon; Jiming Fang; Constance Flamand-Roze; Rosemary Martino",
+      "journal": "Arch Phys Med Rehabil",
+      "year": 2016,
+      "doi": "10.1016/j.apmr.2016.03.006",
+      "pmid": "27063364",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27063364/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 9,
+      "title": "Review: Prevalence and epidemiology of depression symptoms among Pakistani students: a systematic review and meta-analysis (2000–2025) — R0/PR5",
+      "authors": "",
+      "journal": "",
+      "year": 2025,
+      "doi": "10.1017/gmh.2025.10125.pr5",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1017/gmh.2025.10125.pr5",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 10,
+      "title": "Incidence of Aphasia in Ischemic Stroke",
+      "authors": "Angelina Grönberg; Ingrid Henriksson; Martin Stenman; Arne G. Lindgren",
+      "journal": "Neuroepidemiology",
+      "year": 2022,
+      "doi": "10.1159/000524206",
+      "pmid": "35320798",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 157,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1159/000524206",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 11,
+      "title": "Pediatric Stroke in Asia and Africa: Epidemiology, Etiology, and Resource-Stratified Care Across Geographic and System-Level Disparities.",
+      "authors": "Pino AF; Widdershins A; Mainali G",
+      "journal": "Journal of central nervous system disease",
+      "year": 2026,
+      "doi": "10.1177/11795735261478000",
+      "pmid": "42597895",
+      "pmcid": "PMC13469770",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "europepmc"
+      ],
+      "url": "https://europepmc.org/article/MED/42597895",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 12,
+      "title": "The global epidemiology of vitiligo: A systematic review and meta‐analysis of the incidence and prevalence",
+      "authors": "M. Haulrig; R. Al-Sofi; S. Baskaran; M. Bergmann; M. Løvendorf; B. Dyring-Andersen; L. Skov; N. Loft",
+      "journal": "JEADV Clinical Practice",
+      "year": 2024,
+      "doi": "10.1002/jvc2.526",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 36,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/a4f38fd92f73698477e83ac8e4ad3073b08cdb40",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 13,
+      "title": "Cognitive impairment after a stroke in young adults: A systematic review and meta-analysis.",
+      "authors": "Rosemarije Pc Weterings; Roy Pc Kessels; Frank-Erik de Leeuw; Vitória Piai",
+      "journal": "Int J Stroke",
+      "year": 2023,
+      "doi": "10.1177/17474930231159267",
+      "pmid": "36765436",
+      "pmcid": "PMC10507997",
+      "arxiv": "",
+      "citations": 81,
+      "openAccess": true,
+      "sources": [
+        "pubmed",
+        "openalex"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36765436/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 14,
+      "title": "Review: Prevalence and epidemiology of depression symptoms among Pakistani students: a systematic review and meta-analysis (2000–2025) — R1/PR9",
+      "authors": "",
+      "journal": "",
+      "year": 2025,
+      "doi": "10.1017/gmh.2025.10125.pr9",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1017/gmh.2025.10125.pr9",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 15,
+      "title": "Prevalence, risk factors, and outcomes of dysphagia after stroke: a systematic review and meta-analysis",
+      "authors": "Wenjing Song; Minmin Wu; Haoran Wang; Ruifeng Pang; Luwen Zhu",
+      "journal": "Frontiers in Neurology",
+      "year": 2024,
+      "doi": "10.3389/fneur.2024.1403610",
+      "pmid": "39087010",
+      "pmcid": "11288910",
+      "arxiv": "",
+      "citations": 131,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.3389/fneur.2024.1403610",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 16,
+      "title": "Powassan Virus in the United States: An AI-Integrative One Health Scoping Review of Ecological Drivers, Zoonotic Interactions, Symptom Profiles, and Public Health Implications.",
+      "authors": "Maxwell SP; McNeely CL; Harrington JR; Thomas KC",
+      "journal": "Infectious disease reports",
+      "year": 2026,
+      "doi": "10.3390/idr18050096",
+      "pmid": "42776647",
+      "pmcid": "PMC13600135",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "europepmc"
+      ],
+      "url": "https://europepmc.org/article/MED/42776647",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 17,
+      "title": "Incidence and prevalence of Alzheimer’s disease in China: a systematic review and meta-analysis",
+      "authors": "Q. Ji; Jing-qi Chen; Yafei Li; E. Tao; Yi-Qiang Zhan",
+      "journal": "European Journal of Epidemiology",
+      "year": 2024,
+      "doi": "10.1007/s10654-024-01144-2",
+      "pmid": "39088069",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 51,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/8667ac53cff4cb60759a94964edef7d303b626cf",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 18,
+      "title": "Criminal minds in dementia: A systematic review and quantitative meta-analysis.",
+      "authors": "Matthias L Schroeter; Marija Žuvela; Lena Szabo",
+      "journal": "Transl Psychiatry",
+      "year": 2025,
+      "doi": "10.1038/s41398-025-03523-z",
+      "pmid": "40877225",
+      "pmcid": "PMC12394586",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40877225/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 19,
+      "title": "Review: Prevalence and epidemiology of depression symptoms among Pakistani students: a systematic review and meta-analysis (2000–2025) — R0/PR3",
+      "authors": "",
+      "journal": "",
+      "year": 2025,
+      "doi": "10.1017/gmh.2025.10125.pr3",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1017/gmh.2025.10125.pr3",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 20,
+      "title": "Delivering for aphasia",
+      "authors": "Chris Code; Brian Petheram",
+      "journal": "International Journal of Speech-Language Pathology",
+      "year": 2011,
+      "doi": "10.3109/17549507.2010.520090",
+      "pmid": "21329405",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 175,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.3109/17549507.2010.520090",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 21,
+      "title": "Incidence of primary progressive aphasia in Salento, Italy: a population-based study.",
+      "authors": "Urso D; Vitulli A; Giannoni-Luza S; Gnoni V; Giugno A; Rollo E; Vilella D; Zecca C; Ray N; Logroscino G",
+      "journal": "Alzheimer's research & therapy",
+      "year": 2026,
+      "doi": "10.1186/s13195-026-02046-z",
+      "pmid": "42063156",
+      "pmcid": "PMC13196215",
+      "arxiv": "",
+      "citations": 3,
+      "openAccess": true,
+      "sources": [
+        "europepmc"
+      ],
+      "url": "https://europepmc.org/article/MED/42063156",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 22,
+      "title": "Global Incidence and Prevalence of Keratoconus: A Systematic Review and Meta-Analysis.",
+      "authors": "Aswen Sriranganathan; Clara C. Chan; J. Dhillon; T. Felfeli",
+      "journal": "Cornea",
+      "year": 2025,
+      "doi": "10.1097/ico.0000000000003973",
+      "pmid": "40833011",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 35,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/adbc57d4ef520edbc4f74bb2c0432dbe3311b3ff",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 23,
+      "title": "The Prevalence and Incidence of Frontotemporal Dementia: a Systematic Review.",
+      "authors": "David B Hogan; Nathalie Jetté; Kirsten M Fiest; Jodie I Roberts; Dawn Pearson; Eric E Smith; Pamela Roach; Andrew Kirk; Tamara Pringsheim; Colleen J Maxwell",
+      "journal": "Can J Neurol Sci",
+      "year": 2016,
+      "doi": "10.1017/cjn.2016.25",
+      "pmid": "27307130",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 352,
+      "openAccess": true,
+      "sources": [
+        "pubmed",
+        "openalex"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27307130/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 24,
+      "title": "Review: Prevalence and epidemiology of depression symptoms among Pakistani students: a systematic review and meta-analysis (2000–2025) — R0/PR2",
+      "authors": "",
+      "journal": "",
+      "year": 2025,
+      "doi": "10.1017/gmh.2025.10125.pr2",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1017/gmh.2025.10125.pr2",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 25,
+      "title": "Pain and pain assessment in stroke patients with aphasia: a systematic review",
+      "authors": "Neeltje J. de Vries; Petra H. Sloot; Wilco P. Achterberg",
+      "journal": "Aphasiology",
+      "year": 2016,
+      "doi": "10.1080/02687038.2016.1254150",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 53,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1080/02687038.2016.1254150",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 26,
+      "title": "Incidence and Prevalence of Frontotemporal Dementia: A Systematic Review and Meta-Analysis.",
+      "authors": "Urso D; Giannoni-Luza S; Brayne C; Ray N; Logroscino G",
+      "journal": "JAMA neurology",
+      "year": 2025,
+      "doi": "10.1001/jamaneurol.2025.3307",
+      "pmid": "40920400",
+      "pmcid": "PMC12418226",
+      "arxiv": "",
+      "citations": 67,
+      "openAccess": true,
+      "sources": [
+        "europepmc",
+        "pubmed",
+        "openalex"
+      ],
+      "url": "https://europepmc.org/article/MED/40920400",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 27,
+      "title": "Prevalence and molecular epidemiology of carbapenem resistance in Asia: a systematic review and meta-analysis",
+      "authors": "Nishadi Jayathilaka; Sashini Shehana; D. Nakkawita; T. Senaratne",
+      "journal": "Systematic Reviews",
+      "year": 2025,
+      "doi": "10.1186/s13643-025-02776-5",
+      "pmid": "40474248",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 28,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar",
+        "crossref"
+      ],
+      "url": "https://www.semanticscholar.org/paper/b8394b319084594b426fd2b489ef6441a0bd4d89",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 28,
+      "title": "Locked-In Syndrome: A Systematic Review of Long-Term Management and Prognosis.",
+      "authors": "Taras Halan; Juan Fernando Ortiz; Dinesh Reddy; Abbas Altamimi; Abimbola O Ajibowo; Stephanie P Fabara",
+      "journal": "Cureus",
+      "year": 2021,
+      "doi": "10.7759/cureus.16727",
+      "pmid": "34471579",
+      "pmcid": "PMC8402869",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34471579/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 29,
+      "title": "Review: Prevalence and epidemiology of depression symptoms among Pakistani students: a systematic review and meta-analysis (2000–2025) — R1/PR10",
+      "authors": "",
+      "journal": "",
+      "year": 2025,
+      "doi": "10.1017/gmh.2025.10125.pr10",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1017/gmh.2025.10125.pr10",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 30,
+      "title": "Stroke as a Neurological Complication of COVID-19: A Systematic Review and Meta-Analysis of Incidence, Outcomes and Predictors",
+      "authors": "Isabel Siow; Keng Siang Lee; John J.Y. Zhang; Seyed Ehsan Saffari; Adeline Su Lyn Ng; Barnaby Edward Young",
+      "journal": "Journal of Stroke and Cerebrovascular Diseases",
+      "year": 2020,
+      "doi": "10.1016/j.jstrokecerebrovasdis.2020.105549",
+      "pmid": "33341565",
+      "pmcid": "7834121",
+      "arxiv": "",
+      "citations": 136,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1016/j.jstrokecerebrovasdis.2020.105549",
+      "file": null,
+      "note": null
+    }
+  ]
+}

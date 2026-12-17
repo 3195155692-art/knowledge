@@ -1,0 +1,504 @@
+{
+  "project": "失语症全病因流行病学与疾病负担/2026-12-17_失语症全病因流行病学与疾病负担_10",
+  "generatedAt": "2026-12-17T21:49:29+08:00",
+  "tool": "lky-search v1.0.0",
+  "kind": "search",
+  "query": "(aphasia[Title/Abstract]) AND (\"quality of life\"[Title/Abstract] OR caregiver[Title/Abstract] OR carer[Title/Abstract]) AND (\"systematic review\"[Title/Abstract] OR \"meta-analysis\"[Title/Abstract] OR scoping[Title/Abstract])",
+  "sources": [
+    "pubmed"
+  ],
+  "sort": "relevance",
+  "filters": {
+    "year_from": 1990,
+    "year_to": null
+  },
+  "outputLayout": {
+    "notes": "*.md",
+    "pdfs": "PDFs/",
+    "data": "results.{csv,ris,bib,json}"
+  },
+  "fullTextPolicy": "本技能只判定 OA；付费与 CNKI 全文由 nature-downloader 获取",
+  "summary": {
+    "total": 25,
+    "with_doi": 24,
+    "open_access": 0
+  },
+  "errors": [],
+  "results": [
+    {
+      "index": 1,
+      "title": "Communication partner training in aphasia: a systematic review.",
+      "authors": "Nina Simmons-Mackie; Anastasia Raymer; Elizabeth Armstrong; Audrey Holland; Leora R Cherney",
+      "journal": "Arch Phys Med Rehabil",
+      "year": 2010,
+      "doi": "10.1016/j.apmr.2010.08.026",
+      "pmid": "21112422",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21112422/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 2,
+      "title": "Communication Partner Training in Aphasia: An Updated Systematic Review.",
+      "authors": "Nina Simmons-Mackie; Anastasia Raymer; Leora R Cherney",
+      "journal": "Arch Phys Med Rehabil",
+      "year": 2016,
+      "doi": "10.1016/j.apmr.2016.03.023",
+      "pmid": "27117383",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27117383/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 3,
+      "title": "European Stroke Organisation (ESO) guideline on aphasia rehabilitation.",
+      "authors": "Marian C Brady; Claire Mills; Hege Prag Øra; Natalia Novaes; Frank Becker; Fofi Constantinidou; Agnes Flöel; Katharina S Sunnerhagen; Jytte Isaksen; Caroline Jagoe; Luis Mt Jesus; Paola Marangolo; Marcus Meinzer; Ineke van der Meulen; Pauline Campbell; Leonard Ho; Salman Hussain; Katerina Hilari",
+      "journal": "Eur Stroke J",
+      "year": 2025,
+      "doi": "10.1177/23969873241311025",
+      "pmid": "40401776",
+      "pmcid": "PMC12098336",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40401776/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 4,
+      "title": "Speech rehabilitation in dysarthria after stroke: a systematic review of the studies.",
+      "authors": "Rita Chiaramonte; Piero Pavone; Michele Vecchio",
+      "journal": "Eur J Phys Rehabil Med",
+      "year": 2020,
+      "doi": "10.23736/s1973-9087.20.06185-7",
+      "pmid": "32434313",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32434313/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 5,
+      "title": "Prevalence, risk factors, and outcomes of dysphagia after stroke: a systematic review and meta-analysis.",
+      "authors": "Wenjing Song; Minmin Wu; Haoran Wang; Ruifeng Pang; Luwen Zhu",
+      "journal": "Front Neurol",
+      "year": 2024,
+      "doi": "10.3389/fneur.2024.1403610",
+      "pmid": "39087010",
+      "pmcid": "PMC11288910",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39087010/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 6,
+      "title": "Music interventions for acquired brain injury.",
+      "authors": "Wendy L Magee; Imogen Clark; Jeanette Tamplin; Joke Bradt",
+      "journal": "Cochrane Database Syst Rev",
+      "year": 2017,
+      "doi": "10.1002/14651858.cd006787.pub3",
+      "pmid": "28103638",
+      "pmcid": "PMC6464962",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28103638/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 7,
+      "title": "Is There a Research-Practice Dosage Gap in Aphasia Rehabilitation?",
+      "authors": "Robert Cavanaugh; Christina Kravetz; Lillian Jarold; Yina Quique; Rose Turner; William S Evans",
+      "journal": "Am J Speech Lang Pathol",
+      "year": 2021,
+      "doi": "10.1044/2021_ajslp-20-00257",
+      "pmid": "34411485",
+      "pmcid": "PMC8702848",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34411485/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 8,
+      "title": "A core outcome set for aphasia treatment research: The ROMA consensus statement.",
+      "authors": "Sarah J Wallace; Linda Worrall; Tanya Rose; Guylaine Le Dorze; Caterina Breitenstein; Katerina Hilari; Edna Babbitt; Arpita Bose; Marian Brady; Leora R Cherney; David Copland; Madeline Cruice; Pam Enderby; Deborah Hersh; Tami Howe; Helen Kelly; Swathi Kiran; Ann-Charlotte Laska; Jane Marshall; Marjorie Nicholas; Janet Patterson; Gill Pearl; Elizabeth Rochon; Miranda Rose; Karen Sage; Steven Small; Janet Webster",
+      "journal": "Int J Stroke",
+      "year": 2019,
+      "doi": "10.1177/1747493018806200",
+      "pmid": "30303810",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30303810/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 9,
+      "title": "Medication adherence for people with acquired communication disorders: A systematic review.",
+      "authors": "Shauna Bell; Laura J Sahm; Frank Moriarty; Helen Kelly",
+      "journal": "Br J Clin Pharmacol",
+      "year": 2024,
+      "doi": "10.1111/bcp.16226",
+      "pmid": "39252187",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39252187/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 10,
+      "title": "Meta-analysis and systematic review of counselling on surgery.",
+      "authors": "He Liang; Xuelian Wei; Wei Li; Di Wu; Yingying Cui; Bo Ma",
+      "journal": "Ann Palliat Med",
+      "year": 2021,
+      "doi": "10.21037/apm-21-1058",
+      "pmid": "34107721",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34107721/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 11,
+      "title": "Systematic Review of Training Communication Partners of Chinese-speaking Persons With Aphasia.",
+      "authors": "Anthony Pak-Hin Kong; Kristie Pui-Yan Chan; Caroline Jagoe",
+      "journal": "Arch Rehabil Res Clin Transl",
+      "year": 2021,
+      "doi": "10.1016/j.arrct.2021.100152",
+      "pmid": "34977535",
+      "pmcid": "PMC8683840",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34977535/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 12,
+      "title": "Locked-In Syndrome: A Systematic Review of Long-Term Management and Prognosis.",
+      "authors": "Taras Halan; Juan Fernando Ortiz; Dinesh Reddy; Abbas Altamimi; Abimbola O Ajibowo; Stephanie P Fabara",
+      "journal": "Cureus",
+      "year": 2021,
+      "doi": "10.7759/cureus.16727",
+      "pmid": "34471579",
+      "pmcid": "PMC8402869",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34471579/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 13,
+      "title": "Abnormalities of regional spontaneous brain activity in poststroke aphasia: a meta-analysis.",
+      "authors": "Lulu Cheng; Hongyu Xi; Haiyan Gu; Yanyan Gao; Su Hu; Mengting Li; Zeqi Hao; Jianjie Wen; Jianxin Zhang; Yating Lv; Linlin Zhan; Xize Jia",
+      "journal": "Cereb Cortex",
+      "year": 2023,
+      "doi": "10.1093/cercor/bhad078",
+      "pmid": "36935094",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36935094/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 14,
+      "title": "Prevalence of depression in post-stroke aphasia: systematic review and meta-analysis.",
+      "authors": "Amy Vogel-Eyny; Ye-Jee Jung; JungMoon Hyun; Eleanor Siegle; Aisha Haroun; Samsun Nahar; Sarah Sarkas; Stewart A Shankman; Samantha Slattery; Sameer Ashaie",
+      "journal": "BMC Neurol",
+      "year": 2025,
+      "doi": "10.1186/s12883-025-04570-1",
+      "pmid": "41388458",
+      "pmcid": "PMC12825268",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41388458/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 15,
+      "title": "Screening tests for aphasia in patients with stroke: a systematic review.",
+      "authors": "Hanane El Hachioui; Evy G Visch-Brink; Lonneke M L de Lau; Mieke W M E van de Sandt-Koenderman; Femke Nouwens; Peter J Koudstaal; Diederik W J Dippel",
+      "journal": "J Neurol",
+      "year": 2017,
+      "doi": "10.1007/s00415-016-8170-8",
+      "pmid": "27260296",
+      "pmcid": "PMC5306063",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27260296/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 16,
+      "title": "Screening methods for post-stroke visual impairment: a systematic review.",
+      "authors": "Kerry Louise Hanna; Lauren Rachel Hepworth; Fiona Rowe",
+      "journal": "Disabil Rehabil",
+      "year": 2017,
+      "doi": "10.1080/09638288.2016.1231846",
+      "pmid": "27669628",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27669628/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 17,
+      "title": "Effectiveness of Acupuncture for Poststroke Aphasia: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+      "authors": "Yu Zhang; Zhijie Wang; Xudong Jiang; Zimeng Lv; Lin Wang; Liming Lu",
+      "journal": "Complement Med Res",
+      "year": 2021,
+      "doi": "10.1159/000512672",
+      "pmid": "34161953",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34161953/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 18,
+      "title": "The effect of mobile application-based technology on post-stroke aphasia: a systematic review.",
+      "authors": "Zihui Jiang; Mingping He; Chenchen Zhang; Xiuen Chen",
+      "journal": "Front Neurol",
+      "year": 2024,
+      "doi": "10.3389/fneur.2024.1405209",
+      "pmid": "38933323",
+      "pmcid": "PMC11199723",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38933323/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 19,
+      "title": "An innovation scalp acupuncture prescription for post-stroke aphasia: A neuroimaging-based validation study.",
+      "authors": "Minjie Xu; Binlong Zhang; Yuhang Chen; Qingsu Zhang; Zhongjian Tan; Yanli Li; Qiao Kong; LeYi Zhang; Junyi He; Haifang Wang; Wei Xie; Ying Gao; Jingling Chang",
+      "journal": "Brain Res Bull",
+      "year": 2025,
+      "doi": "10.1016/j.brainresbull.2025.111334",
+      "pmid": "40194668",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40194668/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 20,
+      "title": "Incidence and influencing factors of urinary incontinence in stroke patients: A meta-analysis.",
+      "authors": "Shuyao Wang; Hua Kang; Qingyuan Wang; Dan Wang; Lizi Hu; Jiaojiao Kou; Zijiang Yang",
+      "journal": "Neurourol Urodyn",
+      "year": 2024,
+      "doi": "10.1002/nau.25398",
+      "pmid": "38247371",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38247371/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 21,
+      "title": "[Prevalence and associated factors of anger post stroke: a systematic review].",
+      "authors": "Sònia Ramos-Perdigués; Anna Mané-Santacana; Luis Pintor-Pérez",
+      "journal": "Rev Neurol",
+      "year": 2015,
+      "doi": "",
+      "pmid": "26005071",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26005071/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 22,
+      "title": "Prevalence of symptoms in glioma patients throughout the disease trajectory: a systematic review.",
+      "authors": "Margriet IJzerman-Korevaar; Tom J Snijders; Alexander de Graeff; Saskia C C M Teunissen; Filip Y F de Vos",
+      "journal": "J Neurooncol",
+      "year": 2018,
+      "doi": "10.1007/s11060-018-03015-9",
+      "pmid": "30377935",
+      "pmcid": "PMC6267240",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30377935/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 23,
+      "title": "Phonological Treatment for Anomia: A Scoping Review.",
+      "authors": "Emily J Braun; Nichol Castro; Lynn Warner",
+      "journal": "Am J Speech Lang Pathol",
+      "year": 2025,
+      "doi": "10.1044/2025_ajslp-25-00012",
+      "pmid": "40774258",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40774258/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 24,
+      "title": "Listening-in-noise difficulties following stroke: a scoping review protocol.",
+      "authors": "Kelly Miles; Scott Barnes; Jae-Hyun Kim; Robyn Ohalloran; Emma Power; Vince Oxenham; Yvonne Tran; Martin Krause; Peter Derleth; Jörg Buchholz",
+      "journal": "BMJ Open",
+      "year": 2025,
+      "doi": "10.1136/bmjopen-2024-093399",
+      "pmid": "39987004",
+      "pmcid": "PMC11848684",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39987004/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 25,
+      "title": "Acceptability, reliability, and validity of the Stroke and Aphasia Quality of Life Scale-39 (SAQOL-39) across languages: a systematic review.",
+      "authors": "Akram Ahmadi; Seyed Abolfazl Tohidast; Banafshe Mansuri; Mohammad Kamali; Gopee Krishnan",
+      "journal": "Clin Rehabil",
+      "year": 2017,
+      "doi": "10.1177/0269215517690017",
+      "pmid": "28125905",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28125905/",
+      "file": null,
+      "note": null
+    }
+  ]
+}

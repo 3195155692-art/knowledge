@@ -1,0 +1,504 @@
+{
+  "project": "失语症全病因流行病学与疾病负担/2026-12-17_失语症全病因流行病学与疾病负担_4",
+  "generatedAt": "2026-12-17T21:49:10+08:00",
+  "tool": "lky-search v1.0.0",
+  "kind": "search",
+  "query": "(aphasia[Title/Abstract]) AND (\"traumatic brain injury\"[Title/Abstract] OR TBI[Title/Abstract] OR \"head injury\"[Title/Abstract]) AND (prevalence[Title/Abstract] OR incidence[Title/Abstract] OR frequency[Title/Abstract] OR epidemiology[Title/Abstract])",
+  "sources": [
+    "pubmed"
+  ],
+  "sort": "relevance",
+  "filters": {
+    "year_from": 1990,
+    "year_to": null
+  },
+  "outputLayout": {
+    "notes": "*.md",
+    "pdfs": "PDFs/",
+    "data": "results.{csv,ris,bib,json}"
+  },
+  "fullTextPolicy": "本技能只判定 OA；付费与 CNKI 全文由 nature-downloader 获取",
+  "summary": {
+    "total": 25,
+    "with_doi": 23,
+    "open_access": 0
+  },
+  "errors": [],
+  "results": [
+    {
+      "index": 1,
+      "title": "A retrospective review of speech-language therapy services provided to adult inpatients at a central-level hospital in Gauteng, South Africa.",
+      "authors": "Jennifer Stone; Azra Hoosen; Hayley Hochfelden; Innocent Maposa; Shajila Singh",
+      "journal": "S Afr J Commun Disord",
+      "year": 2020,
+      "doi": "10.4102/sajcd.v67i1.707",
+      "pmid": "33314954",
+      "pmcid": "PMC7736679",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33314954/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 2,
+      "title": "A Systematic Review of Adherence Strategies for Adult Populations in Speech-Language Pathology Treatment.",
+      "authors": "Rebecca S Bartlett; Alicia M Carpenter; Leia K Chapman",
+      "journal": "Am J Speech Lang Pathol",
+      "year": 2022,
+      "doi": "10.1044/2022_ajslp-21-00255",
+      "pmid": "35320678",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35320678/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 3,
+      "title": "Motorboat propeller-related head injuries: A systematic literature review with a case illustration.",
+      "authors": "Gianluca Scalia; Manikon Poullay Silven; Roberta Costanzo; Giancarlo Ponzo; Agatino Florio; Sara Pettinato; Lucia Terranova; Domenico Gerardo Iacopino; Giuseppe Emmanuele Umana; Giovanni Federico Nicoletti",
+      "journal": "Surg Neurol Int",
+      "year": 2023,
+      "doi": "10.25259/sni_219_2023",
+      "pmid": "37292416",
+      "pmcid": "PMC10246394",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37292416/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 4,
+      "title": "\"You felt like a prisoner in your own self, trapped\": the experiences of Aboriginal people with acquired communication disorders.",
+      "authors": "Elizabeth Armstrong; Juli Coffin; Deborah Hersh; Judith M Katzenellenbogen; Sandra C Thompson; Natalie Ciccone; Leon Flicker; Deborah Woods; Colleen Hayward; Catelyn Dowell; Meaghan McAllister",
+      "journal": "Disabil Rehabil",
+      "year": 2021,
+      "doi": "10.1080/09638288.2019.1686073",
+      "pmid": "31692386",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31692386/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 5,
+      "title": "Cerebral venous sinus thrombosis in the emergency department: retrospective analysis of 17 cases and review of the literature.",
+      "authors": "Christopher Fischer; Joshua Goldstein; Jonathan Edlow",
+      "journal": "J Emerg Med",
+      "year": 2010,
+      "doi": "10.1016/j.jemermed.2009.08.061",
+      "pmid": "20031365",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20031365/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 6,
+      "title": "Concomitant Brain Injury and Spinal Cord Injury Management Strategies: A Narrative Review.",
+      "authors": "Adriana D Valbuena Valecillos; David R Gater; Gemayaret Alvarez",
+      "journal": "J Pers Med",
+      "year": 2022,
+      "doi": "10.3390/jpm12071108",
+      "pmid": "35887605",
+      "pmcid": "PMC9324293",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35887605/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 7,
+      "title": "Electroconvulsive therapy use for refractory status epilepticus in an implantable vagus nerve stimulation patient: A case report.",
+      "authors": "Lauren Katzell; Emily M Beydler; Richard Holbert; Laura Rodriguez-Roman; Brent R Carr",
+      "journal": "Front Psychiatry",
+      "year": 2023,
+      "doi": "10.3389/fpsyt.2023.1126956",
+      "pmid": "36816412",
+      "pmcid": "PMC9935692",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36816412/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 8,
+      "title": "Closing the Digital Divide in Speech, Language, and Cognitive Therapy: Cohort Study of the Factors Associated With Technology Usage for Rehabilitation.",
+      "authors": "Michael Munsell; Emily De Oliveira; Sadhvi Saxena; Jason Godlove; Swathi Kiran",
+      "journal": "J Med Internet Res",
+      "year": 2020,
+      "doi": "10.2196/16286",
+      "pmid": "32044752",
+      "pmcid": "PMC7055773",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32044752/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 9,
+      "title": "Role of bromocriptine in multi-spectral manifestations of traumatic brain injury.",
+      "authors": "Sunil Munakomi; Binod Bhattarai; Bijoy Mohan Kumar",
+      "journal": "Chin J Traumatol",
+      "year": 2017,
+      "doi": "10.1016/j.cjtee.2016.04.009",
+      "pmid": "28325648",
+      "pmcid": "PMC5392713",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28325648/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 10,
+      "title": "Frontotemporal dementias: a review.",
+      "authors": "Natalie D Weder; Rehan Aziz; Kirsten Wilkins; Rajesh R Tampi",
+      "journal": "Ann Gen Psychiatry",
+      "year": 2007,
+      "doi": "10.1186/1744-859x-6-15",
+      "pmid": "17565679",
+      "pmcid": "PMC1906781",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17565679/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 11,
+      "title": "[DGRW-update: neurology--from empirical strategies towards evidence based interventions].",
+      "authors": "W Schupp",
+      "journal": "Rehabilitation (Stuttg)",
+      "year": 2011,
+      "doi": "10.1055/s-0031-1285916",
+      "pmid": "22134865",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22134865/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 12,
+      "title": "Clinical implications of head trauma in frontotemporal dementia and primary progressive aphasia.",
+      "authors": "Breton M Asken; Jessica M Bove; Russell M Bauer; Jeremy A Tanner; Kaitlin B Casaletto; Adam M Staffaroni; Lawren VandeVrede; Michael L Alosco; Jesse B Mez; Robert A Stern; Bruce L Miller; Lea T Grinberg; Adam L Boxer; Maria Luisa Gorno-Tempini; Howie J Rosen; Gil D Rabinovici; Joel H Kramer",
+      "journal": "Alzheimers Res Ther",
+      "year": 2024,
+      "doi": "10.1186/s13195-024-01553-1",
+      "pmid": "39210451",
+      "pmcid": "PMC11363650",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39210451/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 13,
+      "title": "Factors associated with overall functional disability one year after traumatic brain injury.",
+      "authors": "Helena Fraga Maia; Inês Dourado; Rita de Cássia Pereira Fernandes; Guilherme Loureiro Werneck",
+      "journal": "Salud Colect",
+      "year": 2013,
+      "doi": "10.18294/sc.2013.190",
+      "pmid": "24500547",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24500547/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 14,
+      "title": "Traumatic brain injury in veterans of the wars in Iraq and Afghanistan: communication disorders stratified by severity of brain injury.",
+      "authors": "Rocío S Norman; Carlos A Jaramillo; Megan Amuan; Margaret Ann Wells; Blessen C Eapen; Mary Jo Pugh",
+      "journal": "Brain Inj",
+      "year": 2013,
+      "doi": "10.3109/02699052.2013.834380",
+      "pmid": "24131337",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24131337/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 15,
+      "title": "Optimal intervention intensity in speech-language pathology: discoveries, challenges, and unchartered territories.",
+      "authors": "Elise Baker",
+      "journal": "Int J Speech Lang Pathol",
+      "year": 2012,
+      "doi": "10.3109/17549507.2012.717967",
+      "pmid": "22974107",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22974107/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 16,
+      "title": "An examination of co-occurring conditions and management of psychotropic medication use in soldiers with traumatic brain injury.",
+      "authors": "Abimbola Farinde",
+      "journal": "J Trauma Nurs",
+      "year": 2014,
+      "doi": "10.1097/jtn.0000000000000058",
+      "pmid": "25023837",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25023837/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 17,
+      "title": "Co-morbid seizures in frontotemporal dementia: What do they tell us?",
+      "authors": "Syeda Amrah Hashmi; Mark Quigg; Anelyssa D'Abreu; Carol Manning; Jaideep Kapur; Ifrah Zawar",
+      "journal": "Epilepsy Res",
+      "year": 2025,
+      "doi": "10.1016/j.eplepsyres.2025.107640",
+      "pmid": "40834836",
+      "pmcid": "PMC13054647",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40834836/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 18,
+      "title": "Operative and nonoperative linguistic outcomes in brain injury patients.",
+      "authors": "Shahrokh Yousefzade Chabok; Sara Ramezani Kapourchali; Alia Saberi; Zahra Mohtasham-Amiri",
+      "journal": "J Neurol Sci",
+      "year": 2012,
+      "doi": "10.1016/j.jns.2012.02.009",
+      "pmid": "22418055",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22418055/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 19,
+      "title": "War-related traumatic brain injury in Gaza: a multi-center prospective analysis of patterns and outcomes.",
+      "authors": "Baker Abojarad; Ahmed J H Elhissi; Belal Aldabbour",
+      "journal": "Scand J Trauma Resusc Emerg Med",
+      "year": 2025,
+      "doi": "10.1186/s13049-025-01477-1",
+      "pmid": "41068941",
+      "pmcid": "PMC12512489",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41068941/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 20,
+      "title": "[Sinking skin flap syndrome].",
+      "authors": "C de Quintana-Schmidt; P Clavel-Laria; C Asencio-Cortes; J M Vendrell-Brucet; J Molet-Teixido",
+      "journal": "Rev Neurol",
+      "year": 2011,
+      "doi": "",
+      "pmid": "21563117",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21563117/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 21,
+      "title": "[Alterations of symptoms with borderline personality disorder after fronto-temporal traumatic brain injury. A case study].",
+      "authors": "Kazuyuki Ohara; Rie Nishii; Takaya Nakajima; Masahiro Kokai; Yoshio Morita",
+      "journal": "Seishin Shinkeigaku Zasshi",
+      "year": 2004,
+      "doi": "",
+      "pmid": "15179796",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15179796/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 22,
+      "title": "Vocational outcome of aphasic patients following severe traumatic brain injury.",
+      "authors": "M Gil; M Cohen; C Korn; Z Groswasser",
+      "journal": "Brain Inj",
+      "year": 1996,
+      "doi": "10.1080/026990596124700",
+      "pmid": "8680391",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8680391/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 23,
+      "title": "The diagnostic intersection of cognitive-communication disorders and aphasia secondary to TBI.",
+      "authors": "André Lindsey; Ann Guernon; Monica Stika; Theresa Bender Pape",
+      "journal": "Int J Lang Commun Disord",
+      "year": 2023,
+      "doi": "10.1111/1460-6984.12770",
+      "pmid": "36068952",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36068952/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 24,
+      "title": "Naming Impairment and Language Disturbance During Inpatient Rehabilitation for Traumatic Brain Injury: Implications for Assessment and Intervention.",
+      "authors": "Kimberly L Frey; Natalie Gilmore; David B Arciniegas; Michael Makley; Mitch Sevigny; Elise Bogart; Joanne Steel; Leanne Togher",
+      "journal": "Am J Speech Lang Pathol",
+      "year": 2026,
+      "doi": "10.1044/2025_ajslp-25-00241",
+      "pmid": "41499659",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41499659/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 25,
+      "title": "Motor cortex stimulation for central pain following a traumatic brain injury.",
+      "authors": "Byung Chul Son; Sang Won Lee; Eun Seok Choi; Jae Hoon Sung; Jae Taek Hong",
+      "journal": "Pain",
+      "year": 2006,
+      "doi": "10.1016/j.pain.2006.02.028",
+      "pmid": "16616421",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16616421/",
+      "file": null,
+      "note": null
+    }
+  ]
+}

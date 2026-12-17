@@ -1,0 +1,599 @@
+{
+  "project": "失语症全病因流行病学与疾病负担/2026-12-17_失语症全病因流行病学与疾病负担_2",
+  "generatedAt": "2026-12-17T21:48:58+08:00",
+  "tool": "lky-search v1.0.0",
+  "kind": "search",
+  "query": "(aphasia[Title]) AND (prevalence[Title/Abstract] OR incidence[Title/Abstract] OR epidemiology[Title/Abstract])",
+  "sources": [
+    "pubmed"
+  ],
+  "sort": "relevance",
+  "filters": {
+    "year_from": 1990,
+    "year_to": null
+  },
+  "outputLayout": {
+    "notes": "*.md",
+    "pdfs": "PDFs/",
+    "data": "results.{csv,ris,bib,json}"
+  },
+  "fullTextPolicy": "本技能只判定 OA；付费与 CNKI 全文由 nature-downloader 获取",
+  "summary": {
+    "total": 30,
+    "with_doi": 29,
+    "open_access": 0
+  },
+  "errors": [],
+  "results": [
+    {
+      "index": 1,
+      "title": "Aphasia in Alzheimer's disease: Frequency and characteristics.",
+      "authors": "Yuto Masuda; Masaki Kamiya; Ikue Ueda; Takako Yoshimura; Aiko Osawa; Shinichiro Maeshima",
+      "journal": "Geriatr Gerontol Int",
+      "year": 2024,
+      "doi": "10.1111/ggi.15010",
+      "pmid": "39528228",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39528228/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 2,
+      "title": "Poststroke aphasia : epidemiology, pathophysiology and treatment.",
+      "authors": "Marcelo L Berthier",
+      "journal": "Drugs Aging",
+      "year": 2005,
+      "doi": "10.2165/00002512-200522020-00006",
+      "pmid": "15733022",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15733022/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 3,
+      "title": "Rehabilitation of aphasia.",
+      "authors": "Anna Basso; Margaret Forbes; François Boller",
+      "journal": "Handb Clin Neurol",
+      "year": 2013,
+      "doi": "10.1016/b978-0-444-52901-5.00027-7",
+      "pmid": "23312652",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23312652/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 4,
+      "title": "Expert Group Meeting on Aphasia: A Report.",
+      "authors": "Apoorva Pauranik; Annamma George; Aparna Sahu; Ashima Nehra; Avanthi Paplikar; Chitralekha Bhat; Gopee Krishnan; Harsimar Kaur; Jitendra Saini; P A Suresh; Pawan Ojha; Pinky Singh; Pratap Sancheti; Prathibha Karanth; P S Mathuranath; Satyapal Goswami; Sonal Chitnis; N Sundar; Suvarna Alladi; Yasmeen Faroqi-Shah",
+      "journal": "Ann Indian Acad Neurol",
+      "year": 2019,
+      "doi": "10.4103/aian.aian_330_18",
+      "pmid": "31007423",
+      "pmcid": "PMC6472241",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31007423/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 5,
+      "title": "[Crossed Aphasia].",
+      "authors": "Martin Schorl; Britta Förster; Ines Kropff; Mauricio Parra Vasquez",
+      "journal": "Fortschr Neurol Psychiatr",
+      "year": 2017,
+      "doi": "10.1055/s-0042-119028",
+      "pmid": "28114692",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28114692/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 6,
+      "title": "Aphasia in bilinguals.",
+      "authors": "B Ramamurthi; P Chari",
+      "journal": "Acta Neurochir Suppl (Wien)",
+      "year": 1993,
+      "doi": "10.1007/978-3-7091-9239-9_10",
+      "pmid": "8498202",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8498202/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 7,
+      "title": "Incidence of Aphasia in Ischemic Stroke.",
+      "authors": "Angelina Grönberg; Ingrid Henriksson; Martin Stenman; Arne G Lindgren",
+      "journal": "Neuroepidemiology",
+      "year": 2022,
+      "doi": "10.1159/000524206",
+      "pmid": "35320798",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35320798/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 8,
+      "title": "Rehabilitation of post-stroke aphasia in Ghana.",
+      "authors": "Keren Kankam; Laura Murray",
+      "journal": "Int J Lang Commun Disord",
+      "year": 2024,
+      "doi": "10.1111/1460-6984.13000",
+      "pmid": "38156768",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38156768/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 9,
+      "title": "[Aphasia in elderly patients].",
+      "authors": "Olivier Moreaud; Danielle David; Marie-Pierre Brutti-Mairesse; Matthieu Debray; Armelle Mémin",
+      "journal": "Psychol Neuropsychiatr Vieil",
+      "year": 2010,
+      "doi": "10.1684/pnv.2009.0185",
+      "pmid": "20215098",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20215098/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 10,
+      "title": "Echolalia in patients with primary progressive aphasia.",
+      "authors": "Shoko Ota; Shigenori Kanno; Ayumi Morita; Wataru Narita; Nobuko Kawakami; Kazuo Kakinuma; Yumiko Saito; Erena Kobayashi; Toru Baba; Osamu Iizuka; Yoshiyuki Nishio; Minoru Matsuda; Hayato Odagiri; Keiko Endo; Kentaro Takanami; Etsuro Mori; Kyoko Suzuki",
+      "journal": "Eur J Neurol",
+      "year": 2021,
+      "doi": "10.1111/ene.14673",
+      "pmid": "33305428",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33305428/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 11,
+      "title": "Depression and Subthreshold Depression in Stroke-Related Aphasia.",
+      "authors": "Sameer A Ashaie; Rosalind Hurwitz; Leora R Cherney",
+      "journal": "Arch Phys Med Rehabil",
+      "year": 2019,
+      "doi": "10.1016/j.apmr.2019.01.024",
+      "pmid": "30831094",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30831094/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 12,
+      "title": "Progress in Primary Progressive Aphasia: A Review.",
+      "authors": "Andrew Kertesz; Elizabeth Finger; David G Munoz",
+      "journal": "Cogn Behav Neurol",
+      "year": 2024,
+      "doi": "10.1097/wnn.0000000000000365",
+      "pmid": "38498721",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38498721/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 13,
+      "title": "Aphasia in Patients with Intracranial Tumors.",
+      "authors": "Jasmina Klebic; Mirela Duranovic; Emir Tupkovic; Rusmir Softić; Senada Selmanović; Anida Sehanovic; Amila Tokic; Nedim Srabovic",
+      "journal": "Mater Sociomed",
+      "year": 2025,
+      "doi": "10.5455/msm.2025.37.220-223",
+      "pmid": "41623536",
+      "pmcid": "PMC12858259",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41623536/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 14,
+      "title": "Delivering for aphasia.",
+      "authors": "Chris Code; Brian Petheram",
+      "journal": "Int J Speech Lang Pathol",
+      "year": 2011,
+      "doi": "10.3109/17549507.2010.520090",
+      "pmid": "21329405",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21329405/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 15,
+      "title": "Post-stroke acquired childhood aphasia. A scoping review.",
+      "authors": "Giulia Gilardone; Mauro Viganò; Dario Cassinelli; Francesca Maria Fumagalli; Irene Calvo; Marco Gilardone; Matteo Sozzi; Massimo Corbo",
+      "journal": "Child Neuropsychol",
+      "year": 2023,
+      "doi": "10.1080/09297049.2022.2156992",
+      "pmid": "36548197",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36548197/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 16,
+      "title": "[Legal Capacity in patients with post-stroke-aphasia].",
+      "authors": "Andrea Dreßing; Cornelius Weiller; Klaus Foerster; Harald Dreßing",
+      "journal": "Fortschr Neurol Psychiatr",
+      "year": 2018,
+      "doi": "10.1055/a-0695-9104",
+      "pmid": "30616256",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30616256/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 17,
+      "title": "[Hearing disorders in aphasia].",
+      "authors": "A K Läßig; S Kreter; S Nospes; A Keilmann",
+      "journal": "Laryngorhinootologie",
+      "year": 2013,
+      "doi": "10.1055/s-0033-1347201",
+      "pmid": "23900924",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23900924/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 18,
+      "title": "Semantic variant primary progressive aphasia with ANXA11 p.D40G.",
+      "authors": "Sun Min Lee; Soo Jin Yoon; Kyung Won Park; Ahro Kim; Hee Jin Kim; Na-Yeon Jung; Hyemin Jang; William W Seeley; Young-Eun Kim; So Young Moon; Eun-Joo Kim; Longitudinal study of Early onset dementia And Family members (LEAF) investigators",
+      "journal": "Alzheimers Dement",
+      "year": 2025,
+      "doi": "10.1002/alz.14566",
+      "pmid": "40042459",
+      "pmcid": "PMC11881632",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40042459/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 19,
+      "title": "Crossed aphasia in Chinese: a clinical survey.",
+      "authors": "Y H Hu; Y G Qiou; G Q Zhong",
+      "journal": "Brain Lang",
+      "year": 1990,
+      "doi": "10.1016/0093-934x(90)90144-6",
+      "pmid": "1704810",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1704810/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 20,
+      "title": "Implementing a Standardized Assessment Battery for Aphasia in Acute Care.",
+      "authors": "Sofia Vallila-Rohter; Laura Kasparian; Olga Kaminski; Megan Schliep; Semra Koymen",
+      "journal": "Semin Speech Lang",
+      "year": 2018,
+      "doi": "10.1055/s-0037-1608857",
+      "pmid": "29359304",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29359304/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 21,
+      "title": "Incidence and Symptomatology of Vascular Crossed Aphasia in Bengali.",
+      "authors": "Durjoy Lahiri; Souvik Dubey; Vishal M Sawale; Gautam Das; Biman K Ray; Suparna Chatterjee; Alfredo Ardila",
+      "journal": "Cogn Behav Neurol",
+      "year": 2019,
+      "doi": "10.1097/wnn.0000000000000210",
+      "pmid": "31800486",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31800486/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 22,
+      "title": "Metacognitive Strategy Training Is Feasible for People With Aphasia.",
+      "authors": "Jessica Kersey; William S Evans; Katie Mullen; Annette Askren; Robert Cavanaugh; Sarah E Wallace; William D Hula; Michael Walsh Dickey; Lauren Terhorst; Elizabeth Skidmore",
+      "journal": "OTJR (Thorofare N J)",
+      "year": 2021,
+      "doi": "10.1177/15394492211023196",
+      "pmid": "34176360",
+      "pmcid": "PMC8478802",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34176360/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 23,
+      "title": "Aphasia in patients with ischemic stroke.",
+      "authors": "Dragutin Kadojić; Bibijana Rostohar Bijelić; Ruzica Radanović; Mirko Porobić; Julija Rimac; Marinko Dikanović",
+      "journal": "Acta Clin Croat",
+      "year": 2012,
+      "doi": "",
+      "pmid": "23115946",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23115946/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 24,
+      "title": "Words fail: Lesion-symptom mapping of errors of omission in post-stroke aphasia.",
+      "authors": "Qi Chen; Erica Middleton; Daniel Mirman",
+      "journal": "J Neuropsychol",
+      "year": 2019,
+      "doi": "10.1111/jnp.12148",
+      "pmid": "29411521",
+      "pmcid": "PMC6367056",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29411521/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 25,
+      "title": "Dysgraphia Phenotypes in Native Chinese Speakers With Primary Progressive Aphasia.",
+      "authors": "Boon Lead Tee; Li Ying Lorinda Kwan-Chen; Ta-Fu Chen; Connie T Y Yan; Joshua Tsoh; Andrew Lung-Tat Chan; Adrian Wong; Raymond Y Lo; Chien Long Lu; Pei-Ning Wang; YiChen Lee; Fanpei G Yang; Giovanni Battistella; Isabel Elaine Allen; Nina F Dronkers; Bruce L Miller; Maria Luisa Gorno-Tempini",
+      "journal": "Neurology",
+      "year": 2022,
+      "doi": "10.1212/wnl.0000000000200350",
+      "pmid": "35410909",
+      "pmcid": "PMC9162166",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35410909/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 26,
+      "title": "Memory Resilience in Alzheimer Disease With Primary Progressive Aphasia.",
+      "authors": "M-Marsel Mesulam; Christina Coventry; Alan Kuang; Eileen H Bigio; Qinwen Mao; Margaret E Flanagan; Tamar Gefen; Jaiashre Sridhar; Changiz Geula; Hui Zhang; Sandra Weintraub; Emily J Rogalski",
+      "journal": "Neurology",
+      "year": 2021,
+      "doi": "10.1212/wnl.0000000000011397",
+      "pmid": "33441454",
+      "pmcid": "PMC8105903",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33441454/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 27,
+      "title": "Single-word comprehension deficits in the nonfluent variant of primary progressive aphasia.",
+      "authors": "Jolien Schaeverbeke; Silvy Gabel; Karen Meersmans; Rose Bruffaerts; Antonietta Gabriella Liuzzi; Charlotte Evenepoel; Eva Dries; Karen Van Bouwel; Anne Sieben; Yolande Pijnenburg; Ronald Peeters; Guy Bormans; Koen Van Laere; Michel Koole; Patrick Dupont; Rik Vandenberghe",
+      "journal": "Alzheimers Res Ther",
+      "year": 2018,
+      "doi": "10.1186/s13195-018-0393-8",
+      "pmid": "30021613",
+      "pmcid": "PMC6052568",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30021613/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 28,
+      "title": "The course of primary progressive aphasia diagnosis: a cross-sectional study.",
+      "authors": "A Mouton; A Plonka; R Fabre; T M Tran; P Robert; J Macoir; V Manera; A Gros",
+      "journal": "Alzheimers Res Ther",
+      "year": 2022,
+      "doi": "10.1186/s13195-022-01007-6",
+      "pmid": "35538502",
+      "pmcid": "PMC9092839",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35538502/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 29,
+      "title": "Aphasia in acute stroke: incidence, determinants, and recovery.",
+      "authors": "P M Pedersen; H S Jørgensen; H Nakayama; H O Raaschou; T S Olsen",
+      "journal": "Ann Neurol",
+      "year": 1995,
+      "doi": "10.1002/ana.410380416",
+      "pmid": "7574464",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7574464/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 30,
+      "title": "Binary reversals: a diagnostic sign in primary progressive aphasia.",
+      "authors": "Eoin Mulroy; Lucy B Core; Anthipa Chokesuwattanaskul; Jeremy Cs Johnson; Phillip D Fletcher; Charles R Marshall; Anna Volkmer; Jonathan D Rohrer; Chris Jd Hardy; Martin N Rossor; Jason D Warren",
+      "journal": "J Neurol Neurosurg Psychiatry",
+      "year": 2024,
+      "doi": "10.1136/jnnp-2023-331662",
+      "pmid": "38071563",
+      "pmcid": "PMC11041576",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38071563/",
+      "file": null,
+      "note": null
+    }
+  ]
+}
