@@ -1,0 +1,510 @@
+{
+  "project": "失语症流行病学与疾病负担/2026-12-17_失语症流行病学与疾病负担",
+  "generatedAt": "2026-12-17T20:18:23+08:00",
+  "tool": "lky-search v1.0.0",
+  "kind": "search",
+  "query": "\"aphasia\" AND (\"disease burden\" OR DALY OR prevalence OR incidence) AND (global OR worldwide)",
+  "sources": [
+    "pubmed",
+    "europepmc",
+    "openalex",
+    "crossref",
+    "arxiv",
+    "semanticscholar"
+  ],
+  "sort": "cited",
+  "filters": {
+    "year_from": 2012,
+    "year_to": null
+  },
+  "outputLayout": {
+    "notes": "*.md",
+    "pdfs": "PDFs/",
+    "data": "results.{csv,ris,bib,json}"
+  },
+  "fullTextPolicy": "本技能只判定 OA；付费与 CNKI 全文由 nature-downloader 获取",
+  "summary": {
+    "total": 25,
+    "with_doi": 25,
+    "open_access": 3
+  },
+  "errors": [],
+  "results": [
+    {
+      "index": 1,
+      "title": "Incidence, prevalence, and global burden of schizophrenia - data, with critical appraisal, from the Global Burden of Disease (GBD) 2019",
+      "authors": "Marco Solmi; Georgios Seitidis; Dimitris Mavridis; Christoph U. Correll; Elena Dragioti; Synthia Guimond; Lauri Tuominen; Aroldo Dargél; Andre F. Carvalho; Michele Fornaro; Michael Maes; Francesco Monaco; Minjin Song; Jae Il Shin; Samuele Cortese",
+      "journal": "Molecular Psychiatry",
+      "year": 2023,
+      "doi": "10.1038/s41380-023-02138-4",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 630,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1038/s41380-023-02138-4",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 2,
+      "title": "Trend analysis of cardiovascular disease mortality, incidence, and mortality-to-incidence ratio: results from global burden of disease study 2017",
+      "authors": "Maedeh Amini; Farid Zayeri; Masoud Salehi",
+      "journal": "BMC Public Health",
+      "year": 2021,
+      "doi": "10.1186/s12889-021-10429-0",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 603,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1186/s12889-021-10429-0",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 3,
+      "title": "Spinal Cord Injury: The Global Incidence, Prevalence, and Disability From the Global Burden of Disease Study 2019",
+      "authors": "Weizhong Ding; Shian Hu; Pengju Wang; Honglei Kang; Renpeng Peng; Yimin Dong; Feng Li",
+      "journal": "Spine",
+      "year": 2022,
+      "doi": "10.1097/brs.0000000000004417",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 484,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1097/brs.0000000000004417",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 4,
+      "title": "Socioeconomic status and stroke incidence, prevalence, mortality, and worldwide burden: an ecological analysis from the Global Burden of Disease Study 2017",
+      "authors": "Abolfazl Avan; Hadi Digaleh; Mario Di Napoli; Saverio Stranges; Reza Behrouz; Golnaz Shojaeianbabaei; Amin Amiri; Reza Tabrizi; Naghmeh Mokhber; J. David Spence; Mahmoud Reza Azarpazhooh",
+      "journal": "BMC Medicine",
+      "year": 2019,
+      "doi": "10.1186/s12916-019-1397-3",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 448,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1186/s12916-019-1397-3",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 5,
+      "title": "Faculty Opinions recommendation of Global, regional, and national incidence, prevalence, and years lived with disability for 328 diseases and injuries for 195 countries, 1990-2016: a systematic analysis for the Global Burden of Disease Study 2016.",
+      "authors": "Yuguang Huang; Xiaohan Xu",
+      "journal": "Faculty Opinions – Post-Publication Peer Review of the Biomedical Literature",
+      "year": 2020,
+      "doi": "10.3410/f.731220250.793569875",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 221,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.3410/f.731220250.793569875",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 6,
+      "title": "The Baffling Case of Ischemic Stroke Disappearance from the Casualty Department in the COVID-19 Era",
+      "authors": "Nicola Morelli; Eugenia Rota; Chiara Terracciano; Paolo Immovilli; Marco Spallazzi; Davide Colombi; Domenica Zaino; Emanuele Michieletti; Donata Guidetti",
+      "journal": "European Neurology",
+      "year": 2020,
+      "doi": "10.1159/000507666",
+      "pmid": "32289789",
+      "pmcid": "7179532",
+      "arxiv": "",
+      "citations": 203,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1159/000507666",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 7,
+      "title": "Past, Present, and Future of Non-invasive Brain Stimulation Approaches to Treat Cognitive Impairment in Neurodegenerative Diseases: Time for a Comprehensive Critical Review",
+      "authors": "Clara Sanches; Chloé Stengel; Juliette Godard; Justine Mertz; Marc Teichmann; Raffaella Migliaccio; Antoni Valero‐Cabré",
+      "journal": "Frontiers in Aging Neuroscience",
+      "year": 2021,
+      "doi": "10.3389/fnagi.2020.578339",
+      "pmid": "33551785",
+      "pmcid": "7854576",
+      "arxiv": "",
+      "citations": 136,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.3389/fnagi.2020.578339",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 8,
+      "title": "Epidemiology of myelin oligodendrocyte glycoprotein antibody-associated disease: a review of prevalence and incidence worldwide",
+      "authors": "Jyh Yung Hor; Kazuo Fujihara",
+      "journal": "Frontiers in Neurology",
+      "year": 2023,
+      "doi": "10.3389/fneur.2023.1260358",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 122,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.3389/fneur.2023.1260358",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 9,
+      "title": "Global and national prevalence of nonalcoholic fatty liver disease in adolescents: An analysis of the global burden of disease study 2019",
+      "authors": "Phillipp Hartmann; Xinlian Zhang; Rohit Loomba; Bernd Schnabl",
+      "journal": "Hepatology",
+      "year": 2023,
+      "doi": "10.1097/hep.0000000000000383",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 84,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1097/hep.0000000000000383",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 10,
+      "title": "Incidence and Prevalence of Frontotemporal Dementia: A Systematic Review and Meta-Analysis.",
+      "authors": "Daniele Urso; Stefano Giannoni-Luza; Carol Brayne; Nicolas Ray; Giancarlo Logroscino",
+      "journal": "JAMA Neurol",
+      "year": 2025,
+      "doi": "10.1001/jamaneurol.2025.3307",
+      "pmid": "40920400",
+      "pmcid": "PMC12418226",
+      "arxiv": "",
+      "citations": 67,
+      "openAccess": true,
+      "sources": [
+        "pubmed",
+        "openalex"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40920400/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 11,
+      "title": "Global Patterns of Trends in Incidence and Mortality of Dengue, 1990–2019: An Analysis Based on the Global Burden of Disease Study",
+      "authors": "Irena Ilic; Milena Ilic",
+      "journal": "Medicina",
+      "year": 2024,
+      "doi": "10.3390/medicina60030425",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 47,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.3390/medicina60030425",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 12,
+      "title": "Difference Between Various Countries in Mortality and Incidence Rate of the Atrial Fibrillation Based on Human Development Index in Worldwide: Data From Global Burden of Disease 2010-2019",
+      "authors": "Farzaneh Karamitanha; Farzane Ahmadi; Hamidreza Fallahabadi",
+      "journal": "Current Problems in Cardiology",
+      "year": 2023,
+      "doi": "10.1016/j.cpcardiol.2022.101438",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 47,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/j.cpcardiol.2022.101438",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 13,
+      "title": "Global, regional, and national caries of permanent teeth incidence, prevalence, and disability-adjusted life years, 1990-2021: analysis for the global burden of disease study",
+      "authors": "Zhiyuan Li; Chenhang Yu; Huan Chen",
+      "journal": "BMC Oral Health",
+      "year": 2025,
+      "doi": "10.1186/s12903-025-06086-z",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 37,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1186/s12903-025-06086-z",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 14,
+      "title": "Incidence, prevalence and disability of spinal cord injury in China from 1990 to 2019: a systematic analysis of the Global Burden of Disease Study 2019",
+      "authors": "Shian Hu; Pengju Wang; Yimin Dong; Feng Li",
+      "journal": "European Spine Journal",
+      "year": 2022,
+      "doi": "10.1007/s00586-022-07441-2",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 34,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1007/s00586-022-07441-2",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 15,
+      "title": "The incidence, prevalence, and health burden of hip fractures in China: Data from the global burden of disease study 2019",
+      "authors": "Wenyu Yang; Guanghui Li; Jie Liu",
+      "journal": "Preventive Medicine Reports",
+      "year": 2024,
+      "doi": "10.1016/j.pmedr.2024.102622",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 30,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/j.pmedr.2024.102622",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 16,
+      "title": "Burden of psoriasis in young adults worldwide from the global burden of disease study 2019",
+      "authors": "Yuanchen Zhang; Shuai Dong; Yuan Ma; Yan Mou",
+      "journal": "Frontiers in Endocrinology",
+      "year": 2024,
+      "doi": "10.3389/fendo.2024.1308822",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 26,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.3389/fendo.2024.1308822",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 17,
+      "title": "Human immunodeficiency virus/acquired immunodeficiency syndrome prevalence, incidence, and mortality in China, 1990 to 2017: a secondary analysis of the Global Burden of Disease Study 2017 data",
+      "authors": "Xue-Jiao Liu; Jennifer M. McGoogan; Zun-You Wu",
+      "journal": "Chinese Medical Journal",
+      "year": 2021,
+      "doi": "10.1097/cm9.0000000000001447",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 24,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1097/cm9.0000000000001447",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 18,
+      "title": "Global, regional, and national burden of incidence, prevalence, and years lived with disability for facial fractures from 1990 to 2019: a systematic analysis for the Global Burden of Disease study 2019",
+      "authors": "Yi Yi; Xiao He; Yiping Wu; Dawei Wang",
+      "journal": "BMC Oral Health",
+      "year": 2024,
+      "doi": "10.1186/s12903-024-04206-9",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 19,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1186/s12903-024-04206-9",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 19,
+      "title": "Disease burden of hematological malignancies worldwide, in China and in the United States based on the GLOBOCAN 2022 and Global Burden of Disease 2021 data",
+      "authors": "Minghao Lin; Wei Sun; Xiaojun Huang; Xiangyu Zhao",
+      "journal": "Chinese Medical Journal",
+      "year": 2026,
+      "doi": "10.1097/cm9.0000000000003969",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 18,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1097/cm9.0000000000003969",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 20,
+      "title": "Incidence, mortality, and global burden of retinoblastoma in 204 countries worldwide from 1990 to 2021: Data and systematic analysis from the Global Burden of Disease Study 2021",
+      "authors": "Linyan Wang; Jianing Chen; Yunhan Shen; Grace Loy Ming Hooi; Shuohan Wu; Feng Xu; Hao Pei; Jianpeng Sheng; Tiansheng Zhu; Juan Ye",
+      "journal": "Neoplasia",
+      "year": 2025,
+      "doi": "10.1016/j.neo.2024.101107",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 15,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/j.neo.2024.101107",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 21,
+      "title": "Trends and patterns in stroke incidence, mortality, DALYs and case-fatality by sociodemographic index worldwide: an age-period-cohort analysis using the Global Burden of Disease 2019 study",
+      "authors": "Zhenkun Wang; Youzhen Hu; Chuanhua Yu; Fang Peng",
+      "journal": "Public Health",
+      "year": 2023,
+      "doi": "10.1016/j.puhe.2023.07.034",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 14,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/j.puhe.2023.07.034",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 22,
+      "title": "The trend of incidence, prevalence, and DALY of multiple sclerosis in the Middle East and Northern Africa region compared to global, West Europe and, Iran's corresponding values during 1990–2017: Retrieved from global burden of diseases data",
+      "authors": "Hedayat Abbastabar; Sama Bitarafan; Zinat Mohammadpour; Seyed Ehsan Mohammadianinejad; Mohammad Hossein Harirchian",
+      "journal": "Multiple Sclerosis and Related Disorders",
+      "year": 2021,
+      "doi": "10.1016/j.msard.2021.102949",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 14,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/j.msard.2021.102949",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 23,
+      "title": "Global burden and trends of gout incidence and prevalence",
+      "authors": "Shuai Jin; Yuhan Wang; Shuangtong Yan; Xiaomin Fu; Xiaodong Hu; Zhaohui Lyu; Hongzhou Liu",
+      "journal": "Chinese Medical Journal",
+      "year": 2025,
+      "doi": "10.1097/cm9.0000000000003631",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 13,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1097/cm9.0000000000003631",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 24,
+      "title": "Incidence, prevalence, and causes of spinal injuries in China, 1990–2019: Findings from the Global Burden of Disease Study 2019",
+      "authors": "Chenjun Liu; Tingling Xu; Weiwei Xia; Shuai Xu; Zhenqi Zhu; Maigeng Zhou; Haiying Liu",
+      "journal": "Chinese Medical Journal",
+      "year": 2024,
+      "doi": "10.1097/cm9.0000000000003045",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 12,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1097/cm9.0000000000003045",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 25,
+      "title": "Prevalence, incidence, gender and age distribution, and economic burden of psoriasis worldwide and in Kazakhstan",
+      "authors": "Aidar Dairov; Assel Issabekova; Aliya Sekenova; Miras Shakhatbayev; Vyacheslav Ogay",
+      "journal": "Journal of Clinical Medicine of Kazakhstan",
+      "year": 2024,
+      "doi": "10.23950/jcmk/14497",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 12,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.23950/jcmk/14497",
+      "file": null,
+      "note": null
+    }
+  ]
+}
