@@ -1,0 +1,276 @@
+{
+  "project": "失语症流行病学与疾病负担/2026-12-17_失语症流行病学与疾病负担_5",
+  "generatedAt": "2026-12-17T20:31:28+08:00",
+  "tool": "lky-search v1.0.0",
+  "kind": "search",
+  "query": "(aphasia[Title/Abstract]) AND (stroke[Title/Abstract]) AND (\"quality of life\"[Title/Abstract]) AND (systematic review[Publication Type] OR meta-analysis[Publication Type])",
+  "sources": [
+    "pubmed"
+  ],
+  "sort": "relevance",
+  "filters": {
+    "year_from": 2010,
+    "year_to": null
+  },
+  "outputLayout": {
+    "notes": "*.md",
+    "pdfs": "PDFs/",
+    "data": "results.{csv,ris,bib,json}"
+  },
+  "fullTextPolicy": "本技能只判定 OA；付费与 CNKI 全文由 nature-downloader 获取",
+  "summary": {
+    "total": 13,
+    "with_doi": 12,
+    "open_access": 0
+  },
+  "errors": [],
+  "results": [
+    {
+      "index": 1,
+      "title": "Prevalence, risk factors, and outcomes of dysphagia after stroke: a systematic review and meta-analysis.",
+      "authors": "Wenjing Song; Minmin Wu; Haoran Wang; Ruifeng Pang; Luwen Zhu",
+      "journal": "Front Neurol",
+      "year": 2024,
+      "doi": "10.3389/fneur.2024.1403610",
+      "pmid": "39087010",
+      "pmcid": "PMC11288910",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39087010/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 2,
+      "title": "Speech rehabilitation in dysarthria after stroke: a systematic review of the studies.",
+      "authors": "Rita Chiaramonte; Piero Pavone; Michele Vecchio",
+      "journal": "Eur J Phys Rehabil Med",
+      "year": 2020,
+      "doi": "10.23736/s1973-9087.20.06185-7",
+      "pmid": "32434313",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32434313/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 3,
+      "title": "Music interventions for acquired brain injury.",
+      "authors": "Wendy L Magee; Imogen Clark; Jeanette Tamplin; Joke Bradt",
+      "journal": "Cochrane Database Syst Rev",
+      "year": 2017,
+      "doi": "10.1002/14651858.cd006787.pub3",
+      "pmid": "28103638",
+      "pmcid": "PMC6464962",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28103638/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 4,
+      "title": "Efficacy of rTMS in treating functional impairment in post-stroke patients: a systematic review and meta-analysis.",
+      "authors": "Xiaodong Duan; Delong Huang; Haoshu Zhong; Junhao Wu; Zhihan Xiao; Peng Yang; Yuanhang Han; Haodong Jiang; Ping Zhou; Xi Liu",
+      "journal": "Neurol Sci",
+      "year": 2024,
+      "doi": "10.1007/s10072-024-07455-2",
+      "pmid": "38512529",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38512529/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 5,
+      "title": "Prevalence of depression in post-stroke aphasia: systematic review and meta-analysis.",
+      "authors": "Amy Vogel-Eyny; Ye-Jee Jung; JungMoon Hyun; Eleanor Siegle; Aisha Haroun; Samsun Nahar; Sarah Sarkas; Stewart A Shankman; Samantha Slattery; Sameer Ashaie",
+      "journal": "BMC Neurol",
+      "year": 2025,
+      "doi": "10.1186/s12883-025-04570-1",
+      "pmid": "41388458",
+      "pmcid": "PMC12825268",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41388458/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 6,
+      "title": "Effectiveness of Acupuncture for Poststroke Aphasia: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+      "authors": "Yu Zhang; Zhijie Wang; Xudong Jiang; Zimeng Lv; Lin Wang; Liming Lu",
+      "journal": "Complement Med Res",
+      "year": 2021,
+      "doi": "10.1159/000512672",
+      "pmid": "34161953",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34161953/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 7,
+      "title": "[Prevalence and associated factors of anger post stroke: a systematic review].",
+      "authors": "Sònia Ramos-Perdigués; Anna Mané-Santacana; Luis Pintor-Pérez",
+      "journal": "Rev Neurol",
+      "year": 2015,
+      "doi": "",
+      "pmid": "26005071",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26005071/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 8,
+      "title": "Constraint and multimodal approaches to therapy for chronic aphasia: A systematic review and meta-analysis.",
+      "authors": "John E Pierce; Maya Menahemi-Falkov; Robyn O'Halloran; Leanne Togher; Miranda L Rose",
+      "journal": "Neuropsychol Rehabil",
+      "year": 2019,
+      "doi": "10.1080/09602011.2017.1365730",
+      "pmid": "28920522",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28920522/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 9,
+      "title": "Effect of mobile application types on stroke rehabilitation: a systematic review.",
+      "authors": "Stephen G Szeto; Hoyee Wan; Mohammad Alavinia; Sean Dukelow; Heather MacNeill",
+      "journal": "J Neuroeng Rehabil",
+      "year": 2023,
+      "doi": "10.1186/s12984-023-01124-9",
+      "pmid": "36694257",
+      "pmcid": "PMC9872745",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36694257/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 10,
+      "title": "Effect of three rehabilitation methods combined with transcranial electromagnetic stimulation on post-stroke aphasia: a RCT network meta-analysis.",
+      "authors": "Xinyu Lin; Haojie Li; Xie Wu; Rui Huang",
+      "journal": "Front Neurol",
+      "year": 2025,
+      "doi": "10.3389/fneur.2025.1600065",
+      "pmid": "40496125",
+      "pmcid": "PMC12150856",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40496125/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 11,
+      "title": "Stroke risk following bee and wasp stings: a systematic review of ischemic and hemorrhagic events.",
+      "authors": "Jorge Vasconez-Gonzalez; Juan S Izquierdo-Condoy; Karen Delgado-Moreira; María de Lourdes Noboa-Lasso; Esteban Gamez-Rivera; Camila Salazar-Santoliva; María Belén Lopez-Molina; Esteban Ortiz-Prado",
+      "journal": "Front Toxicol",
+      "year": 2025,
+      "doi": "10.3389/ftox.2025.1632308",
+      "pmid": "40927590",
+      "pmcid": "PMC12415000",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40927590/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 12,
+      "title": "Positive effects of speech and language therapy group interventions in primary progressive aphasia: A systematic review.",
+      "authors": "Miyuki Watanabe; Jade Cartwright; John E Pierce",
+      "journal": "Int J Lang Commun Disord",
+      "year": 2024,
+      "doi": "10.1111/1460-6984.13031",
+      "pmid": "38602276",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38602276/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 13,
+      "title": "Telehealth versus face-to-face delivery of speech language pathology services: A systematic review and meta-analysis.",
+      "authors": "Anna M Scott; Justin Clark; Magnolia Cardona; Tiffany Atkins; Ruwani Peiris; Hannah Greenwood; Rachel Wenke; Elizabeth Cardell; Paul Glasziou",
+      "journal": "J Telemed Telecare",
+      "year": 2025,
+      "doi": "10.1177/1357633x241272976",
+      "pmid": "39387166",
+      "pmcid": "PMC12408928",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39387166/",
+      "file": null,
+      "note": null
+    }
+  ]
+}

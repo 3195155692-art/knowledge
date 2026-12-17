@@ -1,0 +1,238 @@
+{
+  "project": "失语症流行病学与疾病负担/2026-12-17_失语症流行病学与疾病负担_6",
+  "generatedAt": "2026-12-17T20:31:28+08:00",
+  "tool": "lky-search v1.0.0",
+  "kind": "search",
+  "query": "(aphasia[Title/Abstract]) AND (stroke[Title/Abstract]) AND (prevalence[Title/Abstract] OR incidence[Title/Abstract]) AND (China[Title/Abstract] OR Chinese[Title/Abstract])",
+  "sources": [
+    "pubmed"
+  ],
+  "sort": "relevance",
+  "filters": {
+    "year_from": 2000,
+    "year_to": null
+  },
+  "outputLayout": {
+    "notes": "*.md",
+    "pdfs": "PDFs/",
+    "data": "results.{csv,ris,bib,json}"
+  },
+  "fullTextPolicy": "本技能只判定 OA；付费与 CNKI 全文由 nature-downloader 获取",
+  "summary": {
+    "total": 11,
+    "with_doi": 11,
+    "open_access": 0
+  },
+  "errors": [],
+  "results": [
+    {
+      "index": 1,
+      "title": "Development and application of a Chinese Version of the Language Screening Test (CLAST) in post-stroke patients.",
+      "authors": "Mingyao Sun; Zhouwei Zhan; Bijuan Chen; Jiawei Xin; Xiaochun Chen; Erhan Yu; Lizhen Lin; Raoli He; Xiaodong Pan",
+      "journal": "Medicine (Baltimore)",
+      "year": 2020,
+      "doi": "10.1097/md.0000000000022165",
+      "pmid": "32925781",
+      "pmcid": "PMC7489636",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32925781/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 2,
+      "title": "Prevalence of post-stroke cognitive impairment and associated risk factors in Chinese stroke survivors.",
+      "authors": "Janita Pak Chun Chau; Suzanne Hoi Shan Lo; Jie Zhao; Kai Chow Choi; Laveeza Butt; Alexander Yuk Lun Lau; Vincent Chung Tong Mok; Zoe Ching Man Kwok; David R Thompson",
+      "journal": "J Neurol Sci",
+      "year": 2023,
+      "doi": "10.1016/j.jns.2023.122805",
+      "pmid": "37995462",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37995462/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 3,
+      "title": "A study on predicting the length of hospital stay for Chinese patients with ischemic stroke based on the XGBoost algorithm.",
+      "authors": "Rui Chen; Shengfa Zhang; Jie Li; Dongwei Guo; Weijun Zhang; Xiaoying Wang; Donghua Tian; Zhiyong Qu; Xiaohua Wang",
+      "journal": "BMC Med Inform Decis Mak",
+      "year": 2023,
+      "doi": "10.1186/s12911-023-02140-4",
+      "pmid": "36949434",
+      "pmcid": "PMC10031936",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36949434/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 4,
+      "title": "Incidence and influencing factors of urinary incontinence in stroke patients: A meta-analysis.",
+      "authors": "Shuyao Wang; Hua Kang; Qingyuan Wang; Dan Wang; Lizi Hu; Jiaojiao Kou; Zijiang Yang",
+      "journal": "Neurourol Urodyn",
+      "year": 2024,
+      "doi": "10.1002/nau.25398",
+      "pmid": "38247371",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38247371/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 5,
+      "title": "Dysgraphia Phenotypes in Native Chinese Speakers With Primary Progressive Aphasia.",
+      "authors": "Boon Lead Tee; Li Ying Lorinda Kwan-Chen; Ta-Fu Chen; Connie T Y Yan; Joshua Tsoh; Andrew Lung-Tat Chan; Adrian Wong; Raymond Y Lo; Chien Long Lu; Pei-Ning Wang; YiChen Lee; Fanpei G Yang; Giovanni Battistella; Isabel Elaine Allen; Nina F Dronkers; Bruce L Miller; Maria Luisa Gorno-Tempini",
+      "journal": "Neurology",
+      "year": 2022,
+      "doi": "10.1212/wnl.0000000000200350",
+      "pmid": "35410909",
+      "pmcid": "PMC9162166",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35410909/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 6,
+      "title": "Prevalence and risk factors of urinary incontinence for post-stroke inpatients in Southern China.",
+      "authors": "Wenzhi Cai; Juan Wang; Li Wang; Jingxin Wang; Li Guo",
+      "journal": "Neurourol Urodyn",
+      "year": 2015,
+      "doi": "10.1002/nau.22551",
+      "pmid": "24375823",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24375823/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 7,
+      "title": "A retrospective study on the prevalence and risk factors of neurogenic lower urinary tract dysfunction for acute ischemic stroke in China: A case-control study.",
+      "authors": "Fengming Hao; Shuxian Li; Lanlan Yu; Yingjie Hu; Ling Chen; Wenzhi Cai",
+      "journal": "Investig Clin Urol",
+      "year": 2024,
+      "doi": "10.4111/icu.20240006",
+      "pmid": "38978217",
+      "pmcid": "PMC11231667",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38978217/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 8,
+      "title": "The efficacy and safety of acupuncture combined with language training for motor aphasia after stroke: study protocol for a multicenter randomized sham-controlled trial.",
+      "authors": "Shizhe Deng; Bomo Sang; Boxuan Li; Hai Lu; Lili Zhang; Guang Tian; Ting Hao; Yufeng Zhang; Lei Shi; Kaihang Sun; Te Ba; Feng Li; Ying Kong; Mengni Qin; Jianli Zhang; Xiaofeng Zhao; Zhihong Meng",
+      "journal": "Trials",
+      "year": 2022,
+      "doi": "10.1186/s13063-022-06280-2",
+      "pmid": "35773693",
+      "pmcid": "PMC9245218",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35773693/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 9,
+      "title": "Mycoplasma Pneumoniae-Associated Arterial Ischemic Stroke in Pediatric Patients: Clinical Manifestations and Neuroimaging Findings.",
+      "authors": "Zemou Yu; Lingbing Meng; Jingjing Jia; Weihua Zhang; Hui Xiong; Fang Fang; Jiuwei Li; Xiuwei Zhuo",
+      "journal": "Pediatr Neurol",
+      "year": 2026,
+      "doi": "10.1016/j.pediatrneurol.2025.10.016",
+      "pmid": "41273855",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41273855/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 10,
+      "title": "Predictive Factors for Nasogastric Tube Removal in Post-Stroke Patients.",
+      "authors": "Shu-Ting Chuang; Ya-Hui Yen; Honda Hsu; Ming-Wei Lai; Yu-Fang Hung; Sen-Wei Tsai",
+      "journal": "Medicina (Kaunas)",
+      "year": 2023,
+      "doi": "10.3390/medicina59020368",
+      "pmid": "36837569",
+      "pmcid": "PMC9960104",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36837569/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 11,
+      "title": "Stratified Efficacy and Peripheral Neuroinflammatory Mechanisms of Jin's Tongue Triple Acupuncture as Adjunctive Therapy for Subacute Post-Stroke Broca Aphasia: A 1:1 PSM Retrospective Cohort Study.",
+      "authors": "Tian Ma; Huating Zhou; Yabo Liu; Xianglin Cheng; Ming Li",
+      "journal": "J Mol Neurosci",
+      "year": 2026,
+      "doi": "10.1007/s12031-026-02585-y",
+      "pmid": "42622743",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42622743/",
+      "file": null,
+      "note": null
+    }
+  ]
+}

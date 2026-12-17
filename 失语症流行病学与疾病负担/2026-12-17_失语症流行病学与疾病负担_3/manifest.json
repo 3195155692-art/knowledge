@@ -1,0 +1,316 @@
+{
+  "project": "失语症流行病学与疾病负担/2026-12-17_失语症流行病学与疾病负担_3",
+  "generatedAt": "2026-12-17T20:31:18+08:00",
+  "tool": "lky-search v1.0.0",
+  "kind": "search",
+  "query": "post-stroke aphasia healthcare utilization cost economic burden",
+  "sources": [
+    "pubmed",
+    "openalex",
+    "crossref"
+  ],
+  "sort": "relevance",
+  "filters": {
+    "year_from": 2010,
+    "year_to": null
+  },
+  "outputLayout": {
+    "notes": "*.md",
+    "pdfs": "PDFs/",
+    "data": "results.{csv,ris,bib,json}"
+  },
+  "fullTextPolicy": "本技能只判定 OA；付费与 CNKI 全文由 nature-downloader 获取",
+  "summary": {
+    "total": 15,
+    "with_doi": 15,
+    "open_access": 8
+  },
+  "errors": [],
+  "results": [
+    {
+      "index": 1,
+      "title": "The economic burden of stroke: a systematic review of cost of illness studies",
+      "authors": "Ștefan Strilciuc; Diana Alecsandra Grad; Constantin Radu; Diana Chira; Adina Stan; Marius Ungureanu; Adrian Gheorghe; Dafin Fior Muresanu",
+      "journal": "Journal of Medicine and Life",
+      "year": 2021,
+      "doi": "10.25122/jml-2021-0361",
+      "pmid": "35027963",
+      "pmcid": "8742896",
+      "arxiv": "",
+      "citations": 316,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.25122/jml-2021-0361",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 2,
+      "title": "Cost effectiveness of aphasia computer treatment versus usual stimulation or attention control long term post stroke",
+      "authors": "Elizabeth Cross",
+      "journal": "http://isrctn.org/&gt;",
+      "year": 2014,
+      "doi": "10.1186/isrctn68798818",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1186/isrctn68798818",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 3,
+      "title": "Embracing virtual reality in rehabilitation of post-stroke aphasia",
+      "authors": "Vanja Kljajević",
+      "journal": "Digital Health",
+      "year": 2024,
+      "doi": "10.1177/20552076241271823",
+      "pmid": "39221089",
+      "pmcid": "11363242",
+      "arxiv": "",
+      "citations": 10,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1177/20552076241271823",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 4,
+      "title": "Disentangling aphasia treatment and spontaneous recovery in post-stroke aphasia recovery.",
+      "authors": "",
+      "journal": "Comment Group",
+      "year": 2023,
+      "doi": "10.1161/comment.6073a03abe25b8000148b4cb",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1161/comment.6073a03abe25b8000148b4cb",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 5,
+      "title": "More than a communication disorder: inequities in the financial toxicity of post-stroke aphasia",
+      "authors": "Molly Jacobs; Charles Ellis",
+      "journal": "Frontiers in Stroke",
+      "year": 2025,
+      "doi": "10.3389/fstro.2024.1507025",
+      "pmid": "41542241",
+      "pmcid": "12802754",
+      "arxiv": "",
+      "citations": 10,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.3389/fstro.2024.1507025",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 6,
+      "title": "Household Economic Burden and Healthcare Utilization Among Adults With Type 2 Diabetes Mellitus: A Hospital-Based Cost-of-Illness Study in Rural North India",
+      "authors": "Manish Kundu; Shalini Ray; Manisha Singh; Saranya K",
+      "journal": "Cureus",
+      "year": 2026,
+      "doi": "10.7759/cureus.114390",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.7759/cureus.114390",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 7,
+      "title": "A pilot economic evaluation of a feasibility trial for SUpporting wellbeing through PEeR-Befriending (SUPERB) for post-stroke aphasia",
+      "authors": "Chris Flood; Nicholas Behn; Jane Marshall; Alan Simpson; Sarah Northcott; Shirley Thomas; Kimberley Goldsmith; Sally Jane McVicker; Mireia Jofre‐Bonet; Katerina Hilari",
+      "journal": "Clinical Rehabilitation",
+      "year": 2022,
+      "doi": "10.1177/02692155211063554",
+      "pmid": "35108114",
+      "pmcid": "8941719",
+      "arxiv": "",
+      "citations": 4,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1177/02692155211063554",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 8,
+      "title": "Examining the fracture-related cost burden and healthcare resource utilization post-menopause in the u.s. Medicare population",
+      "authors": "L Xie; A Keshishian; J Du; O Baser",
+      "journal": "Value in Health",
+      "year": 2015,
+      "doi": "10.1016/j.jval.2015.03.619",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/j.jval.2015.03.619",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 9,
+      "title": "Effectiveness of AI-Assisted Digital Therapies for Post-Stroke Aphasia Rehabilitation: A Systematic Review",
+      "authors": "Yamil Liscano; Lina Marcela Bernal Sandoval; Jhony Alejandro Díaz-Vallejo",
+      "journal": "Brain Sciences",
+      "year": 2025,
+      "doi": "10.3390/brainsci15091007",
+      "pmid": "41008367",
+      "pmcid": "12468904",
+      "arxiv": "",
+      "citations": 17,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.3390/brainsci15091007",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 10,
+      "title": "A reply to “Disentangling aphasia treatment and spontaneous recovery in post-stroke aphasia recovery.”",
+      "authors": "",
+      "journal": "Comment Group",
+      "year": 2023,
+      "doi": "10.1161/comment.60c23cf37f357a0001a01e02",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1161/comment.60c23cf37f357a0001a01e02",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 11,
+      "title": "Association between post-stroke depressiveness and the utilization of healthcare services three months after the stroke",
+      "authors": "Raphaela Artner; Christine Meisinger; Michael Ertl; Markus K. Naumann; Jakob Linseisen; Timo Schmitz",
+      "journal": "Scientific Reports",
+      "year": 2025,
+      "doi": "10.1038/s41598-025-12875-x",
+      "pmid": "40753106",
+      "pmcid": "12318013",
+      "arxiv": "",
+      "citations": 6,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1038/s41598-025-12875-x",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 12,
+      "title": "Improving Lexicosemantic Impairments in Post-Stroke Aphasia Using rTMS Targeting the Right Anterior Temporal Lobe",
+      "authors": "Sophie Arheix-Parras; Sophia Moore; Rutvik H. Desai",
+      "journal": "",
+      "year": 2025,
+      "doi": "10.20944/preprints202512.1767.v1",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.20944/preprints202512.1767.v1",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 13,
+      "title": "High-Intensity Aphasia Therapy Is Cost-Effective in People With Poststroke Aphasia: Evidence From the COMPARE Trial",
+      "authors": "Joosup Kim; Miranda L. Rose; John E. Pierce; Lyndsey Nickels; David Andrew Copland; Leanne Togher; Erin Godecke; Marcus Meinzer; Tapan Rai; Melanie Hurley; Abby M. Foster; Marcella Carragher; Cassie Wilcox; Dominique Ann-Michele Cadilhac",
+      "journal": "Stroke",
+      "year": 2024,
+      "doi": "10.1161/strokeaha.123.045183",
+      "pmid": "38328930",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 13,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1161/strokeaha.123.045183",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 14,
+      "title": "Sentence therapy for post-stroke aphasia: UTILISE telerehabilitation",
+      "authors": "Rosemary Varley",
+      "journal": "http://isrctn.com/",
+      "year": 2023,
+      "doi": "10.1186/isrctn11888024",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1186/isrctn11888024",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 15,
+      "title": "Protocol for exploring pathways to equitable outcomes in post-stroke aphasia and dysphagia",
+      "authors": "Charles Ellis; Marcello Perraillon; Richard C. Lindrooth; Molly Jacobs; Karen Wheeler‐Hegland; Anouk L. Grubaugh; Candice J. Adams-Mitchell",
+      "journal": "PLoS ONE",
+      "year": 2024,
+      "doi": "10.1371/journal.pone.0308963",
+      "pmid": "39331674",
+      "pmcid": "11433118",
+      "arxiv": "",
+      "citations": 1,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "http://dx.doi.org/10.1371/journal.pone.0308963",
+      "file": null,
+      "note": null
+    }
+  ]
+}

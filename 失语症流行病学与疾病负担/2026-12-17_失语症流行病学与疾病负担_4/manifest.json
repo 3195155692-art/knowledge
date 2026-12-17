@@ -1,0 +1,219 @@
+{
+  "project": "失语症流行病学与疾病负担/2026-12-17_失语症流行病学与疾病负担_4",
+  "generatedAt": "2026-12-17T20:31:26+08:00",
+  "tool": "lky-search v1.0.0",
+  "kind": "search",
+  "query": "(aphasia[Title/Abstract]) AND (stroke[Title/Abstract]) AND (cost[Title/Abstract] OR costs[Title/Abstract] OR economic[Title/Abstract] OR expenditure[Title/Abstract])",
+  "sources": [
+    "pubmed"
+  ],
+  "sort": "relevance",
+  "filters": {
+    "year_from": 2010,
+    "year_to": null
+  },
+  "outputLayout": {
+    "notes": "*.md",
+    "pdfs": "PDFs/",
+    "data": "results.{csv,ris,bib,json}"
+  },
+  "fullTextPolicy": "本技能只判定 OA；付费与 CNKI 全文由 nature-downloader 获取",
+  "summary": {
+    "total": 10,
+    "with_doi": 10,
+    "open_access": 0
+  },
+  "errors": [],
+  "results": [
+    {
+      "index": 1,
+      "title": "Multimodal comprehension in left hemisphere stroke patients.",
+      "authors": "Gabriella Vigliocco; Anna Krason; Harrison Stoll; Alessandro Monti; Laurel J Buxbaum",
+      "journal": "Cortex",
+      "year": 2020,
+      "doi": "10.1016/j.cortex.2020.09.025",
+      "pmid": "33161278",
+      "pmcid": "PMC8105917",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33161278/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 2,
+      "title": "Using experience-based codesign to coproduce aphasia rehabilitation services: study protocol.",
+      "authors": "Lisa Anemaat; Victoria J Palmer; David A Copland; Kathryn Mainstone; Kent Druery; Julia Druery; Bruce Aisthorpe; Geoffrey Binge; Penelope Mainstone; Sarah J Wallace",
+      "journal": "BMJ Open",
+      "year": 2021,
+      "doi": "10.1136/bmjopen-2020-047398",
+      "pmid": "34794985",
+      "pmcid": "PMC8603293",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34794985/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 3,
+      "title": "Bilingualism delays the onset of behavioral but not aphasic forms of frontotemporal dementia.",
+      "authors": "Suvarna Alladi; Thomas H Bak; Mekala Shailaja; Divyaraj Gollahalli; Amulya Rajan; Bapiraju Surampudi; Michael Hornberger; Vasanta Duggirala; Jaydip Ray Chaudhuri; Subhash Kaul",
+      "journal": "Neuropsychologia",
+      "year": 2017,
+      "doi": "10.1016/j.neuropsychologia.2017.03.021",
+      "pmid": "28322905",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28322905/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 4,
+      "title": "Behavioural activation therapy for post-stroke depression: the BEADS feasibility RCT.",
+      "authors": "Shirley A Thomas; Avril Er Drummond; Nadina B Lincoln; Rebecca L Palmer; Roshan das Nair; Nicholas R Latimer; Gemma L Hackney; Laura Mandefield; Stephen J Walters; Rachael D Hatton; Cindy L Cooper; Timothy F Chater; Timothy J England; Patrick Callaghan; Elizabeth Coates; Katie E Sutherland; Sarah Jacob Eshtan; Gogem Topcu",
+      "journal": "Health Technol Assess",
+      "year": 2019,
+      "doi": "10.3310/hta23470",
+      "pmid": "31524133",
+      "pmcid": "PMC6766780",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31524133/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 5,
+      "title": "Language-Specific Dual-Task Effects After Stroke: A Systematic Review.",
+      "authors": "Christos Salis; Rawand Jarrar; Laura L Murray",
+      "journal": "J Speech Lang Hear Res",
+      "year": 2023,
+      "doi": "10.1044/2023_jslhr-23-00006",
+      "pmid": "37418751",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37418751/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 6,
+      "title": "Screening tests for aphasia in patients with stroke: a systematic review.",
+      "authors": "Hanane El Hachioui; Evy G Visch-Brink; Lonneke M L de Lau; Mieke W M E van de Sandt-Koenderman; Femke Nouwens; Peter J Koudstaal; Diederik W J Dippel",
+      "journal": "J Neurol",
+      "year": 2017,
+      "doi": "10.1007/s00415-016-8170-8",
+      "pmid": "27260296",
+      "pmcid": "PMC5306063",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27260296/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 7,
+      "title": "Economic evaluation of the Very Early Rehabilitation in SpEech (VERSE) intervention.",
+      "authors": "J Kim; G Sookram; E Godecke; E Brogan; E Armstrong; F Ellery; T Rai; M L Rose; N Ciccone; S Middleton; A Holland; G J Hankey; J Bernhardt; D A Cadilhac",
+      "journal": "Top Stroke Rehabil",
+      "year": 2024,
+      "doi": "10.1080/10749357.2023.2229039",
+      "pmid": "37415422",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37415422/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 8,
+      "title": "Quantifier processing and semantic flexibility in patients with aphasia.",
+      "authors": "Birte Reißner; Wiebke Grohmann; Natalja Peiseler; João Pinho; Katja Hußmann; Cornelius J Werner; Stefan Heim",
+      "journal": "Front Psychol",
+      "year": 2024,
+      "doi": "10.3389/fpsyg.2024.1328853",
+      "pmid": "39100551",
+      "pmcid": "PMC11294751",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39100551/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 9,
+      "title": "A randomized controlled trial of very early rehabilitation in speech after stroke.",
+      "authors": "Erin Godecke; Elizabeth A Armstrong; Tapan Rai; Sandy Middleton; Natalie Ciccone; Anne Whitworth; Miranda Rose; Audrey Holland; Fiona Ellery; Graeme J Hankey; Dominique A Cadilhac; Julie Bernhardt",
+      "journal": "Int J Stroke",
+      "year": 2016,
+      "doi": "10.1177/1747493016641116",
+      "pmid": "27151156",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27151156/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 10,
+      "title": "Does mode of administration affect health-related quality-of-life outcomes after stroke?",
+      "authors": "Anna Caute; Sarah Northcott; Lisa Clarkson; Tim Pring; Katerina Hilari",
+      "journal": "Int J Speech Lang Pathol",
+      "year": 2012,
+      "doi": "10.3109/17549507.2012.663789",
+      "pmid": "22472032",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22472032/",
+      "file": null,
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "project": "失语症流行病学与疾病负担/2026-12-17_失语症流行病学与疾病负担_2",
+  "generatedAt": "2026-12-17T20:31:17+08:00",
+  "tool": "lky-search v1.0.0",
+  "kind": "search",
+  "query": "post-stroke aphasia health-related quality of life systematic review meta-analysis",
+  "sources": [
+    "pubmed",
+    "openalex",
+    "crossref"
+  ],
+  "sort": "relevance",
+  "filters": {
+    "year_from": 2010,
+    "year_to": null
+  },
+  "outputLayout": {
+    "notes": "*.md",
+    "pdfs": "PDFs/",
+    "data": "results.{csv,ris,bib,json}"
+  },
+  "fullTextPolicy": "本技能只判定 OA；付费与 CNKI 全文由 nature-downloader 获取",
+  "summary": {
+    "total": 15,
+    "with_doi": 15,
+    "open_access": 5
+  },
+  "errors": [],
+  "results": [
+    {
+      "index": 1,
+      "title": "Demographic, clinical, communication and psychosocial factors associated with health-related quality of life in adults with post-stroke aphasia: a systematic review and meta-analysis",
+      "authors": "GHIZLAN AMZIRENE",
+      "journal": "Open Science Framework",
+      "year": 2026,
+      "doi": "10.17605/osf.io/d3myu",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.17605/osf.io/d3myu",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 2,
+      "title": "Prevalence, risk factors, and outcomes of dysphagia after stroke: a systematic review and meta-analysis.",
+      "authors": "Wenjing Song; Minmin Wu; Haoran Wang; Ruifeng Pang; Luwen Zhu",
+      "journal": "Front Neurol",
+      "year": 2024,
+      "doi": "10.3389/fneur.2024.1403610",
+      "pmid": "39087010",
+      "pmcid": "PMC11288910",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39087010/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 3,
+      "title": "Efficacy and safety of mirror neuron rehabilitation therapy for post-stroke aphasia: a systematic review and meta-analysis",
+      "authors": "Yufeng Peng; Kai Li; Shouqiang Huang",
+      "journal": "",
+      "year": 2023,
+      "doi": "10.37766/inplasy2023.4.0054",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.37766/inplasy2023.4.0054",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 4,
+      "title": "What Are the Important Factors in Health-Related Quality of Life for People With Aphasia? A Systematic Review",
+      "authors": "Katerina Hilari; Justin J. Needle; Kirsty Harrison",
+      "journal": "Archives of Physical Medicine and Rehabilitation",
+      "year": 2011,
+      "doi": "10.1016/j.apmr.2011.05.028",
+      "pmid": "22119074",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 408,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1016/j.apmr.2011.05.028",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 5,
+      "title": "European Stroke Organisation (ESO) guideline on aphasia rehabilitation.",
+      "authors": "Marian C Brady; Claire Mills; Hege Prag Øra; Natalia Novaes; Frank Becker; Fofi Constantinidou; Agnes Flöel; Katharina S Sunnerhagen; Jytte Isaksen; Caroline Jagoe; Luis Mt Jesus; Paola Marangolo; Marcus Meinzer; Ineke van der Meulen; Pauline Campbell; Leonard Ho; Salman Hussain; Katerina Hilari",
+      "journal": "Eur Stroke J",
+      "year": 2025,
+      "doi": "10.1177/23969873241311025",
+      "pmid": "40401776",
+      "pmcid": "PMC12098336",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40401776/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 6,
+      "title": "Effects of nonpharmacological interventions on post-stroke quality of life: a systematic review, meta-analysis, and meta-regression",
+      "authors": "Ha-Young Park; Insun Yeom",
+      "journal": "Quality of Life Research",
+      "year": 2026,
+      "doi": "10.1007/s11136-026-04204-0",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 1,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1007/s11136-026-04204-0",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 7,
+      "title": "Dose effects in behavioural treatment of post-stroke aphasia: a systematic review and meta-analysis",
+      "authors": "Sam Harvey; Marcella Carragher; Michael Walsh Dickey; John E. Pierce; Miranda L. Rose",
+      "journal": "Disability and Rehabilitation",
+      "year": 2020,
+      "doi": "10.1080/09638288.2020.1843079",
+      "pmid": "33164590",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 52,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1080/09638288.2020.1843079",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 8,
+      "title": "Efficacy of rTMS in treating functional impairment in post-stroke patients: a systematic review and meta-analysis.",
+      "authors": "Xiaodong Duan; Delong Huang; Haoshu Zhong; Junhao Wu; Zhihan Xiao; Peng Yang; Yuanhang Han; Haodong Jiang; Ping Zhou; Xi Liu",
+      "journal": "Neurol Sci",
+      "year": 2024,
+      "doi": "10.1007/s10072-024-07455-2",
+      "pmid": "38512529",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38512529/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 9,
+      "title": "Effects of Music Therapy on Aphasia and Cognition of Patients with Post-stroke: A Systematic Review and Meta-analysis",
+      "authors": "Dajiao Gong; Fengfang Ye",
+      "journal": "Noise and Health",
+      "year": 2024,
+      "doi": "10.4103/nah.nah_24_24",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 5,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.4103/nah.nah_24_24",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 10,
+      "title": "Prevalence of depression in post-stroke aphasia: systematic review and meta-analysis",
+      "authors": "Amy Vogel-Eyny; Y. Peter Jung; JungMoon Hyun; Eleanor Siegle; Aisha Haroun; Samsun Nahar; Sarah E. Sarkas; Stewart A. Shankman; Samantha Slattery; Sameer A. Ashaie",
+      "journal": "BMC Neurology",
+      "year": 2025,
+      "doi": "10.1186/s12883-025-04570-1",
+      "pmid": "41388458",
+      "pmcid": "12825268",
+      "arxiv": "",
+      "citations": 14,
+      "openAccess": true,
+      "sources": [
+        "openalex",
+        "pubmed"
+      ],
+      "url": "https://doi.org/10.1186/s12883-025-04570-1",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 11,
+      "title": "Head Acupuncture Plus Schuell's Language Rehabilitation for Post-Stroke Aphasia: A Systematic Review and Meta-Analysis of 32 Randomized Controlled Trials.",
+      "authors": "Qin-Wei Fu; Miao Liu; Lan-Zhi Zhang; Hui Yang; Le-Qi Zhang; Sha-Sha Yang; Yan Xie; Xin-Xin Wan; Yong Tang; Qin-Xiu Zhang",
+      "journal": "Chin J Integr Med",
+      "year": 2022,
+      "doi": "10.1007/s11655-022-3722-5",
+      "pmid": "35907173",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35907173/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 12,
+      "title": "Review for \"Effectiveness of antifibrotics on health-related quality of life in patients with interstitial lung disease: a systematic review and meta-analysis\"",
+      "authors": "",
+      "journal": "",
+      "year": 2025,
+      "doi": "10.1177/17534666251390672/v1/review1",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1177/17534666251390672/v1/review1",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 13,
+      "title": "Socioeconomic status and health-related quality of life after stroke: a systematic review and meta-analysis",
+      "authors": "Yichao A Sun; Serah Kalpakavadi; Sarah Jane Prior; Amanda Gay Thrift; Suzanne Waddingham; Hoang Phan; Seana Gall",
+      "journal": "Health and Quality of Life Outcomes",
+      "year": 2023,
+      "doi": "10.1186/s12955-023-02194-y",
+      "pmid": "37875951",
+      "pmcid": "10599023",
+      "arxiv": "",
+      "citations": 58,
+      "openAccess": true,
+      "sources": [
+        "openalex",
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1186/s12955-023-02194-y",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 14,
+      "title": "Constraint and multimodal approaches to therapy for chronic aphasia: A systematic review and meta-analysis.",
+      "authors": "John E Pierce; Maya Menahemi-Falkov; Robyn O'Halloran; Leanne Togher; Miranda L Rose",
+      "journal": "Neuropsychol Rehabil",
+      "year": 2019,
+      "doi": "10.1080/09602011.2017.1365730",
+      "pmid": "28920522",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28920522/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 15,
+      "title": "Treatment of post-stroke aphasia and its induced reorganization of language networks: a systematic review and meta-analysis study",
+      "authors": "Jiangsu Normal University; Luyao Chen; Qin Ye; Zude Zhu",
+      "journal": "",
+      "year": 2022,
+      "doi": "10.37766/inplasy2022.4.0097",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": null,
+      "sources": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.37766/inplasy2022.4.0097",
+      "file": null,
+      "note": null
+    }
+  ]
+}
