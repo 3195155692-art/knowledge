@@ -1,0 +1,110 @@
+{
+  "project": "语言BCI多尺度神经采集/2026-12-21_语言BCI多尺度神经采集_4",
+  "generatedAt": "2026-12-21T23:25:54+08:00",
+  "tool": "lky-search v1.0.0",
+  "kind": "search",
+  "query": "(\"hybrid\" OR \"simultaneous\" OR \"multiscale\" OR \"multi-scale\") AND (\"ECoG\" OR electrocorticography OR \"local field potential\") AND (\"single-unit\" OR \"single neuron\" OR \"intracortical\") AND (speech OR language OR brain-computer interface)",
+  "sources": [
+    "pubmed",
+    "europepmc",
+    "openalex",
+    "semanticscholar"
+  ],
+  "sort": "relevance",
+  "filters": {
+    "year_from": null,
+    "year_to": null
+  },
+  "outputLayout": {
+    "notes": "*.md",
+    "pdfs": "PDFs/",
+    "data": "results.{csv,ris,bib,json}"
+  },
+  "fullTextPolicy": "本技能只判定 OA；付费与 CNKI 全文由 nature-downloader 获取",
+  "summary": {
+    "total": 4,
+    "with_doi": 4,
+    "open_access": 3
+  },
+  "errors": [],
+  "results": [
+    {
+      "index": 1,
+      "title": "A Comb-Shaped Flexible Microelectrode Array for Simultaneous Multi-Scale Cortical Recording.",
+      "authors": "Zhang S; Shan J; Lv S; Liu Y; Miao J; Liu Z; Ning E; Xu Z; Liu J; Wang M; Jin H; Cai X; Song Y",
+      "journal": "Micromachines",
+      "year": 2026,
+      "doi": "10.3390/mi17030301",
+      "pmid": "41900188",
+      "pmcid": "PMC13028170",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "europepmc",
+        "pubmed",
+        "openalex"
+      ],
+      "url": "https://europepmc.org/article/MED/41900188",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 2,
+      "title": "Decoding Speech With Integrated Hybrid Signals Recorded From the Human Ventral Motor Cortex.",
+      "authors": "Kenji Ibayashi; Naoto Kunii; Takeshi Matsuo; Yohei Ishishita; Seijiro Shimada; Kensuke Kawai; Nobuhito Saito",
+      "journal": "Front Neurosci",
+      "year": 2018,
+      "doi": "10.3389/fnins.2018.00221",
+      "pmid": "29674950",
+      "pmcid": "PMC5895763",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29674950/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 3,
+      "title": "Figure 1. Closed-loop architecture of an intention-decoding Brain–Computer Interface.",
+      "authors": "Benu Kesar",
+      "journal": "Figshare",
+      "year": 2026,
+      "doi": "10.6084/m9.figshare.34821801",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.6084/m9.figshare.34821801",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 4,
+      "title": "Figure 1. Closed-loop architecture of an Intention-decoding Brain–Computer Interface.Figure 2:Integrative Multiscale Framework of Cognition (IMFC)",
+      "authors": "Benu Kesar",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "year": 2026,
+      "doi": "10.5281/zenodo.23729078",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.23729078",
+      "file": null,
+      "note": null
+    }
+  ]
+}

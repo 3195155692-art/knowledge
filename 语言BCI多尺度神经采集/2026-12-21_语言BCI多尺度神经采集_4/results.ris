@@ -1,0 +1,74 @@
+TY  - JOUR
+AU  - Zhang S
+AU  - Shan J
+AU  - Lv S
+AU  - Liu Y
+AU  - Miao J
+AU  - Liu Z
+AU  - Ning E
+AU  - Xu Z
+AU  - Liu J
+AU  - Wang M
+AU  - Jin H
+AU  - Cai X
+AU  - Song Y
+TI  - A Comb-Shaped Flexible Microelectrode Array for Simultaneous Multi-Scale Cortical Recording.
+JO  - Micromachines
+AB  - High-resolution, multi-modal neural interfaces are essential for advancing systems neuroscience and brain-computer interface technologies. This study designed and fabricated a 128-channel comb-shaped flexible micro-electrode array. The device integrates a biocompatible Parylene substrate with a flexible thin-film microprobe array, enabling simultaneous recording of electrocorticography (ECoG), intracortical local field potentials (LFP), and neuronal action potentials (spikes) from the cortical surface and superficial layers. Microelectrode sites were modified with platinum black nanoparticles, significantly reducing impedance. In vivo experiments in rats demonstrated the array's ability to capture high-fidelity signals across different recording depths. Key findings included the acquisition of opposing LFP trends and polarity reversals between adjacent channels, reflecting local microcircuit dynamics. The array also reliably recorded neural activity during audiovisual cross-modal sensory stimulation. These results validate the device as an effective tool for multi-scale electrophysiology, successfully balancing high spatial resolution and signal quality with minimal tissue invasiveness, thereby offering significant potential for fundamental research and neural engineering applications.
+PY  - 2026
+DA  - 2026-02-28
+VL  - 17
+IS  - 3
+SP  - 301
+DO  - 10.3390/mi17030301
+AN  - 41900188
+UR  - https://europepmc.org/article/MED/41900188
+PB  - Multidisciplinary Digital Publishing Institute
+LA  - eng
+ER  - 
+
+TY  - JOUR
+AU  - Kenji Ibayashi
+AU  - Naoto Kunii
+AU  - Takeshi Matsuo
+AU  - Yohei Ishishita
+AU  - Seijiro Shimada
+AU  - Kensuke Kawai
+AU  - Nobuhito Saito
+TI  - Decoding Speech With Integrated Hybrid Signals Recorded From the Human Ventral Motor Cortex.
+JO  - Front Neurosci
+AB  - Restoration of speech communication for locked-in patients by means of brain computer interfaces (BCIs) is currently an important area of active research. Among the neural signals obtained from intracranial recordings, single/multi-unit activity (SUA/MUA), local field potential (LFP), and electrocorticography (ECoG) are good candidates for an input signal for BCIs. However, the question of which signal or which combination of the three signal modalities is best suited for decoding speech production remains unverified. In order to record SUA, LFP, and ECoG simultaneously from a highly localized area of human ventral sensorimotor cortex (vSMC), we fabricated an electrode the size of which was 7 by 13 mm containing sparsely arranged microneedle and conventional macro contacts. We determined which signal modality is the most capable of decoding speech production, and tested if the combination of these signals could improve the decoding accuracy of spoken phonemes. Feature vectors were constructed from spike frequency obtained from SUAs and event-related spectral perturbation derived from ECoG and LFP signals, then input to the decoder. The results showed that the decoding accuracy for five spoken vowels was highest when features from multiple signals were combined and optimized for each subject, and reached 59% when averaged across all six subjects. This result suggests that multi-scale signals convey complementary information for speech articulation. The current study demonstrated that simultaneous recording of multi-scale neuronal activities could raise decoding accuracy even though the recording area is limited to a small portion of cortex, which is advantageous for future implementation of speech-assisting BCIs.
+PY  - 2018
+DA  - 2018
+VL  - 12
+SP  - 221
+DO  - 10.3389/fnins.2018.00221
+AN  - 29674950
+UR  - https://pubmed.ncbi.nlm.nih.gov/29674950/
+ER  - 
+
+TY  - JOUR
+AU  - Benu Kesar
+TI  - Figure 1. Closed-loop architecture of an intention-decoding Brain–Computer Interface.
+JO  - Figshare
+AB  - The architecture of a Brain-Computer Interface can be conceptualised as a sequence of transformations (Figure 1). Figure 1. Closed-loop architecture of an intention-decoding Brain–Computer Interface. Neural activity produced during attempted or imagined movement or speech is recorded, preprocessed, decoded into an intended output, and presented to the user. The dashed arrow shows sensory feedback to the user, who adjusts the next attempt. The dotted arrow shows recalibration of the decoder, which uses recorded neural features together with known targets or error signals. Systems based on evoked responses to attended stimuli, follow the same sequence with an attended stimulus in place of attempted movement or speech. fMRI and fNIRS are used mainly in research settings. Abbreviations: ECoG, electrocorticography; EEG, electroencephalography; fMRI, functional magnetic resonance imaging; fNIRS, functional near-infrared spectroscopy. Source: Author’s own work. Figure 2. Integrative multiscale framework of cognition (IMFC). Five levels of organisation are shown, from molecular (Level 1) to cognition and behaviour (Level 5), following the multilevel tradition of cognitive neuroscience. Single-headed vertical arrows between levels denote bottom-up emergence (upward) and top-down constraint (downward). Double-headed arrows denote reciprocal interaction: between each level and the environment (embodiment, experience, learning and rehabilitation), between large-scale networks and dysfunction, and between Level 5 and the models and brain–computer interfaces (output and feedback). Dysfunction is expressed as disturbed coordination of large-scale networks (Level 4) but may originate at any level. Models and brain–computer interfaces record from the system through single-headed arrows toward the interface: intracortical electrodes record single-unit activity (Level 2) and local field potentials (Level 3), ECoG records at Levels 3 and 4, and EEG records at Level 4. Output is produced at Level 5. Feedback to the user (dotted arrow) may engage plasticity at Level 2. Abbreviations: BCI, brain–computer interface; BDNF, brain-derived neurotrophic factor; ECoG, electrocorticography; EEG, electroencephalography; TrkB, tropomyosin receptor kinase B.Source: Author’s own work
+PY  - 2026
+DA  - 2026-10-28
+DO  - 10.6084/m9.figshare.34821801
+UR  - https://doi.org/10.6084/m9.figshare.34821801
+PB  - Figshare (United Kingdom)
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Benu Kesar
+TI  - Figure 1. Closed-loop architecture of an Intention-decoding Brain–Computer Interface.Figure 2:Integrative Multiscale Framework of Cognition (IMFC)
+JO  - Zenodo (CERN European Organization for Nuclear Research)
+AB  - Figure 1. Closed-loop architecture of an Intention-decoding Brain–Computer Interface. Neural activity produced during attempted or imagined movement or speech is recorded, preprocessed, decoded into an intended output, and presented to the user. The dashed arrow shows sensory feedback to the user, who adjusts the next attempt. The dotted arrow shows recalibration of the decoder, which uses recorded neural features together with known targets or error signals. Systems based on evoked responses to attended stimuli, follow the same sequence with an attended stimulus in place of attempted movement or speech. fMRI and fNIRS are used mainly in research settings. Abbreviations: ECoG, electrocorticography; EEG, electroencephalography; fMRI, functional magnetic resonance imaging; fNIRS, functional near-infrared spectroscopy. Source: Author’s own work. Figure 2. Integrative multiscale framework of cognition (IMFC). Five levels of organisation are shown, from molecular (Level 1) to cognition and behaviour (Level 5), following the multilevel tradition of cognitive neuroscience. Single-headed vertical arrows between levels denote bottom-up emergence (upward) and top-down constraint (downward). Double-headed arrows denote reciprocal interaction: between each level and the environment (embodiment, experience, learning and rehabilitation), between large-scale networks and dysfunction, and between Level 5 and the models and brain–computer interfaces (output and feedback). Dysfunction is expressed as disturbed coordination of large-scale networks (Level 4) but may originate at any level. Models and brain–computer interfaces record from the system through single-headed arrows toward the interface: intracortical electrodes record single-unit activity (Level 2) and local field potentials (Level 3), ECoG records at Levels 3 and 4, and EEG records at Level 4. Output is produced at Level 5. Feedback to the user (dotted arrow) may engage plasticity at Level 2. Abbreviations: BCI, brain–computer interface; BDNF, brain-derived neurotrophic factor; ECoG, electrocorticography; EEG, electroencephalography; TrkB, tropomyosin receptor kinase B. Source: Author’s own work
+PY  - 2026
+DA  - 2026-10-13
+DO  - 10.5281/zenodo.23729078
+UR  - https://doi.org/10.5281/zenodo.23729078
+PB  - European Organization for Nuclear Research
+LA  - en
+ER  - 

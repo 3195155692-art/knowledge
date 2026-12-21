@@ -1,0 +1,392 @@
+TY  - JOUR
+AU  - Han-Gyol Yi
+AU  - Matthew K. Leonard
+AU  - E. Chang
+TI  - The Encoding of Speech Sounds in the Superior Temporal Gyrus
+JO  - Neuron
+AB  - Summary The human superior temporal gyrus (STG) is critical for extracting meaningful linguistic features from speech input. Local neural populations are tuned to acoustic-phonetic features of all consonants and vowels, and to dynamic cues for intonational pitch. These populations are embedded throughout broader functional zones that are sensitive to amplitude-based temporal cues. Beyond speech features, STG representations are strongly modulated by learned knowledge and perceptual goals. Currently, a major challenge is to understand how these features are integrated across space and time in the brain during natural speech comprehension. We present a theory that temporally-recurrent connections within STG generate context-dependent phonological representations, spanning longer temporal sequences relevant for coherent percepts of syllables, words, and phrases.
+PY  - 2019
+DA  - 2019-06-01
+DO  - 10.1016/j.neuron.2019.04.023
+AN  - 31220442
+UR  - https://www.semanticscholar.org/paper/814dc708f72c274e83e3947860b954ffcebb23cd
+ER  - 
+
+TY  - JOUR
+AU  - Pierre Gagnepain
+AU  - Richard N. Henson
+AU  - Matthew H. Davis
+TI  - Temporal Predictive Codes for Spoken Words in Auditory Cortex
+JO  - Current Biology
+AB  - Humans can recognize spoken words with unmatched speed and accuracy. Hearing the initial portion of a word such as "formu…" is sufficient for the brain to identify "formula" from the thousands of other words that partially match. Two alternative computational accounts propose that partially matching words (1) inhibit each other until a single word is selected ("formula" inhibits "formal" by lexical competition) or (2) are used to predict upcoming speech sounds more accurately (segment prediction error is minimal after sequences like "formu…"). To distinguish these theories we taught participants novel words (e.g., "formubo") that sound like existing words ("formula") on two successive days. Computational simulations show that knowing "formubo" increases lexical competition when hearing "formu…", but reduces segment prediction error. Conversely, when the sounds in "formula" and "formubo" diverge, the reverse is observed. The time course of magnetoencephalographic brain responses in the superior temporal gyrus (STG) is uniquely consistent with a segment prediction account. We propose a predictive coding model of spoken word recognition in which STG neurons represent the difference between predicted and heard speech sounds. This prediction error signal explains the efficiency of human word recognition and simulates neural responses in auditory regions.
+PY  - 2012
+DA  - 2012-03-16
+VL  - 22
+IS  - 7
+SP  - 615
+EP  - 621
+DO  - 10.1016/j.cub.2012.02.015
+AN  - 22425155
+UR  - https://doi.org/10.1016/j.cub.2012.02.015
+PB  - Elsevier BV
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Matthew K. Leonard
+AU  - L. Gwilliams
+AU  - K. Sellers
+AU  - Jason E. Chung
+AU  - Duo Xu
+AU  - Gavin Mischler
+AU  - N. Mesgarani
+AU  - M. Welkenhuysen
+AU  - Barundeb Dutta
+AU  - Edward F. Chang
+TI  - Large-scale single-neuron speech sound encoding across the depth of human cortex
+JO  - Nature
+AB  - Understanding the neural basis of speech perception requires that we study the human brain both at the scale of the fundamental computational unit of neurons and in their organization across the depth of cortex. Here we used high-density Neuropixels arrays1–3 to record from 685 neurons across cortical layers at nine sites in a high-level auditory region that is critical for speech, the superior temporal gyrus4,5, while participants listened to spoken sentences. Single neurons encoded a wide range of speech sound cues, including features of consonants and vowels, relative vocal pitch, onsets, amplitude envelope and sequence statistics. Neurons at each cross-laminar recording exhibited dominant tuning to a primary speech feature while also containing a substantial proportion of neurons that encoded other features contributing to heterogeneous selectivity. Spatially, neurons at similar cortical depths tended to encode similar speech features. Activity across all cortical layers was predictive of high-frequency field potentials (electrocorticography), providing a neuronal origin for macroelectrode recordings from the cortical surface. Together, these results establish single-neuron tuning across the cortical laminae as an important dimension of speech encoding in human superior temporal gyrus. High-density single-neuron recordings show diverse tuning for acoustic and phonetic features across layers in human auditory speech cortex.
+PY  - 2023
+DA  - 2023-12-13
+VL  - 626
+IS  - 7999
+SP  - 593
+EP  - 602
+DO  - 10.1038/s41586-023-06839-2
+AN  - 38093008
+UR  - https://www.semanticscholar.org/paper/4e8783e214f29a44ad299718c2db961d2ebc26c2
+PB  - Nature Portfolio
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Yulia Oganian
+AU  - E. Chang
+TI  - A speech envelope landmark for syllable encoding in human superior temporal gyrus
+JO  - Science Advances
+AB  - Scientists find how syllable timing and stress are represented in human speech cortex. The most salient acoustic features in speech are the modulations in its intensity, captured by the amplitude envelope. Perceptually, the envelope is necessary for speech comprehension. Yet, the neural computations that represent the envelope and their linguistic implications are heavily debated. We used high-density intracranial recordings, while participants listened to speech, to determine how the envelope is represented in human speech cortical areas on the superior temporal gyrus (STG). We found that a well-defined zone in middle STG detects acoustic onset edges (local maxima in the envelope rate of change). Acoustic analyses demonstrated that timing of acoustic onset edges cues syllabic nucleus onsets, while their slope cues syllabic stress. Synthesized amplitude-modulated tone stimuli showed that steeper slopes elicited greater responses, confirming cortical encoding of amplitude change, not absolute amplitude. Overall, STG encoding of the timing and magnitude of acoustic onset edges underlies the perception of speech temporal structure.
+PY  - 2018
+DA  - 2018-08-09
+DO  - 10.1126/sciadv.aay6279
+AN  - 31976369
+UR  - https://www.semanticscholar.org/paper/50421a944a4014215f50b29d9eb4c6a3f8bf37cd
+ER  - 
+
+TY  - JOUR
+AU  - Liberty S. Hamilton
+AU  - E. Edwards
+AU  - E. Chang
+TI  - A Spatial Map of Onset and Sustained Responses to Speech in the Human Superior Temporal Gyrus.
+JO  - Current Biology
+AB  - To derive meaning from speech, we must extract multiple dimensions of concurrent information from incoming speech signals. That is, equally important to processing phonetic features is the detection of acoustic cues that give structure and context to the information we hear. How the brain organizes this information is unknown. Using data-driven computational methods on high-density intracranial recordings from 27 human participants, we reveal the functional distinction of neural responses to speech in the posterior superior temporal gyrus according to either onset or sustained response profiles. Though similar response types have been observed throughout the auditory system, we found novel evidence for a major spatial parcellation in which a distinct caudal zone detects acoustic onsets and a rostral-surround zone shows sustained, relatively delayed responses to ongoing speech stimuli. While posterior onset and anterior sustained responses are used substantially during natural speech perception, they are not limited to speech stimuli and are seen even for reversed or spectrally rotated speech. Single-electrode encoding of phonetic features in each zone depended upon whether the sound occurred at sentence onset, suggesting joint encoding of phonetic features and their temporal context. Onset responses in the caudal zone could accurately decode sentence and phrase onset boundaries, providing a potentially important internal mechanism for detecting temporal landmarks in speech and other natural sounds. These findings suggest that onset and sustained responses not only define the basic spatial organization of high-order auditory cortex but also have direct implications for how speech information is parsed in the cortex. VIDEO ABSTRACT.
+PY  - 2018
+DA  - 2018-06-01
+DO  - 10.1016/j.cub.2018.04.033
+AN  - 29861132
+UR  - https://www.semanticscholar.org/paper/ce437fb03f4b91f9bbd0ab48ec2639ff585f4995
+ER  - 
+
+TY  - JOUR
+AU  - A. M. Chan
+AU  - A. R. Dykstra
+AU  - Vinay Jayaram
+AU  - Matthew K. Leonard
+AU  - K. Travis
+AU  - B. Gygi
+AU  - J. Baker
+AU  - E. Eskandar
+AU  - L. Hochberg
+AU  - E. Halgren
+AU  - S. Cash
+TI  - Speech-specific tuning of neurons in human superior temporal gyrus.
+JO  - Cerebral Cortex
+AB  - How the brain extracts words from auditory signals is an unanswered question. We recorded approximately 150 single and multi-units from the left anterior superior temporal gyrus of a patient during multiple auditory experiments. Against low background activity, 45% of units robustly fired to particular spoken words with little or no response to pure tones, noise-vocoded speech, or environmental sounds. Many units were tuned to complex but specific sets of phonemes, which were influenced by local context but invariant to speaker, and suppressed during self-produced speech. The firing of several units to specific visual letters was correlated with their response to the corresponding auditory phonemes, providing the first direct neural evidence for phonological recoding during reading. Maximal decoding of individual phonemes and words identities was attained using firing rates from approximately 5 neurons within 200 ms after word onset. Thus, neurons in human superior temporal gyrus use sparse spatially organized population encoding of complex acoustic-phonetic features to help recognize auditory and visual words.
+PY  - 2014
+DA  - 2014-10-01
+VL  - 24
+IS  - 10
+SP  - 2679
+EP  - 2693
+DO  - 10.1093/cercor/bht127
+AN  - 23680841
+UR  - https://www.semanticscholar.org/paper/2cf2667768601a552ea468749dda697d2c3755c2
+PB  - Oxford University Press
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Ilina Bhaya-Grossman
+AU  - E. Chang
+TI  - Speech Computations of the Human Superior Temporal Gyrus
+JO  - Annual Review of Psychology
+AB  - Human speech perception results from neural computations that transform external acoustic speech signals into internal representations of words. The superior temporal gyrus (STG) contains the nonprimary auditory cortex and is a critical locus for phonological processing. Here, we describe how speech sound representation in the STG relies on fundamentally nonlinear and dynamical processes, such as categorization, normalization, contextual restoration, and the extraction of temporal structure. A spatial mosaic of local cortical sites on the STG exhibits complex auditory encoding for distinct acoustic-phonetic and prosodic features. We propose that as a population ensemble, these distributed patterns of neural activity give rise to abstract, higher-order phonemic and syllabic representations that support speech perception. This review presents a multi-scale, recurrent model of phonological processing in the STG, highlighting the critical interface between auditory and language systems.
+PY  - 2021
+DA  - 2021-10-21
+DO  - 10.1146/annurev-psych-022321-035256
+AN  - 34672685
+UR  - https://www.semanticscholar.org/paper/9d682984e5dc8685cd56e59799fadaa16f777339
+ER  - 
+
+TY  - JOUR
+AU  - Patrick W. Hullett
+AU  - Liberty S. Hamilton
+AU  - N. Mesgarani
+AU  - C. Schreiner
+AU  - E. Chang
+TI  - Human Superior Temporal Gyrus Organization of Spectrotemporal Modulation Tuning Derived from Speech Stimuli
+JO  - Journal of Neuroscience
+AB  - The human superior temporal gyrus (STG) is critical for speech perception, yet the organization of spectrotemporal processing of speech within the STG is not well understood. Here, to characterize the spatial organization of spectrotemporal processing of speech across human STG, we use high-density cortical surface field potential recordings while participants listened to natural continuous speech. While synthetic broad-band stimuli did not yield sustained activation of the STG, spectrotemporal receptive fields could be reconstructed from vigorous responses to speech stimuli. We find that the human STG displays a robust anterior–posterior spatial distribution of spectrotemporal tuning in which the posterior STG is tuned for temporally fast varying speech sounds that have relatively constant energy across the frequency axis (low spectral modulation) while the anterior STG is tuned for temporally slow varying speech sounds that have a high degree of spectral variation across the frequency axis (high spectral modulation). This work illustrates organization of spectrotemporal processing in the human STG, and illuminates processing of ethologically relevant speech signals in a region of the brain specialized for speech perception. SIGNIFICANCE STATEMENT Considerable evidence has implicated the human superior temporal gyrus (STG) in speech processing. However, the gross organization of spectrotemporal processing of speech within the STG is not well characterized. Here we use natural speech stimuli and advanced receptive field characterization methods to show that spectrotemporal features within speech are well organized along the posterior-to-anterior axis of the human STG. These findings demonstrate robust functional organization based on spectrotemporal modulation content, and illustrate that much of the encoded information in the STG represents the physical acoustic properties of speech stimuli.
+PY  - 2016
+DA  - 2016-02-10
+DO  - 10.1523/jneurosci.1779-15.2016
+AN  - 26865624
+UR  - https://www.semanticscholar.org/paper/6a39110d032b2f0935207cf00c9aee896c3a3dad
+ER  - 
+
+TY  - JOUR
+AU  - Lizabeth M. Romanski
+TI  - Integration of faces and vocalizations in ventral prefrontal cortex: Implications for the evolution of audiovisual speech
+JO  - Proceedings of the National Academy of Sciences
+AB  - The integration of facial gestures and vocal signals is an essential process in human communication and relies on an interconnected circuit of brain regions, including language regions in the inferior frontal gyrus (IFG). Studies have determined that ventral prefrontal cortical regions in macaques [e.g., the ventrolateral prefrontal cortex (VLPFC)] share similar cytoarchitectonic features as cortical areas in the human IFG, suggesting structural homology. Anterograde and retrograde tracing studies show that macaque VLPFC receives afferents from the superior and inferior temporal gyrus, which provide complex auditory and visual information, respectively. Moreover, physiological studies have shown that single neurons in VLPFC integrate species-specific face and vocal stimuli. Although bimodal responses may be found across a wide region of prefrontal cortex, vocalization responsive cells, which also respond to faces, are mainly found in anterior VLPFC. This suggests that VLPFC may be specialized to process and integrate social communication information, just as the IFG is specialized to process and integrate speech and gestures in the human brain.
+PY  - 2012
+DA  - 2012-06-22
+VL  - 109
+IS  - supplement_1
+SP  - 10717
+EP  - 10724
+DO  - 10.1073/pnas.1204335109
+AN  - 22723356
+UR  - https://doi.org/10.1073/pnas.1204335109
+PB  - National Academy of Sciences
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Sarah K. Wandelt
+AU  - D. Bjånes
+AU  - K. Pejsa
+AU  - B. Lee
+AU  - Charles Y. Liu
+AU  - R. Andersen
+TI  - Representation of internal speech by single neurons in human supramarginal gyrus
+JO  - Nature Human Behaviour
+AB  - Speech brain–machine interfaces (BMIs) translate brain signals into words or audio outputs, enabling communication for people having lost their speech abilities due to diseases or injury. While important advances in vocalized, attempted and mimed speech decoding have been achieved, results for internal speech decoding are sparse and have yet to achieve high functionality. Notably, it is still unclear from which brain areas internal speech can be decoded. Here two participants with tetraplegia with implanted microelectrode arrays located in the supramarginal gyrus (SMG) and primary somatosensory cortex (S1) performed internal and vocalized speech of six words and two pseudowords. In both participants, we found significant neural representation of internal and vocalized speech, at the single neuron and population level in the SMG. From recorded population activity in the SMG, the internally spoken and vocalized words were significantly decodable. In an offline analysis, we achieved average decoding accuracies of 55% and 24% for each participant, respectively (chance level 12.5%), and during an online internal speech BMI task, we averaged 79% and 23% accuracy, respectively. Evidence of shared neural representations between internal speech, word reading and vocalized speech processes was found in participant 1. SMG represented words as well as pseudowords, providing evidence for phonetic encoding. Furthermore, our decoder achieved high classification with multiple internal speech strategies (auditory imagination/visual imagination). Activity in S1 was modulated by vocalized but not internal speech in both participants, suggesting no articulator movements of the vocal tract occurred during internal speech production. This work represents a proof-of-concept for a high-performance internal speech BMI. Wandelt et al. describe a brain–machine interface that captures intracortical neural activity during internal speech (words said within the mind with no associated movement or audio output) and translates those cortical signals into real-time text.
+PY  - 2024
+DA  - 2024-05-13
+DO  - 10.1038/s41562-024-01867-y
+AN  - 38740984
+UR  - https://www.semanticscholar.org/paper/8e61f2afb8b975fe7d08a8c7c3002756d713b560
+ER  - 
+
+TY  - JOUR
+AU  - Yair Lakretz
+AU  - Ori Ossmy
+AU  - Naama Friedmann
+AU  - Roy Mukamel
+AU  - Itzhak Fried
+TI  - Single-cell activity in human STG during perception of phonemes is organized according to manner of articulation
+JO  - NeuroImage
+AB  - One of the central tasks of the human auditory system is to extract sound features from incoming acoustic signals that are most critical for speech perception. Specifically, phonological features and phonemes are the building blocks for more complex linguistic entities, such as syllables, words and sentences. Previous ECoG and EEG studies showed that various regions in the superior temporal gyrus (STG) exhibit selective responses to specific phonological features. However, electrical activity recorded by ECoG or EEG grids reflects average responses of large neuronal populations and is therefore limited in providing insights into activity patterns of single neurons. Here, we recorded spiking activity from 45 units in the STG from six neurosurgical patients who performed a listening task with phoneme stimuli. Fourteen units showed significant responsiveness to the stimuli. Using a Naïve-Bayes model, we find that single-cell responses to phonemes are governed by manner-of-articulation features and are organized according to sonority with two main clusters for sonorants and obstruents. We further find that 'neural similarity' (i.e. the similarity of evoked spiking activity between pairs of phonemes) is comparable to the 'perceptual similarity' (i.e. to what extent two phonemes are judged as sounding similar) based on perceptual confusion, assessed behaviorally in healthy subjects. Thus, phonemes that were perceptually similar also had similar neural responses. Taken together, our findings indicate that manner-of-articulation is the dominant organization dimension of phoneme representations at the single-cell level, suggesting a remarkable consistency across levels of analyses, from the single neuron level to that of large neuronal populations and behavior.
+PY  - 2020
+DA  - 2020-10-24
+VL  - 226
+SP  - 117499
+EP  - 117499
+DO  - 10.1016/j.neuroimage.2020.117499
+AN  - 33186717
+UR  - https://doi.org/10.1016/j.neuroimage.2020.117499
+PB  - Elsevier BV
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - B. Metzger
+AU  - J. Magnotti
+AU  - Zheng-Jia Wang
+AU  - Elizabeth R. Nesbitt
+AU  - P. Karas
+AU  - D. Yoshor
+AU  - M. Beauchamp
+TI  - Responses to Visual Speech in Human Posterior Superior Temporal Gyrus Examined with iEEG Deconvolution
+JO  - Journal of Neuroscience
+AB  - Experimentalists studying multisensory integration compare neural responses to multisensory stimuli with responses to the component modalities presented in isolation. This procedure is problematic for multisensory speech perception since audiovisual speech and auditory-only speech are easily intelligible but visual-only speech is not. To overcome this confound, we developed intracranial encephalography (iEEG) deconvolution. Individual stimuli always contained both auditory and visual speech, but jittering the onset asynchrony between modalities allowed for the time course of the unisensory responses and the interaction between them to be independently estimated. We applied this procedure to electrodes implanted in human epilepsy patients (both male and female) over the posterior superior temporal gyrus (pSTG), a brain area known to be important for speech perception. iEEG deconvolution revealed sustained positive responses to visual-only speech and larger, phasic responses to auditory-only speech. Confirming results from scalp EEG, responses to audiovisual speech were weaker than responses to auditory-only speech, demonstrating a subadditive multisensory neural computation. Leveraging the spatial resolution of iEEG, we extended these results to show that subadditivity is most pronounced in more posterior aspects of the pSTG. Across electrodes, subadditivity correlated with visual responsiveness, supporting a model in which visual speech enhances the efficiency of auditory speech processing in pSTG. The ability to separate neural processes may make iEEG deconvolution useful for studying a variety of complex cognitive and perceptual tasks. SIGNIFICANCE STATEMENT Understanding speech is one of the most important human abilities. Speech perception uses information from both the auditory and visual modalities. It has been difficult to study neural responses to visual speech because visual-only speech is difficult or impossible to comprehend, unlike auditory-only and audiovisual speech. We used intracranial encephalography deconvolution to overcome this obstacle. We found that visual speech evokes a positive response in the human posterior superior temporal gyrus, enhancing the efficiency of auditory speech processing.
+PY  - 2020
+DA  - 2020-04-18
+DO  - 10.1523/jneurosci.0279-20.2020
+AN  - 32727820
+UR  - https://www.semanticscholar.org/paper/d56c9c1c54bc3aa4ae2650b3696b840d8d3eb042
+ER  - 
+
+TY  - JOUR
+AU  - Matteo Vissani
+AU  - Alan Bush
+AU  - Witold J. Lipski
+AU  - Latané Bullock
+AU  - Petra Fischer
+AU  - Clemens Neudorfer
+AU  - Lori L. Holt
+AU  - Julie A. Fiez
+AU  - Robert S. Turner
+AU  - Robert Mark Richardson
+TI  - Spike-phase coupling of subthalamic neurons to posterior perisylvian cortex predicts speech sound accuracy
+JO  - Nature Communications
+AB  - Speech provides a rich context for understanding how cortical interactions with the basal ganglia contribute to unique human behaviors, but opportunities for direct human intracranial recordings across cortical-basal ganglia networks are rare. Here we have recorded electrocorticographic signals in the cortex synchronously with single units in the basal ganglia during awake neurosurgeries where participants spoke syllable repetitions. We have discovered that individual subthalamic nucleus (STN) neurons have transient (200 ms) spike-phase coupling (SPC) events with multiple cortical regions. The spike timing of STN neurons is locked to the phase of theta-alpha oscillations in the supramarginal and posterior superior temporal gyrus during speech planning and production. Speech sound errors occur when this STN-cortical interaction is delayed. Our results suggest that timely interactions between the STN and the posterior perisylvian cortex support auditory-motor coordinate transformation or phonological working memory during speech planning. These findings establish a framework for understanding cortical-basal ganglia interaction in other human behaviors, and additionally indicate that firing-rate based models are insufficient for explaining basal ganglia circuit behavior.
+PY  - 2025
+DA  - 2025-04-09
+VL  - 16
+IS  - 1
+SP  - 3357
+EP  - 3357
+DO  - 10.1038/s41467-025-58781-8
+AN  - 40204804
+UR  - https://doi.org/10.1038/s41467-025-58781-8
+PB  - Nature Portfolio
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Ting Zou
+AU  - Liyuan Li
+AU  - Xinju Huang
+AU  - Chi-Jun Deng
+AU  - Xu-Yang Wang
+AU  - Qing Gao
+AU  - H. Chen
+AU  - Rong Li
+TI  - Dynamic causal modeling analysis reveals the modulation of motor cortex and integration in superior temporal gyrus during multisensory speech perception
+JO  - Cognitive Neurodynamics
+AB  - The processing of speech information from various sensory modalities is crucial for human communication. Both left posterior superior temporal gyrus (pSTG) and motor cortex importantly involve in the multisensory speech perception. However, the dynamic integration of primary sensory regions to pSTG and the motor cortex remain unclear. Here, we implemented a behavioral experiment of classical McGurk effect paradigm and acquired the task functional magnetic resonance imaging (fMRI) data during synchronized audiovisual syllabic perception from 63 normal adults. We conducted dynamic causal modeling (DCM) analysis to explore the cross-modal interactions among the left pSTG, left precentral gyrus (PrG), left middle superior temporal gyrus (mSTG), and left fusiform gyrus (FuG). Bayesian model selection favored a winning model that included modulations of connections to PrG (mSTG → PrG, FuG → PrG), from PrG (PrG → mSTG, PrG → FuG), and to pSTG (mSTG → pSTG, FuG → pSTG). Moreover, the coupling strength of the above connections correlated with behavioral McGurk susceptibility. In addition, significant differences were found in the coupling strength of these connections between strong and weak McGurk perceivers. Strong perceivers modulated less inhibitory visual influence, allowed less excitatory auditory information flowing into PrG, but integrated more audiovisual information in pSTG. Taken together, our findings show that the PrG and pSTG interact dynamically with primary cortices during audiovisual speech, and support the motor cortex plays a specifically functional role in modulating the gain and salience between auditory and visual modalities.
+PY  - 2023
+DA  - 2023-03-04
+DO  - 10.1007/s11571-023-09945-z
+AN  - 38826672
+UR  - https://www.semanticscholar.org/paper/e8c26413c73ebdb431214ad002e4535d3eb5238a
+ER  - 
+
+TY  - JOUR
+AU  - Pavo Orepic
+AU  - W. Truccolo
+AU  - E. Halgren
+AU  - S. Cash
+AU  - A. Giraud
+AU  - Timothée Proix
+TI  - Top-down semantic predictions align phonetic neuronal dynamics in human superior temporal gyrus
+JO  - bioRxiv
+AB  - Speech processing involves a hierarchy of cognitive layers from low-level phonetic to high-level seman-tic representations. However, interactions are not only feed-forward; Feedback mechanisms are crucial for real-time, accurate speech recognition. Yet how distant levels interface during speech processing remains unclear. Here, we analyzed intracortical recordings from 624 neurons across three human participants implanted with microelectrode arrays in the anterior superior temporal gyrus during an auditory semantic categorization task and natural speech perception. We identified distinct neural subspaces, or manifolds, for semantic and phonetic features, with a functional separation of the corresponding low-dimensional dynamics. We contrasted a bottom-up cumulative and a top-down predictive hypothesis on phonetic-semantic temporal alignment, and found phonetic alignment to word-level semantic representations, signaling top-down prediction. These effects were consistent across participants at the spiking level, and remained undetected in adjacent ECoG recordings. These findings demonstrate the reorganization of neuronal population dynamics supporting phonetic representations during semantic prediction.
+PY  - 2023
+DA  - 2023-10-31
+DO  - 10.1038/s41467-026-77942-x
+AN  - 42967905
+UR  - https://www.semanticscholar.org/paper/5b688d35f95a1d8689a941be69fe8d27bcb30e12
+ER  - 
+
+TY  - JOUR
+AU  - John J. Foxe
+AU  - Sophie Molholm
+AU  - Stéphane J. Baudouin
+AU  - Mark T. Wallace
+TI  - Explorations and perspectives on the neurobiological bases of autism spectrum disorder
+JO  - European Journal of Neuroscience
+AB  - The 24 papers that comprise this special issue detail the empirical work and theoretical perspectives of research teams from some 16 countries across five continents, bearing testament to the significance of the health challenge that autism spectrum disorder (ASD) represents for the international medical community, and to the vibrancy of the global neuroscience research effort that is underway as our field works to understand this extraordinarily prevalent condition. The work spans almost the entirety of approaches represented in the neurosciences, reporting on molecular neurogenetics, synaptic physiology, neuronal pathology, animal models, human neurophysiology, anatomy and psychophysics (see Fig. 1 and special issue cover image). Our authors wade into the ever thorny issue of phenotyping, classification systems and putative relationships between the autism and schizophrenia phenotypes (Aggernaes, 2018). The issue showcases new work that very effectively leverages the publicly available consortial neuroimaging databases to interrogate potential structural and functional differences between ASD and neurotypical individuals (Pappaianni et al., 2018; Subbaraju et al., 2018). Structural brain imaging approaches are also used to assess potential white matter tract differences in both the superior longitudinal fasciculus (Fitzgerald et al., 2018) and the oft-implicated corpus callosum (Giuliano et al., 2018). A number of studies report new findings in various animal models of autism (Acosta et al., 2018; Martella et al., 2018; Rai-Bhogal et al., 2018), and below we will discuss the extraordinary promise of this approach, but also highlight some of the potential limitations. Work is also presented that addresses secondary outcome measures in ASD, measures such as eye-tracking to assess cerebellar integrity or the comorbidity of ASD and epilepsy, approaches that may allow for better sub-phenotyping within the heterogeneous populations that comprise ASD (Bozzi et al., 2018; Freedman & Foxe, 2018). Basic sensory-perceptual anomalies are a recurrent theme in ASD and lend themselves very well to investigation with current neurophysiological and neuroimaging techniques. Here, a set of studies report on such diverse processes as auditory spatial processing, pain anticipation, and error registration (Gu et al., 2018; Kim et al., 2018; Lodhia et al., 2018), and an opinion piece by Sarah Haigh of the University of Pittsburgh presents evidence both for and against what we call the 'neural unreliability' hypothesis, the notion that initial cortical sensory responses to repeated events are more variable across trials in ASD (Dinstein et al., 2012; Haigh et al., 2015, 2016; Butler et al., 2017; Haigh, 2018). In what follows, we take a quick tour through this landscape and provide some of our own thoughts regarding the research directions currently being pursued by the field of Neuroscience, highlighting those areas where we believe that new breakthroughs in our understanding are likely to come from. A major advance in the field of neurodevelopmental disorders, especially in research into the neuropathology of ASD, has been the emergence of large publically available data repositories from the various research consortia. For example, the Autism Genetic Resource Exchange (AGRE) provides genotypic data from more than 1700 well-characterized multiplex and simplex families, in concert with diagnostic and cognitive testing data and other relevant clinical history. Similarly, the Simons Simplex Collection (SSC) contains genotypes from over 3000 individuals with ASD. The U.S. National Institute of Mental Health (NIMH) Data Archive (NDA) is another superb and ever-growing repository that shares de-identified human subject data with researchers, data that have been accumulated, tabulated and harmonized across multiple domains from hundreds of NIH-funded studies. It is now mandated by the NIMH when providing grants to investigators for clinical trials, that principle investigators ensure that the data are uploaded to the NDA database, thereby ensuring that publicly funded research data can be used to maximum efficacy. Neuroimaging databases such as the Autism Brain Imaging Database Exchange (ABIDE) are also furnishing researchers, who are not based at major neuroimaging centres or who do not have access to multi-million dollar grants to collect the necessarily large datasets, with the opportunity to test their hypotheses and their novel analyses methods on well-curated existing data. Of course, as well as the cost-effectiveness of this approach, this is allowing the field to move away from the all-too-typical small cohort studies that are often highly under-powered (Mitchell, 2018). A good example of the use of such a large neuroimaging database is to be found in the paper herein by Subbaraju et al. (2018) from the University of Singapore. These authors used resting-state functional magnetic resonance imaging (fMRI) data from almost 600 adolescent males from the ABIDE consortium and applied a novel whole-brain voxel-based methodology that they have called the 'Severity based Spatial Filtering Method' (SSFM) to identify regions of activation that best discriminated ASD from neurotypicals, and in turn, related these measures to autism severity scores. They uncovered regions showing both increased activity (in the ventromedial pre-frontal cortex and anterior temporal cortex) and diminished activity (in the posterior cingulate gyrus), and they note that the regions they uncover overlap substantially with known nodes of the social brain circuit (Philip et al., 2012). Similarly, Pappaianni et al. used a selection of structural MRI data from the ABIDE database to assess whether children (aged 8–11 years) with ASD would show similar grey matter structural differences in the so-called Autism-Specific Structural Network (ASN) to those found in a previous study of adults with ASD that was conducted by the same research group (Grecucci et al., 2016; Pappaianni et al., 2018). They also applied a relatively new method called source-based morphometry (SoBM) which proved more sensitive than the more traditional and commonly used voxel-based morphometry (VBM) technique in revealing between-group structural differences. The ASN refers to a fronto-parieto-temporal network, and indeed, the authors found evidence for a similar set of structural differences in this young ASD cohort in the inferior-middle temporal gyrus, the inferior parietal lobule and the post-central gyrus, that nicely echoed their previous findings in ASD adults. The issue of anatomical connectivity differences in ASD is also addressed in a paper from Trinity College in Dublin by Fitzgerald et al. (2018), where the 'Constrained Spherical Deconvolution-based Tractography' technique was used to specifically assay diffusion MRI data within the sub-divisions of the superior longitudinal fasciculus (SLF), a major white matter tract connecting frontal regions to occipital, parietal and temporal cortical regions. These authors are the first to be able to segregate the three major branches of the SLF in this way, and in doing so they isolate increased fractional anisotropy (FA) and linear diffusion coefficients in the right SLF II, greater linear diffusion coefficient in the left SLF I and greater rightward asymmetry of FA in the SLF II in their ASD group. Perhaps somewhat counter-intuitively, given multiple theories positing under-connectivity in long-range cortico-cortical pathways in ASD (Casanova & Trippe, 2009), these results actually suggest increased anatomical connectivity along this major integrative pathway. A limitation of the Fitzgerald study is that there are no behavioural measures that can be leveraged. Given the role of the SLF in fronto-parietal connectivity, such increased connectivity might be expected to lead to changes in behaviours that rely on this cortical circuit, such as during spatial attention tasks or other cognitive control tasks. The authors do, however, point to prior work from their group that suggests increased spatial orienting abilities in ASD adults (McGrath et al., 2012). Clearly, direct testing of this hypothesis will be required to convincingly establish such a link. Continuing the white matter connectivity theme, the corpus callosum (CC) has long been implicated in ASD (Vogan et al., 2016; Di et al., 2017; Wegiel et al., 2017), and a report from Giuliani et al. extends this work to pre-school children (with an average age of approximately 4 years) using structural volumetric measures. Another good feature of this study was that an equal cohort of girls with ASD was recruited, avoiding the usual male bias that we often see in such studies. ASD participants, specifically the boys, showed overall total greater brain volume than controls, a finding that accords well with the literature (Courchesne et al., 2003; Hazlett et al., 2017). Once age and gender and total brain volume were controlled for; however, there were no significant differences in CC volume, either overall or within the specific sub-divisions they examined. They then went on to split the groups into two age brackets (those below 49 months and those above). Under this analysis, they did find that ASD boys showed larger CC volumes than controls, even after controlling for total brain volume. When considering CC volume relative to clinical symptom severity, they also found a negative correlation between severity as measured using the Autism Diagnostic Observation Schedule (ADOS) and CC volume across the entire ASD cohort. A tantalizing suggestion then is that early brain overgrowth, including CC expansion, may prove a good predictor of clinical outcome, but clearly this will need to be specifically tested in a prospective study using a much larger high-risk population. Animal models continue to be crucial in our quest to develop new understanding about the underlying neurobiology of neurodevelopmental disorders and in our efforts to develop and quickly test potential new interventions and therapies. Of course, the relevance of the work is only as good as the model system, and there has been much ringing of hands with regard to the existing animal models for autism. The animal model approach tends to work well in monogenic diseases like Rett (Watase & Zoghbi, 2003; Ladas et al., 2009) or Fragile X syndrome (Richter et al., 2015; Pardo et al., 2017), where the causal mutations giving rise to the human condition are known, can be engineered in the mouse model, and where the human disease phenotype is relatively well recapitulated in the animal. This approach, however, is considerably more complicated in a condition as heterogeneous as ASD, where diagnosis is based purely on clinical symptoms, and most everyone agrees that in the vast majority of cases, it represents a constellation of related conditions of mixed genotypic background (C Yuen et al., 2017; Vorstman et al., 2017). A two-pronged approach has been taken to address this problem. The first is to engineer mice with mutations in specific genes or copy-number variants (CNVs), based on rare mutations that are known to give rise to so-called syndromic cases of ASD in the human population (Ehlinger & Commons, 2017; Liska et al., 2017), or based on data from the large genomewide association (GWAS) studies where more common single nucleotide polymorphisms (SNPs) have been associated with increased risk for an ASD (Autism Spectrum Disorders Working Group of The Psychiatric Genomics, 2017). Even in models of known 'syndromic' mutations, the phenotypes of the animals can be relatively mild (Kabitzke et al., 2017) and difficult to relate to the human condition. The second approach has been to recognize and quantify ASD-like phenotypes in mouse models produced through environmental exposures, neural insults or other gene mutations that have not yet been identified as causal in the human ASD population. ASD is characterized by impairments in social communication and restricted, repetitive and stereotyped interests and behaviours. Clearly, a major challenge in bridging the translational gap between species is in understanding what kinds of behaviours in a mouse can be reasonably associated with these human phenotypes. When one thinks of the characteristic social awkwardness of a school-aged boy with an ASD, the lack of eye-contact, the poor responsivity to instruction, the fixation on a favourite toy, the toe-walking or hand flapping, it can be difficult to fully appreciate how such features can be meaningfully assayed in a mouse. Nonetheless, mice are also social creatures, can show repetitive behaviours such as excessive grooming, emit social and distress calls to each other (Esposito et al., 2017), and great strides have been made in the behavioural domain to develop sophisticated approaches to measuring these and other potential ASD-related phenotypes (Kazdoba et al., 2016a,b). The current special issue contains a number of papers that leverage animal models to try to better understand ASD. As above, one of the classical approaches involves recapitulating human mutations in mouse models to understand causal relationships between molecular mechanisms and behavioural phenotypes, and indeed, results from mouse models can sometimes show a striking level of pathophysiological convergence between syndromic and non-syndromic genetic forms of ASD, including defects in long-term depression (LTD) and of metabotropic receptor and endocannabinoid signalling (Baudouin, 2014). Endocannabinoid dysfunction has been well characterized in mouse models for syndromic forms of ASD, such as fragile X (Castagnola et al., 2017), but remains understudied in mouse models for non-syndromic forms of ASD. Following previous demonstration that endocannabinoid signalling can lead to deficits in the electrophysiological properties of pyramidal hippocampal neurons in mice carrying a mutation in Nlgn3 (Foldy et al., 2013), a gene associated with non-syndromic forms of ASD (Baudouin et al., 2012), Martella et al. (2018) attempt to further our understanding of the relationship between endocannabinoid signalling and neuronal activity deficits. Critically, they show that the absence of LTD at dorsal striatum excitatory synapses in mice carrying a mutation in Nlgn3 can be partially rescued by activation of cannabinoid CB1 receptors. These results are consistent with the concept of convergence of pathophysiology and provide evidence that modulation of endocannabinoid signalling could be a therapeutic strategy for both syndromic and non-syndromic forms of ASD. Growing evidence also suggests that ASD symptoms can be caused by deficits in lipid metabolism (Wong et al., 2015). Rai-Bhogal et al. (2018) used mouse models to determine whether impairment in lipid signalling can cause ASD-related phenotypes. They found that the absence of COX1 and COX2, two key components of the lipid signalling cascade, resulted in dysregulation of pathways important for brain development and function, likely to relate to ASD. A good example of an ASD mouse model that is produced through neural insult is to be found in the paper by Acosta et al. (2018)). Prenatal exposure to valproic acid (VPA) in humans has been associated with ASD (Roullet et al., 2013) and so in utero exposure has been used in mouse models to understand potential ASD phenotypes in the offspring. The main phenotype of interest in the Acosta study was auditory temporal processing, as temporal processing deficits have been reported in human ASD individuals (Kwakye et al., 2011; Foss-Feig et al., 2017) and other work has shown that they have difficulties in estimating the passage of time over short intervals (Allman et al., 2011a,b). Acosta et al. tested the ability of VPA exposed male and female mice to acquire interval timing responses in 15- and 45-s peak-interval procedures. In these tests, both female and male mice prenatally exposed to VPA showed reduced timing accuracy and precision compared to control mice, thereby recapitulating the associated human phenotype. Of major clinical interest was their observation that these interval timing deficits were reversed after early social enrichment in the male VPA mice, which was achieved by rearing the prenatally exposed VPA mice together with control mice. The clinical implications for ASD children are obvious. As mentioned above, diagnosis of ASD is primarily based on core behavioural symptoms, namely social-communication deficits and repetitive behaviours and restricted interests, which are difficult to accurately quantify. ASDs, however, are also associated with a host of other multifaceted symptoms, mainly due to the fact that they are associated with various comorbidities. For some of these comorbidities, like motoric impairment or epilepsy, there is already advanced understanding of their underlying biological mechanisms and objective criteria have been developed to measure their severity. Although heterogeneity of symptoms is a challenge in our understanding of ASD pathology, it can also prove to be useful, as specific symptom dimensions may help in defining specific sub-populations of ASD along quantifiable criteria. Uncovering such neurophysiological and molecular mechanisms is essential in the design of new therapeutic strategies, because they are potential targets for pharmacological interventions, and for clinical trials, as they can be used as quantifiable endpoints. In this special issue, Freedman and Foxe and Bozzi et al. provide reviews of the pathophysiology of two comorbid symptoms that have been strongly associated with ASD, namely deficits in oculomotor plasticity and epilepsy (Bozzi et al., 2018; Freedman & Foxe, 2018). Oculomotor plasticity or saccadic eye movement adaptation is controlled in by the a brain often implicated in ASD et al., 2018) in this volume & but also see et al., In their Freedman and Foxe the between saccadic eye movement adaptation and ASD. They that using oculomotor plasticity deficits as a could help to identify more populations of ASD with deficits in cerebellar The lack of in neuroimaging findings regarding cerebellar in ASD may well be related to the heterogeneity of this and they the that cerebellar through the of eye movement deficits may help to this and identify a within ASD. In with this theme of cerebellar dysfunction in ASD, et al. (2018) show cerebellar grey matter in the right II in a small cohort of adults with ASD, and in turn, show reduced functional connectivity between this and multiple cortical regions. It will be of significant interest in work to determine whether eye movement deficits in ASD can be related to cerebellar structural and functional measures. is characterized by the of of neuronal activity to be caused by an between and within neuronal in has long been to be one of the pathophysiological mechanisms associated with ASD epilepsy is a comorbid symptom in ASD, especially in Bozzi et al. (2018) provide a of the role of in both providing a theoretical to the of these symptoms at the molecular is another domain in which there has been a great of research interest in ASD Work that there are deficits in such as et al., 2017) and cognitive et al., & 2015). Here, Kim et al. (2018) provide a of the available evidence for processing specifically in children with ASD, and some potential evidence that ASD children larger to measures are relatively in ASD children in this et al., and will be very in the effort to within the For example, do children with ASD show a such that are or will we find that children have more specific deficits in one or the other of these the this could be very in and could provide objective outcome measures against which to test the of given therapeutic Of course, in almost of these it is the or as Kim et al. nicely the children that can be It remains a major challenge to the field to approaches that can be in the large ASD populations who are considerably more et al., & of autism and it could reasonably be that of provide and or to the underlying neural relatively that lend very well to direct neurophysiological testing that the neural may be more variable from to in and that this might an between and brain et al., et al., 2015). As a neural would be expected to be and of the would in be This is a hypothesis, as the is that there will be in the sensory-perceptual responses of individuals with an ASD, which can be measured with using neurophysiological such as functional imaging and as by Haigh, the literature is when it to the so-called neural 2018). Haigh suggests that increased in the neural in ASD may be more for and may also be more conditions that are more As it there is evidence both for et al., and against Butler et al., 2017) the the negative of the Butler et al. showed that the neural is no more variable in ASD than in an and control group for and using and of It is that testing in which and are and imaging and methods applied and in large will help to to the of the in the Another domain that has been implicated in ASD is that of spatial data have to deficits in processing for targets et al., and to of spatial et al., 2013), there is also behavioural evidence for abilities & Lodhia et al. (2018) work on auditory spatial processing, using measures to the auditory cortical responses of ASD and neurotypical control individuals to and temporal differences. These are two key for where an auditory or is in the the Lodhia study not behavioural in their participants, so electrophysiological results could not be to potential behavioural differences between In their data suggest that are by ASD individuals but that the timing are not by a lack of the so-called It is of note that prior work by the group shown a behavioural in ASD as a of temporal et al., more behavioural work by et al. showed auditory spatial abilities in ASD, it be that they did not use temporal Clearly, there is more work yet to be to how auditory spatial processing is in ASD. It is common for and to report that individuals with ASD responses to with of both and et al., For example, of pain in children a a point to increased responsivity in children with ASD et al., a of the literature suggests that when it to actually pain individuals with ASD show differences in their pain 2015). A then is that there may be a between the of pain and the of a especially in the of the sensory that is often in ASD et al., In this issue, et al. (2018) used functional neuroimaging to at this issue of pain in a group of adults with ASD. was they first to an to a point where they that it would be for the ASD set the than their They then these same they both and then the They found that only during was processing between with the ASD showing increased and dorsal anterior cingulate cortex no differences were during the results suggest that of the of an sensory greater neural activity in ASD, that processes may be the cause of of these pain the issue of pain will likely a issue for both and for ASD individuals so it is very to work showing that a in children with an ASD can pain in concert with in et al., 2018). Clearly, it is in the domain of social that individuals with ASD some of the in their The ability to to in to effectively the in or to understand the often of can major difficulties for these individuals of sensory-perceptual responses to these of can provide a into the integrity of these of social and have been to this providing some for and processing & & 2015; et al., 2016; see also et al., for for processing difficulties & Foxe et al., 2015; et al., 2015; et al., 2018), and for deficits in the ability to the social of and et al., 2017; 2018). In this issue, a of papers to this work to to to be at risk for autism by of the fact that they were with an already with ASD et al., 2018; et al., 2018). of autism is a purely clinical and one of the of autism research is to identify that can be used for objective diagnosis and This is clearly a for such a highly condition that in symptoms and genetic risk with other neurodevelopmental disorders, but a one determine whether a has diagnostic it those with and those the condition prior to when a based diagnosis can be made in this in as diagnosis of autism is already relatively by of age et al., functional the to and control and and was measured in high-risk who were then tested for autism at of et al. (2018) report a diminished to social in high-risk who on to a diagnosis of autism those that
+PY  - 2018
+DA  - 2018-03-01
+VL  - 47
+IS  - 6
+SP  - 488
+EP  - 496
+DO  - 10.1111/ejn.13902
+AN  - 29575230
+UR  - https://doi.org/10.1111/ejn.13902
+PB  - Wiley
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Daniel R. Cleary
+AU  - Y. Tchoe
+AU  - A. Bourhis
+AU  - Charles W. Dickey
+AU  - Brittany Stedelin
+AU  - M. Ganji
+AU  - Sang-He-On Lee
+AU  - Jih-Wan Lee
+AU  - Dominic A. Siler
+AU  - Erik C Brown
+AU  - B. Rosen
+AU  - Erik J. Kaestner
+AU  - Jimmy C. Yang
+AU  - D. Soper
+AU  - S. J. Han
+AU  - A. Paulk
+AU  - S. Cash
+AU  - A. Raslan
+AU  - S. Dayeh
+AU  - E. Halgren
+TI  - Syllable processing is organized in discrete subregions of the human superior temporal gyrus
+JO  - PLoS Biology
+AB  - Modular organization at approximately 1 mm scale could be fundamental to cortical processing, but its presence in human association cortex is unknown. Using custom-built, high-density electrode arrays placed on the cortical surface of 7 patients undergoing awake craniotomy for tumor excision, we investigated receptive speech processing in the left (dominant) human posterior superior temporal gyrus. Responses to consonant-vowel syllables and noise-vocoded controls recorded with 1,024 channel micro-grids at 200 μm pitch demonstrated roughly circular domains approximately 1.7 mm in diameter, with sharp boundaries observed in 128 channel linear arrays at 50 μm pitch, possibly consistent with a columnar organization. Peak latencies to syllables in different modules were bimodally distributed centered at 252 and 386 ms. Adjacent modules were sharply delineated from each other by their distinct time courses and stimulus selectivity. We suggest that receptive language cortex may be organized in discrete processing modules.
+PY  - 2024
+DA  - 2024-09-01
+DO  - 10.1371/journal.pbio.3002774
+AN  - 39241107
+UR  - https://www.semanticscholar.org/paper/c8f4cf481396401f119ed036e654c78344dd837a
+ER  - 
+
+TY  - JOUR
+AU  - Edmund T. Rolls
+TI  - The neuronal representation of information in the human brain
+JO  - Brain
+AB  - The responses of single neurons provide evidence that is essential to understanding what information is encoded in a brain area, and how it is encoded, for the information conveyed by a single neuron is almost independent of that conveyed by others in the same population. The differences in the firing rate response profiles of single neurons to a set of stimuli or events encode most of the information about that stimulus or event. The representation is sparsely distributed, with neurons often having an approximately exponential firing rate distribution, with high firing rates to a few stimuli, and smaller and smaller responses to other stimuli in the set, and no response to most of the stimuli. It is in this way that information about particular stimuli is represented. For example, in the inferior temporal visual cortex, neurons encode in this manner which particular face or object is being shown (Rolls and Treves, 2011). Evidence of this type is crucial to understanding the operation of the brain, for by reading the code from different connected brain areas, it is possible to start to understand what is being performed (or computed) by each brain region. This in turn is important for understanding neurological and psychiatric disorders and their symptoms, and for suggesting treatments based on what each brain region is performing, and developing hypotheses about how each cortical area operates (Rolls, 2008, 2016). Much of the evidence on what is represented in different cortical areas comes from single neuron studies in macaques, including concepts about the roles of cortical areas that correspond to those in humans. The book Single Neuron Studies of the Human Brain - Probing Cognition edited by Fried, Rutishauser, Cerf and Kreiman is therefore important, for it reviews what is now being discovered from recordings from single neurons in humans, performed as part of a programme of clinical treatment, and even a little evidence of this type may help to show how the detailed studies in the non-human primate cortex are providing evidence that is relevant to understanding the human brain, and potentially its disorders. SINGLE NEURON STUDIES OF THE HUMAN BRAIN - PROBING COGNITION Eds. I. Fried, U. Rutishauser, M. Cerf and G. Kreiman, 2014 The MIT Press: Cambridge Massachusetts and London, England. ISBN: 978-0-262-02720-5. Price: £41.95. The book has an important chapter by Adam Mamelak on the ethical and practical considerations for microelectrode recording studies in humans, pointing out that they may be useful, for example in assessing whether a brain area being considered for resection is operating pathologically or not, and for example in locating sites for possible deep brain stimulation by using the types of neuronal activity being recorded as markers. During the course of clinical investigations of this type some evidence about neuronal activity may become available, but of course there are many provisos that apply, such as that the brain region from which recordings are made may be dysfunctional, and that the time for recording from neurons is necessarily limited, so that the data obtained are likely to be limited. Given these constraints, what findings are being made from single neuron recordings in humans? Some of the most fascinating findings are about how neurons respond in medial temporal lobe regions. In Chapter 8 Mormann, Ison, Quiroga, Koch, Fried and Kreiman describe some neurons with responses that appear quite selective, with one neuron responding for example to Jennifer Aniston but much less to other individuals, and responding multimodally, for example not just to the sight of Jennifer Aniston, but also to the sound of her voice. At first, the tuning of single neurons might on the basis of a few striking examples in humans, be thought to be more selective than those in the macaque temporal lobe, but on the basis of many such recordings, those who have recorded these neurons argue that the code is sparsely distributed (Chapter 8) (Quiroga et al., 2008; Quiroga, 2012, 2013), and therefore somewhat similar to that of neurons in macaques (Rolls and Treves, 2011). To illustrate the type of tuning that can be found, the responses of a single neuron in the human amygdala activated by animal pictures are shown in Fig. 1. The neuron responded to different extents to pictures of animals, but showed no responses to pictures of humans or landmarks (Mormann et al., 2011). Example of a single neuron in the human amygdala activated by animal pictures. The neuron responded to different extents to pictures of animals, but showed no responses to pictures of humans or landmarks. Upper rows: Responses of a neuron in the right amygdala to pictures from different stimulus categories, presented in randomized order. For each picture, the corresponding raster plots (order of trials from top to bottom) and peri-stimulus time histograms are given. Vertical dashed lines indicate image onset and offset (1 s apart). Lower row: The mean response firing rates of this neuron between image onset and offset across six presentations for all individual pictures. Pictures of persons, animals and landmarks are denoted by brown, yellow and cyan bars, respectively. Reprinted with permission from Mormann et al. (2011). Neurons recorded in the human medial temporal lobe areas such as the hippocampus, are described as being ‘concept neurons’, for not only are they multimodal, but they can also respond to imagery of for example Jennifer Aniston, as in one famous case (Chapter 8). How does this fit in with concepts of hippocampal function? The hippocampus is thought to be involved in episodic or event memory, for example the memory of a particular person in a particular place (Rolls, 2008). Each memory must be as separate as possible from other memories, and the evidence is that single neurons in the macaque CA3 respond to combinations of, for example, a particular place being viewed, or a particular object, or a combination of these (Rolls et al., 2005). Indeed the theory is that the CA3 region with its recurrent collateral associatively modifiable synaptic connections enables any object or person to be associated with any place by this associativity, to form a unique episodic memory (Rolls, 1989, 2008; Kesner and Rolls, 2015). Human neurons in the hippocampus that respond to ‘concepts’, for example with quite selective tuning for a person, appear to be consistent with this theory. Of course, the nature of the sparsely distributed encoding is that no single neuron does need to be selective for just one person or object, for it is across a population of such neurons with sparsely distributed encoding that a particular individual is represented (Rolls and Treves, 2011) and becomes part of the autoassociation or attractor memory of a particular object or person in a particular place (Rolls, 2008; Kesner and Rolls, 2015). Chapter 9 by Suthana and Fried considers the representation of space by neurons in the human medial temporal lobe. A potentially important difference between rodents and primates including humans, is that rat hippocampal neurons represent the place where the rat is located (O'Keefe, 1979), whereas a population of neurons in the macaque hippocampus and parahippocampal cortex has been discovered that represents a spatial view of a scene with its landmarks independently of the place at which the macaque is located (Rolls and O'Mara, 1995; Rolls et al., 1997, 1998). Further, this representation is allocentric, in that it is the allocentric location in space being viewed and not egocentric cues such as eye position, or position relative to head direction, or indeed head direction itself (Georges-François et al., 1999). The importance of these neurons is that they provide a basis for remembering where an object is located at a place at which one has never been present, such as a source of food at some distance away, or the position of a particular player when a goal was scored while one was a spectator who had never been on the pitch. Place cells could not implement that type of memory. The implication is that such spatial view cells are therefore very important in hippocampally mediated episodic memory in humans, of for example an object or person and where the object or person is located in space. What then is found in humans? It has been reported that in humans there are landmark (or spatial view) cells, as well as place cells (Ekstrom et al., 2003), and further that some neurons do become activated during the recall of an episodic memory of the place (Miller et al., 2013), just as spatial view cells do in macaques when a location ‘out there’ in space is recalled from an object (Robertson et al., 1998; Rolls et al., 2005; Rolls and Xiang, 2006). Thus spatial view cells in humans may be essential for episodic memory involving what was present at places ‘out there’, and further investigation of them seems important, especially if possible in real spatial situations where place and spatial view can be unambiguously separated (Georges-François et al., 1999), rather than in the more artificial virtual environments presented on a screen that are often used. A possible difference between the human and non-human hippocampal systems is that in rodents and non-human primates there may effectively be one hippocampus because the CA3 neurons are so extensively connected between the two hemispheres (Rolls, 2008), whereas in humans, there may be separate CA3 networks in the two hemispheres, for the left hippocampal system specializes in language-based memories, whereas the right hippocampal system specializes in spatial memory (Banks et al., 2012). The underlying computational reason for this is, that language does not operate by spatial locations, that is, humans do not use and need a word-place episodic memory (Rolls, 2008, 2016). Chapter 13 by Adolphs, Kawasaki, Tuduscuic, Howard, Heller, Sutherling, Philpott, Ross, Mamelak and Rutishauser describes face-selective neurons in the human amygdala, which seem very similar to those discovered in macaques (Leonard et al., 1985; Gothard et al., 2007; Rolls, 2011). A possible difference of single neurons in the human medial temporal lobe is that many seem to have rather low firing rate responses compared to those in macaques. However, the firing rates of neurons in different cortical areas are very different. In the inferior temporal visual cortex neurons with peak firing rates of 100 spikes/s to the most effective stimulus are common, whereas in the hippocampus neuronal responses have much lower firing rates, typically reaching a peak of 10–15 spikes/s to the most effective stimulus, from a spontaneous rate of less than 1 spike/s (Rolls and Xiang, 2006). Thus when interpreting temporal lobe recordings in humans, it is important to take into account as much as possible the recording site, because what neurons respond to, and how much they respond, differs greatly between cortical areas. In this context, any information, such as MNI coordinates of recorded single neurons in humans, is important information to provide, and moreover will help the single neuron studies to be related to the activations found in human imaging studies, which of course reflect the average activity of hundreds of thousands of neurons, so provide little evidence about how the information is encoded by the neurons. What are unique to humans are the findings on neuronal responses related to human language, described in Chapter 14 by Ojemann. Many of these recordings were made in lateral temporal cortex, and not from areas that are essential for language. One interesting finding has been of single neurons that change their activity when naming objects in one language, but not in another language. This suggests that the neuronal networks for different languages may be at least partly separate in terms of how they operate. Another interesting finding is that some temporal lobe neurons are involved in perception, and others in production, and indeed neurons with mirror-like properties are described as being rare in the superior temporal lobe cortical areas. In a more recent study, Halgren, Cash and colleagues described in the left anterior superior temporal gyrus of a right-handed man that 45% of units robustly fired to some spoken words with little or no response to pure tones, noise-vocoded speech, or environmental sounds (Chan et al., 2014). The tuning to words might be described as sparsely distributed. Many units were tuned to complex but specific sets of phonemes, which were inﬂuenced by local context but invariant to speaker, and suppressed during self-produced speech. The firing of several units to specific visual letters was correlated with their response to the corresponding auditory phonemes, providing direct neural evidence for phonological recoding during reading. A fundamental issue is how syntax is encoded in the cortex. A recent hypothesis is that place coding might be used, with for example, a neuron responding to the word ‘cat’ when it is the subject of a sentence, and not when it is the object (Rolls and Deco, 2014). If this hypothesis was found to be the case in single neuron recordings in future, this would greatly simplify concepts about how language, and in particular syntax, are implemented in the cortex (Rolls and Deco, 2014; Rolls, 2016). Other chapters of the book cover topics such as recording methods, the use of microelectrode recordings in deep brain stimulation surgery, single units for motor prostheses, and using the activity of single neurons to help understand epileptic seizure generation. Overall, this is a very useful collection of chapters that provides reviews of an important source of evidence for understanding human brain function that has been collected during clinically relevant investigations. There are likely to be many further advances made in future single neuron recordings in humans, and this book provides an overview of what has been found already, which paves the way for future research in this area. It is reassuring that many of the findings are consistent with what has been discovered by single neuron recordings in non-human primates, from which many discoveries about what information is encoded in different cortical areas, how it is encoded, and the principles of operation of the cortex are being made (Rolls, 2008, 2016). It must be borne in mind that data of this type are obtained from human participants whose brains are being examined for clinical reasons, and this needs to be taken into account when considering the findings.
+PY  - 2015
+DA  - 2015-08-14
+VL  - 138
+IS  - 11
+SP  - 3459
+EP  - 3462
+DO  - 10.1093/brain/awv242
+UR  - https://doi.org/10.1093/brain/awv242
+PB  - Oxford University Press
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Yue Zhang
+AU  - J. Magnotti
+AU  - Xiang Zhang
+AU  - Zheng-Jia Wang
+AU  - Yingjia Yu
+AU  - Kathryn A. Davis
+AU  - S. Sheth
+AU  - H. I. Chen
+AU  - D. Yoshor
+AU  - M. Beauchamp
+TI  - Stereoelectroencephalography Reveals Neural Signatures of Multisensory Integration in the Human Superior Temporal Sulcus during Audiovisual Speech Perception
+JO  - Journal of Neuroscience
+AB  - Human speech perception is multisensory, integrating auditory information from the talker's voice with visual information from the talker's face. BOLD fMRI studies have implicated the superior temporal gyrus (STG) in processing auditory speech and the superior temporal sulcus (STS) in integrating auditory and visual speech, but as an indirect hemodynamic measure, fMRI is limited in its ability to track the rapid neural computations underlying speech perception. Using stereoelectroencephalography (sEEG) electrodes, we directly recorded from the STG and STS in 42 epilepsy patients (25F, 17M). Participants identified single words presented in auditory, visual, and audiovisual formats with and without added auditory noise. Seeing the talker's face provided a strong perceptual benefit, improving perception of noisy speech in every participant. Neurally, a subpopulation of electrodes concentrated in mid-posterior STG and STS responded to both auditory speech (latency 71 ms) and visual speech (109 ms). Significant multisensory enhancement was observed, especially in the upper bank of the STS: compared with auditory-only speech, the response latency for audiovisual speech was 40% faster and the response amplitude was 18% larger. In contrast, STG showed neither faster nor larger multisensory responses. Surprisingly, STS response latencies for audiovisual speech were significantly faster than those in the STG (50 ms vs 64 ms), suggesting a parallel pathway model in which the STG plays the primary role in auditory-only speech perception, while the STS takes the lead in audiovisual speech perception. Together with fMRI, sEEG provides converging evidence that STS plays a key role in multisensory integration.
+PY  - 2025
+DA  - 2025-09-10
+DO  - 10.1523/jneurosci.1037-25.2025
+AN  - 40930977
+UR  - https://www.semanticscholar.org/paper/1204b641f1861614fa3763ee8c116989ff5b6fc7
+ER  - 
+
+TY  - JOUR
+AU  - Yanming Zhu
+AU  - Alan Bush
+AU  - Matteo Vissani
+AU  - Latané Bullock
+AU  - Robert Mark Richardson
+TI  - Human subthalamic neurons track speech features and couple with auditory cortex during preparatory listening
+JO  - Nature Communications
+AB  - The basal ganglia-thalamocortical loop is widely implicated in speech production, yet its role during listening remains underexplored. Here, using a listen-and-repeat syllable-triplet task during deep brain stimulation implantation, we show that human subthalamic nucleus (STN) single‑unit activity is modulated during auditory presentation, and that a subset of neurons encodes phonetic (consonant and vowel) and position features prior to overt speech onset. Using intraoperative microelectrode recordings, across 205 units, ~39% of units changed firing rate during listening. Within these, auditory-syllable units carried phonetic and/or position information, primarily in units also modulated during speech. Auditory presentation also elicited beta‑band desynchronization in STN local field potential (LFP) and revealed frequency‑specific spike‑phase coupling (SPC) with cortex: auditory‑specific units coupled predominantly with superior temporal gyrus (STG) in alpha, whereas units modulated during both auditory and speech epochs preferentially coupled with sensorimotor regions in beta. Together, these results indicate that auditory inputs can rapidly modulate human STN activity during a listen-and-repeat task, support a role for the STN in auditory-motor integration, and indicate frequency‑specific routing within human cortical-subcortical loops from listening to subsequent speech production.
+PY  - 2026
+DA  - 2026-11-02
+VL  - 17
+IS  - 1
+SP  - 12247
+DO  - 10.1038/s41467-026-78957-0
+AN  - 43145062
+UR  - https://doi.org/10.1038/s41467-026-78957-0
+PB  - Nature Portfolio
+LA  - en
+ER  - 

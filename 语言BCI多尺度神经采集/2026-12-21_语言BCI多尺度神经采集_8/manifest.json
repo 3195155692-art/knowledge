@@ -1,0 +1,374 @@
+{
+  "project": "语言BCI多尺度神经采集/2026-12-21_语言BCI多尺度神经采集_8",
+  "generatedAt": "2026-12-21T23:26:17+08:00",
+  "tool": "lky-search v1.0.0",
+  "kind": "search",
+  "query": "language network human brain hierarchy temporal dynamics intracranial MEG",
+  "sources": [
+    "pubmed",
+    "europepmc",
+    "openalex",
+    "semanticscholar"
+  ],
+  "sort": "cited",
+  "filters": {
+    "year_from": 2012,
+    "year_to": null
+  },
+  "outputLayout": {
+    "notes": "*.md",
+    "pdfs": "PDFs/",
+    "data": "results.{csv,ris,bib,json}"
+  },
+  "fullTextPolicy": "本技能只判定 OA；付费与 CNKI 全文由 nature-downloader 获取",
+  "summary": {
+    "total": 18,
+    "with_doi": 18,
+    "open_access": 18
+  },
+  "errors": [],
+  "results": [
+    {
+      "index": 1,
+      "title": "Modular co-organization of functional connectivity and scale-free dynamics in the human brain",
+      "authors": "A. Zhigalov; G. Arnulfo; L. Nobili; S. Palva; J. Palva",
+      "journal": "Network Neuroscience",
+      "year": 2017,
+      "doi": "10.1162/netn_a_00008",
+      "pmid": "29911674",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 63,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/7e4766d4de1bab42c221fef4e028ee0e7e885cd6",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 2,
+      "title": "The spatiotemporal dynamics of semantic integration in the human brain",
+      "authors": "Elliot Murphy; K. Forseth; C. Donos; Kathryn M. Snyder; P. Rollo; Nitin Tandon",
+      "journal": "bioRxiv",
+      "year": 2022,
+      "doi": "10.1038/s41467-023-42087-8",
+      "pmid": "37875526",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 47,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/f6b65e56e4ae2ce9fe3083c0ed68552cad842b9d",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 3,
+      "title": "The structure and statistics of language jointly shape cross-frequency neural dynamics during spoken language comprehension",
+      "authors": "Hugo Weissbart; Andrea E. Martin",
+      "journal": "bioRxiv",
+      "year": 2024,
+      "doi": "10.1038/s41467-024-53128-1",
+      "pmid": "39397036",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 39,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/7846ad3fae8a814b66ba618dbcbacb91a239efd3",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 4,
+      "title": "Temporal Dynamics and Response Modulation across the Human Visual System in a Spatial Attention Task: An ECoG Study",
+      "authors": "Anne B. Martin; Xiaofang Yang; Y. Saalmann; Liang Wang; Avgusta Y. Shestyuk; J. Lin; J. Parvizi; R. Knight; S. Kastner",
+      "journal": "Journal of Neuroscience",
+      "year": 2018,
+      "doi": "10.1523/jneurosci.1889-18.2018",
+      "pmid": "30459219",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 37,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/a2ef88978570acb482757c68bdc67b3f53836870",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 5,
+      "title": "Brain network dynamics in the human articulatory loop",
+      "authors": "Masaaki Nishida; Anna Korzeniewska; N. Crone; Goichiro Toyoda; Yasuo Nakai; N. Ofen; Erik C Brown; E. Asano",
+      "journal": "Clinical Neurophysiology",
+      "year": 2017,
+      "doi": "10.1016/j.clinph.2017.05.002",
+      "pmid": "28622530",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 37,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/48a9a0756e464488ba0b0880cd67cf90ae1c4023",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 6,
+      "title": "Hierarchical whole-brain modeling of critical synchronization dynamics in the human brain",
+      "authors": "V. Myrov; A. Suleimanova; Samanta Knapic̆; P. Partanen; M. Vesterinen; Wen-Ya Liu; S. Palva; J. Palva",
+      "journal": "bioRxiv",
+      "year": 2025,
+      "doi": "10.1101/2024.05.08.593146",
+      "pmid": "41843677",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 10,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/f7304991f94e9f8a5c7b7541fcaac9aa02f2974b",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 7,
+      "title": "Linguistics and human brain: a perspective of computational neuroscience",
+      "authors": "Fudong Zhang; Bo Chai; Yu-Jie Wu; W. Siok; Ni-Zhuan Wang",
+      "journal": "Cognitive Neurodynamics",
+      "year": 2026,
+      "doi": "10.1007/s11571-026-10496-2",
+      "pmid": "42428047",
+      "pmcid": "",
+      "arxiv": "2602.08275",
+      "citations": 9,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/795574c40b1d9e4c32d8bbd76ac9621e6c8a637b",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 8,
+      "title": "Discovery, Interruption, and Updating of Auditory Regularities in Memory: Evidence from Low-Frequency Brain Dynamics in Human MEG",
+      "authors": "R. Bianco; Kaho Magami; M. Pearce; M. Chait",
+      "journal": "Journal of Neuroscience",
+      "year": 2025,
+      "doi": "10.1101/2025.03.28.645906",
+      "pmid": "41266245",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 6,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/2e9f7b837cf042297168530e708b61aff36e363a",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 9,
+      "title": "Dynamic predictive coding across the left fronto-temporal language hierarchy: Evidence from MEG, EEG and fMRI",
+      "authors": "Lin Wang; L. Schoot; T. Brothers; Edward J. Alexander; Lena Warnke; Minjae Kim; S. Khan; M. Hämäläinen; G. Kuperberg",
+      "journal": "",
+      "year": 2021,
+      "doi": "10.21203/rs.3.rs-224534/v1",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 3,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/2314ebd1f1dd64b1418800ab2e57e9d3f1f6061a",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 10,
+      "title": "Spatiotemporal Decoding of Explore-Exploit Decisions in the Human Brain",
+      "authors": "Rohit Yadav; John D. Romero; J. Stephen; J. Houck; James F. Cavanagh; Vincent D. Costa; J. Hogeveen",
+      "journal": "bioRxiv",
+      "year": 2026,
+      "doi": "10.64898/2026.06.01.729427",
+      "pmid": "42282587",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/5024eee5fcc51e9e907553c345dddbb6cc944638",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 11,
+      "title": "Distributed and Temporally Adaptive Cortical Dynamics Differentiate Linguistic and Acoustic Processing in Human Cortex",
+      "authors": "Israt Tasnim; G. Pellizzer; Priscella Asman; K. Noll; E. Alden; C. Swamy; Matthew J. Hall; Enes Arslan; Michael A. Jensen; Gabriela Ojeda Valencia; E. Hoffman; David Francis; I. Parney; Terry C. Burns; S. Prabhu; N. Ince",
+      "journal": "Stereotactic and Functional Neurosurgery",
+      "year": 2026,
+      "doi": "10.1159/sfn/aeuag019.361",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/286a506d81c1284c88a6f281a9b9a3827adbf398",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 12,
+      "title": "Hierarchical gist representation of events in human brain during naturalistic stimuli",
+      "authors": "Kai-Zhou Li; Peng Ren; Qiu-Yi Liu; Zi-Han Zhang; Siyang Li; Zhi-Peng Li; Li-Li Sun; Xiao Ding; Xia Liang",
+      "journal": "NeuroImage",
+      "year": 2026,
+      "doi": "10.1016/j.neuroimage.2026.122191",
+      "pmid": "42692309",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/b18d9a809984ba6aa67588ed60d848b9d5b4bfc2",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 13,
+      "title": "Stimulated human cortical waves: spatiotemporal dynamics across development",
+      "authors": "Xi Wang; Bingjiang Lyu; Lang Qin; Jing-Jing Li; Yi-Kun Zhang; A. Zalesky; Chun-Hsien Yang; Yang Chen; Miao Cao",
+      "journal": "bioRxiv",
+      "year": 2026,
+      "doi": "10.64898/2026.01.12.699175",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/115fcabf6060c42afed3fd57a0d0c2e5b7aa7540",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 14,
+      "title": "Temporal Progression of Prior Precision, Surprisal, Model Updating and Tone Adaptation in Human Auditory Cortices",
+      "authors": "Jorie J. G. van Haren; F. de Lange; S. Kotz; F. De Martino",
+      "journal": "bioRxiv",
+      "year": 2026,
+      "doi": "10.64898/2026.10.25.761658",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/cc87a17c25528f163dd131f2c734c30c38c24e23",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 15,
+      "title": "Complex Spatial and Temporal Organization of Functional Brain Networks",
+      "authors": "T. Sassenberg; Sylia Wilson; C. DeYoung",
+      "journal": "bioRxiv",
+      "year": 2026,
+      "doi": "10.64898/2026.11.12.766207",
+      "pmid": "43059888",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/ad2121a5de6796f04bfc2d25802076a44100c044",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 16,
+      "title": "Convergent cortical temporal axis: common cortical oscillatory modes",
+      "authors": "Xiao-Bo Liu; Sanwang Wang; Xin-Yu Wu; S. Long; Liang He; Lang Liu; R. Cui; Guo-Yuan Yang",
+      "journal": "bioRxiv",
+      "year": 2026,
+      "doi": "10.64898/2026.03.16.711992",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/0888d9b0dca579e123f158526d69471150b7d909",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 17,
+      "title": "A Context-Sensitive Neural Hierarchy for Evaluating Temporal Structure in Primate Vocalizations",
+      "authors": "Ding Cui; M. Loewith; A. Dureux; A. Zanini; S. Everling",
+      "journal": "bioRxiv",
+      "year": 2025,
+      "doi": "10.1101/2025.11.14.688454",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/40f88854c8ba098ba348e4a213bf851b5bd69125",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 18,
+      "title": "Prolonged and distributed processing of facial identity in the human brain",
+      "authors": "Rico Stecher; I. Muukkonen; V. Salmela; Sophie-Marie Rostalski; G. Ambrus; Gyula Kovács",
+      "journal": "bioRxiv",
+      "year": 2021,
+      "doi": "10.1101/2021.06.23.449599",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/cd785665953b3b3e8f140dd6c43ef108cb94acd1",
+      "file": null,
+      "note": null
+    }
+  ]
+}

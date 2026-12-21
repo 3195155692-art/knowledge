@@ -1,0 +1,419 @@
+{
+  "project": "语言BCI多尺度神经采集/2026-12-21_语言BCI多尺度神经采集_7",
+  "generatedAt": "2026-12-21T23:26:15+08:00",
+  "tool": "lky-search v1.0.0",
+  "kind": "search",
+  "query": "speech single neuron superior temporal gyrus human",
+  "sources": [
+    "pubmed",
+    "europepmc",
+    "openalex",
+    "semanticscholar"
+  ],
+  "sort": "cited",
+  "filters": {
+    "year_from": 2012,
+    "year_to": null
+  },
+  "outputLayout": {
+    "notes": "*.md",
+    "pdfs": "PDFs/",
+    "data": "results.{csv,ris,bib,json}"
+  },
+  "fullTextPolicy": "本技能只判定 OA；付费与 CNKI 全文由 nature-downloader 获取",
+  "summary": {
+    "total": 20,
+    "with_doi": 20,
+    "open_access": 19
+  },
+  "errors": [],
+  "results": [
+    {
+      "index": 1,
+      "title": "The Encoding of Speech Sounds in the Superior Temporal Gyrus",
+      "authors": "Han-Gyol Yi; Matthew K. Leonard; E. Chang",
+      "journal": "Neuron",
+      "year": 2019,
+      "doi": "10.1016/j.neuron.2019.04.023",
+      "pmid": "31220442",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 372,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/814dc708f72c274e83e3947860b954ffcebb23cd",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 2,
+      "title": "Temporal Predictive Codes for Spoken Words in Auditory Cortex",
+      "authors": "Pierre Gagnepain; Richard N. Henson; Matthew H. Davis",
+      "journal": "Current Biology",
+      "year": 2012,
+      "doi": "10.1016/j.cub.2012.02.015",
+      "pmid": "22425155",
+      "pmcid": "3405519",
+      "arxiv": "",
+      "citations": 249,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1016/j.cub.2012.02.015",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 3,
+      "title": "Large-scale single-neuron speech sound encoding across the depth of human cortex",
+      "authors": "Matthew K. Leonard; L. Gwilliams; K. Sellers; Jason E. Chung; Duo Xu; Gavin Mischler; N. Mesgarani; M. Welkenhuysen; Barundeb Dutta; Edward F. Chang",
+      "journal": "Nature",
+      "year": 2023,
+      "doi": "10.1038/s41586-023-06839-2",
+      "pmid": "38093008",
+      "pmcid": "10866713",
+      "arxiv": "",
+      "citations": 247,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar",
+        "openalex",
+        "pubmed"
+      ],
+      "url": "https://www.semanticscholar.org/paper/4e8783e214f29a44ad299718c2db961d2ebc26c2",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 4,
+      "title": "A speech envelope landmark for syllable encoding in human superior temporal gyrus",
+      "authors": "Yulia Oganian; E. Chang",
+      "journal": "Science Advances",
+      "year": 2018,
+      "doi": "10.1126/sciadv.aay6279",
+      "pmid": "31976369",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 208,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/50421a944a4014215f50b29d9eb4c6a3f8bf37cd",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 5,
+      "title": "A Spatial Map of Onset and Sustained Responses to Speech in the Human Superior Temporal Gyrus.",
+      "authors": "Liberty S. Hamilton; E. Edwards; E. Chang",
+      "journal": "Current Biology",
+      "year": 2018,
+      "doi": "10.1016/j.cub.2018.04.033",
+      "pmid": "29861132",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 190,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/ce437fb03f4b91f9bbd0ab48ec2639ff585f4995",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 6,
+      "title": "Speech-specific tuning of neurons in human superior temporal gyrus.",
+      "authors": "A. M. Chan; A. R. Dykstra; Vinay Jayaram; Matthew K. Leonard; K. Travis; B. Gygi; J. Baker; E. Eskandar; L. Hochberg; E. Halgren; S. Cash",
+      "journal": "Cerebral Cortex",
+      "year": 2014,
+      "doi": "10.1093/cercor/bht127",
+      "pmid": "23680841",
+      "pmcid": "4162511",
+      "arxiv": "",
+      "citations": 185,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar",
+        "openalex",
+        "pubmed"
+      ],
+      "url": "https://www.semanticscholar.org/paper/2cf2667768601a552ea468749dda697d2c3755c2",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 7,
+      "title": "Speech Computations of the Human Superior Temporal Gyrus",
+      "authors": "Ilina Bhaya-Grossman; E. Chang",
+      "journal": "Annual Review of Psychology",
+      "year": 2021,
+      "doi": "10.1146/annurev-psych-022321-035256",
+      "pmid": "34672685",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 158,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/9d682984e5dc8685cd56e59799fadaa16f777339",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 8,
+      "title": "Human Superior Temporal Gyrus Organization of Spectrotemporal Modulation Tuning Derived from Speech Stimuli",
+      "authors": "Patrick W. Hullett; Liberty S. Hamilton; N. Mesgarani; C. Schreiner; E. Chang",
+      "journal": "Journal of Neuroscience",
+      "year": 2016,
+      "doi": "10.1523/jneurosci.1779-15.2016",
+      "pmid": "26865624",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 154,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/6a39110d032b2f0935207cf00c9aee896c3a3dad",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 9,
+      "title": "Integration of faces and vocalizations in ventral prefrontal cortex: Implications for the evolution of audiovisual speech",
+      "authors": "Lizabeth M. Romanski",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "year": 2012,
+      "doi": "10.1073/pnas.1204335109",
+      "pmid": "22723356",
+      "pmcid": "3386875",
+      "arxiv": "",
+      "citations": 101,
+      "openAccess": true,
+      "sources": [
+        "openalex",
+        "pubmed"
+      ],
+      "url": "https://doi.org/10.1073/pnas.1204335109",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 10,
+      "title": "Representation of internal speech by single neurons in human supramarginal gyrus",
+      "authors": "Sarah K. Wandelt; D. Bjånes; K. Pejsa; B. Lee; Charles Y. Liu; R. Andersen",
+      "journal": "Nature Human Behaviour",
+      "year": 2024,
+      "doi": "10.1038/s41562-024-01867-y",
+      "pmid": "38740984",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 79,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/8e61f2afb8b975fe7d08a8c7c3002756d713b560",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 11,
+      "title": "Single-cell activity in human STG during perception of phonemes is organized according to manner of articulation",
+      "authors": "Yair Lakretz; Ori Ossmy; Naama Friedmann; Roy Mukamel; Itzhak Fried",
+      "journal": "NeuroImage",
+      "year": 2020,
+      "doi": "10.1016/j.neuroimage.2020.117499",
+      "pmid": "33186717",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 26,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1016/j.neuroimage.2020.117499",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 12,
+      "title": "Responses to Visual Speech in Human Posterior Superior Temporal Gyrus Examined with iEEG Deconvolution",
+      "authors": "B. Metzger; J. Magnotti; Zheng-Jia Wang; Elizabeth R. Nesbitt; P. Karas; D. Yoshor; M. Beauchamp",
+      "journal": "Journal of Neuroscience",
+      "year": 2020,
+      "doi": "10.1523/jneurosci.0279-20.2020",
+      "pmid": "32727820",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 18,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/d56c9c1c54bc3aa4ae2650b3696b840d8d3eb042",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 13,
+      "title": "Spike-phase coupling of subthalamic neurons to posterior perisylvian cortex predicts speech sound accuracy",
+      "authors": "Matteo Vissani; Alan Bush; Witold J. Lipski; Latané Bullock; Petra Fischer; Clemens Neudorfer; Lori L. Holt; Julie A. Fiez; Robert S. Turner; Robert Mark Richardson",
+      "journal": "Nature Communications",
+      "year": 2025,
+      "doi": "10.1038/s41467-025-58781-8",
+      "pmid": "40204804",
+      "pmcid": "11982203",
+      "arxiv": "",
+      "citations": 14,
+      "openAccess": true,
+      "sources": [
+        "openalex",
+        "pubmed"
+      ],
+      "url": "https://doi.org/10.1038/s41467-025-58781-8",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 14,
+      "title": "Dynamic causal modeling analysis reveals the modulation of motor cortex and integration in superior temporal gyrus during multisensory speech perception",
+      "authors": "Ting Zou; Liyuan Li; Xinju Huang; Chi-Jun Deng; Xu-Yang Wang; Qing Gao; H. Chen; Rong Li",
+      "journal": "Cognitive Neurodynamics",
+      "year": 2023,
+      "doi": "10.1007/s11571-023-09945-z",
+      "pmid": "38826672",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 11,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/e8c26413c73ebdb431214ad002e4535d3eb5238a",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 15,
+      "title": "Top-down semantic predictions align phonetic neuronal dynamics in human superior temporal gyrus",
+      "authors": "Pavo Orepic; W. Truccolo; E. Halgren; S. Cash; A. Giraud; Timothée Proix",
+      "journal": "bioRxiv",
+      "year": 2023,
+      "doi": "10.1038/s41467-026-77942-x",
+      "pmid": "42967905",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 11,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/5b688d35f95a1d8689a941be69fe8d27bcb30e12",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 16,
+      "title": "Explorations and perspectives on the neurobiological bases of autism spectrum disorder",
+      "authors": "John J. Foxe; Sophie Molholm; Stéphane J. Baudouin; Mark T. Wallace",
+      "journal": "European Journal of Neuroscience",
+      "year": 2018,
+      "doi": "10.1111/ejn.13902",
+      "pmid": "29575230",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 9,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1111/ejn.13902",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 17,
+      "title": "Syllable processing is organized in discrete subregions of the human superior temporal gyrus",
+      "authors": "Daniel R. Cleary; Y. Tchoe; A. Bourhis; Charles W. Dickey; Brittany Stedelin; M. Ganji; Sang-He-On Lee; Jih-Wan Lee; Dominic A. Siler; Erik C Brown; B. Rosen; Erik J. Kaestner; Jimmy C. Yang; D. Soper; S. J. Han; A. Paulk; S. Cash; A. Raslan; S. Dayeh; E. Halgren",
+      "journal": "PLoS Biology",
+      "year": 2024,
+      "doi": "10.1371/journal.pbio.3002774",
+      "pmid": "39241107",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 8,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/c8f4cf481396401f119ed036e654c78344dd837a",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 18,
+      "title": "The neuronal representation of information in the human brain",
+      "authors": "Edmund T. Rolls",
+      "journal": "Brain",
+      "year": 2015,
+      "doi": "10.1093/brain/awv242",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 4,
+      "openAccess": false,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1093/brain/awv242",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 19,
+      "title": "Stereoelectroencephalography Reveals Neural Signatures of Multisensory Integration in the Human Superior Temporal Sulcus during Audiovisual Speech Perception",
+      "authors": "Yue Zhang; J. Magnotti; Xiang Zhang; Zheng-Jia Wang; Yingjia Yu; Kathryn A. Davis; S. Sheth; H. I. Chen; D. Yoshor; M. Beauchamp",
+      "journal": "Journal of Neuroscience",
+      "year": 2025,
+      "doi": "10.1523/jneurosci.1037-25.2025",
+      "pmid": "40930977",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 2,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/1204b641f1861614fa3763ee8c116989ff5b6fc7",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 20,
+      "title": "Human subthalamic neurons track speech features and couple with auditory cortex during preparatory listening",
+      "authors": "Yanming Zhu; Alan Bush; Matteo Vissani; Latané Bullock; Robert Mark Richardson",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "doi": "10.1038/s41467-026-78957-0",
+      "pmid": "43145062",
+      "pmcid": "13841922",
+      "arxiv": "",
+      "citations": 1,
+      "openAccess": true,
+      "sources": [
+        "openalex",
+        "pubmed"
+      ],
+      "url": "https://doi.org/10.1038/s41467-026-78957-0",
+      "file": null,
+      "note": null
+    }
+  ]
+}

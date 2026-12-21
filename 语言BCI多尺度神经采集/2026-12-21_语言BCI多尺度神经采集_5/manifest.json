@@ -1,0 +1,89 @@
+{
+  "project": "语言BCI多尺度神经采集/2026-12-21_语言BCI多尺度神经采集_5",
+  "generatedAt": "2026-12-21T23:26:01+08:00",
+  "tool": "lky-search v1.0.0",
+  "kind": "search",
+  "query": "(speech OR language) AND (\"awake craniotomy\" OR intraoperative) AND (\"single neuron\" OR microelectrode OR \"single-unit\" OR Neuropixels) AND (mapping OR recording OR decoding)",
+  "sources": [
+    "pubmed",
+    "europepmc",
+    "openalex",
+    "semanticscholar"
+  ],
+  "sort": "relevance",
+  "filters": {
+    "year_from": 2010,
+    "year_to": null
+  },
+  "outputLayout": {
+    "notes": "*.md",
+    "pdfs": "PDFs/",
+    "data": "results.{csv,ris,bib,json}"
+  },
+  "fullTextPolicy": "本技能只判定 OA；付费与 CNKI 全文由 nature-downloader 获取",
+  "summary": {
+    "total": 3,
+    "with_doi": 3,
+    "open_access": 1
+  },
+  "errors": [],
+  "results": [
+    {
+      "index": 1,
+      "title": "Experience and safety of intraoperative Neuropixels: a case series of 56 patients.",
+      "authors": "Chung JE; Xu D; Greicius QR; Poddar T; Leonard MK; Sellers KK; Andrews JP; Welkenhuysen M; Dutta B; Cadwell CR; Chang EF",
+      "journal": "Journal of neurosurgery",
+      "year": 2026,
+      "doi": "10.3171/2025.4.jns241162",
+      "pmid": "40882239",
+      "pmcid": "PMC12558004",
+      "arxiv": "",
+      "citations": 6,
+      "openAccess": false,
+      "sources": [
+        "europepmc"
+      ],
+      "url": "https://europepmc.org/article/MED/40882239",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 2,
+      "title": "Auditory Single-Unit Responses in the STN Provide Sensorimotor Context for Speech: WSSFN 2025 Interim Meeting. Abstract 0030",
+      "authors": "Alan Bush; Yanming Zhu; Latané Bullock; Matteo Vissani; Robert Mark Richardson",
+      "journal": "NeuroTarget",
+      "year": 2025,
+      "doi": "10.47924/neurotarget2025497",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.47924/neurotarget2025497",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 3,
+      "title": "Cognitive mapping through electrophysiology",
+      "authors": "George A. Ojemann",
+      "journal": "Epilepsia",
+      "year": 2010,
+      "doi": "10.1111/j.1528-1167.2009.02453.x",
+      "pmid": "20331723",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 11,
+      "openAccess": false,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1111/j.1528-1167.2009.02453.x",
+      "file": null,
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "project": "语言BCI多尺度神经采集/2026-12-21_语言BCI多尺度神经采集",
+  "generatedAt": "2026-12-21T23:25:40+08:00",
+  "tool": "lky-search v1.0.0",
+  "kind": "search",
+  "query": "(high-density OR flexible OR microelectrode array) AND (human OR clinical) AND (ECoG OR electrocorticography OR intracranial) AND (speech OR language OR brain-computer interface)",
+  "sources": [
+    "pubmed",
+    "europepmc",
+    "openalex",
+    "semanticscholar"
+  ],
+  "sort": "relevance",
+  "filters": {
+    "year_from": null,
+    "year_to": null
+  },
+  "outputLayout": {
+    "notes": "*.md",
+    "pdfs": "PDFs/",
+    "data": "results.{csv,ris,bib,json}"
+  },
+  "fullTextPolicy": "本技能只判定 OA；付费与 CNKI 全文由 nature-downloader 获取",
+  "summary": {
+    "total": 13,
+    "with_doi": 12,
+    "open_access": 7
+  },
+  "errors": [],
+  "results": [
+    {
+      "index": 1,
+      "title": "Chronically Stable, High-Resolution Micro-Electrocorticographic Brain-Computer Interfaces for Real-Time Motor Decoding.",
+      "authors": "Erda Zhou; Xiner Wang; Jizhi Liang; Yang Liu; Qinrong Yang; Xingchen Ran; Lei Xia; Xiang Zou; Changjiang Liu; Liuyang Sun; Lei Peng; Liang Chen; Ying Mao; Zehan Wu; Tiger H Tao; Zhitao Zhou",
+      "journal": "Adv Sci (Weinh)",
+      "year": 2025,
+      "doi": "10.1002/advs.202506663",
+      "pmid": "40913530",
+      "pmcid": "PMC12677598",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40913530/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 2,
+      "title": "Flexible Surface Electrodes for Electrocorticography in Neurological Diseases and Brain‐Computer Interface Applications",
+      "authors": "Duo Xu; Juyeong Hong; Kyungtai Park; Jong‐Hyun Ahn",
+      "journal": "Small",
+      "year": 2026,
+      "doi": "10.1002/smll.202514286",
+      "pmid": "41700523",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 5,
+      "openAccess": false,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1002/smll.202514286",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 3,
+      "title": "Ultra high-density, 4096-channel intraoperative neurophysiological brain mapping for functional localization of the human central sulcus.",
+      "authors": "Skular AF; Tostaeva G; Ho E; Dister J; Cummins DD; Barth K; Nunez L; Poole A; Mermel CH; Rapoport B; Bederson JB; Saez I",
+      "journal": "Journal of neural engineering",
+      "year": 2026,
+      "doi": "10.1088/1741-2552/aea70f",
+      "pmid": "42735699",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": false,
+      "sources": [
+        "europepmc"
+      ],
+      "url": "https://europepmc.org/article/MED/42735699",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 4,
+      "title": "The Potential for a Speech Brain-Computer Interface Using Chronic Electrocorticography.",
+      "authors": "Qinwan Rabbani; Griffin Milsap; Nathan E Crone",
+      "journal": "Neurotherapeutics",
+      "year": 2019,
+      "doi": "10.1007/s13311-018-00692-2",
+      "pmid": "30617653",
+      "pmcid": "PMC6361062",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30617653/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 5,
+      "title": "Data from: A guidewire-driven deployable high density epidural ECoG array for brain computer interface",
+      "authors": "Tao ZOU; Na Xiao; Ruihong Weng; Xi Chen; Yifan Guo; Danny Tat Ming Chan; Gkk Leung; Yinian Zhang; Paddy K. L. Chan",
+      "journal": "DRYAD",
+      "year": 2026,
+      "doi": "10.5061/dryad.v6wwpzhc3",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.5061/dryad.v6wwpzhc3",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 6,
+      "title": "Development of a direct-ink-write bioelectronic fabrication platform enabling high-fidelity cortical recordings from human patients",
+      "authors": "Averbeck SR; Garg R; Wang Z; Dong R; Hurwitz D; Aguila C; Michiels J; Pradeep S; Jerolmack DJ; Conrad E; Richardson AG; Chen HI; Oswalt D; Beauchamp MS; Vitale F",
+      "journal": "",
+      "year": 2026,
+      "doi": "10.64898/2026.12.08.772393",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": false,
+      "sources": [
+        "europepmc"
+      ],
+      "url": "https://europepmc.org/article/PPR/PPR1392449",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 7,
+      "title": "Minimally invasive implantation of scalable high-density cortical microelectrode arrays for multimodal neural decoding and stimulation",
+      "authors": "Mark Hettick; Elton Ho; Adam J. Poole; Manuel Monge; Demetrios Papageorgiou; Kazutaka Takahashi; Morgan LaMarca; Daniel Trietsch; Kyle Reed; Mark E. Murphy; Stephanie Rider; Kate Gelman; Yoon Woo Byun; Joshua S. Miller; Timothy Hanson; Vanessa Tolosa; Sang-Ho Lee; Sanjay Bhatia; Peter E. Konrad; Michael Mager; Craig H. Mermel; Benjamin I. Rapoport",
+      "journal": "Nature Biomedical Engineering",
+      "year": 2025,
+      "doi": "10.1038/s41551-025-01501-w",
+      "pmid": "41039113",
+      "pmcid": "13278958",
+      "arxiv": "",
+      "citations": 65,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1038/s41551-025-01501-w",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 8,
+      "title": "Spatial resolution dependence on spectral frequency in human speech cortex electrocorticography",
+      "authors": "Leah Muller; Liberty S. Hamilton; Erik Edwards; Kristofer E. Bouchard; Edward F. Chang",
+      "journal": "Journal of Neural Engineering",
+      "year": 2016,
+      "doi": "10.1088/1741-2560/13/5/056013",
+      "pmid": "27578414",
+      "pmcid": "5081035",
+      "arxiv": "",
+      "citations": 79,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1088/1741-2560/13/5/056013",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 9,
+      "title": "Clinically-Applicable High-BPS Motor Imagery Decoding Enabled by High-Density μECoG Brain-Computer Interfaces",
+      "authors": "Erda Zhou; Zuyong Fang; Haowen Zhao; Tiger H. Tao; Zhitao Zhou",
+      "journal": "IEEE International Conference on Micro Electro Mechanical Systems (MEMS)",
+      "year": 2026,
+      "doi": "10.1109/mems64181.2026.11419347",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": false,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1109/mems64181.2026.11419347",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 10,
+      "title": "Toward robust, reproducible, and widely accessible intracranial speech brain-computer interfaces: a comprehensive narrative review of neural mechanisms, hardware, algorithms, evaluation, clinical pathways and future directions",
+      "authors": "Dongyi He; Wai Ting Siok; Nizhuan Wang",
+      "journal": "Artificial Intelligence Review",
+      "year": 2026,
+      "doi": "10.1007/s10462-026-11728-x",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 4,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1007/s10462-026-11728-x",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 11,
+      "title": "The Layer 7 Cortical Interface: A Scalable and Minimally Invasive Brain–Computer Interface Platform",
+      "authors": "Mark Hettick; Elton Ho; Adam J. Poole; Manuel Monge; Demetrios Papageorgiou; Kazutaka Takahashi; Morgan LaMarca; Daniel Trietsch; Kyle Reed; Mark Murphy; Stephanie Rider; Kate Gelman; Yoon Woo Byun; Timothy Hanson; Vanessa Tolosa; Sang‐Ho Lee; Sanjay Bhatia; Peter E. Konrad; Michael Mager; Craig H. Mermel; Benjamin I. Rapoport",
+      "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "year": 2022,
+      "doi": "10.1101/2022.01.02.474656",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 49,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1101/2022.01.02.474656",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 12,
+      "title": "Brain‒Computer Interfaces: Technologies, Applications, and Challenges in the Clinical Domain",
+      "authors": "Guangrui Yang; HAO Zihan; LIU Qi; YAO Lin",
+      "journal": "工程科学与技术",
+      "year": 2026,
+      "doi": "",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doaj.org/article/5cffd2126f844b7b95f4388bca947d89",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 13,
+      "title": "Decoding sign language finger flexions from high-density electrocorticography using graph-optimized block term tensor regression",
+      "authors": "Axel Faes; Eva Calvo Merino; Mariana Pedroso Branco; Anaïs Van Hoylandt; Elina Keirse; Tom Theys; Nick F. Ramsey; Marc M. Van Hulle",
+      "journal": "Journal of Neural Engineering",
+      "year": 2025,
+      "doi": "10.1088/1741-2552/adcd9e",
+      "pmid": "40239679",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 1,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1088/1741-2552/adcd9e",
+      "file": null,
+      "note": null
+    }
+  ]
+}

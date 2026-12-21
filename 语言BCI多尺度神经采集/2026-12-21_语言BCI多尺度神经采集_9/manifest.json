@@ -1,0 +1,395 @@
+{
+  "project": "语言BCI多尺度神经采集/2026-12-21_语言BCI多尺度神经采集_9",
+  "generatedAt": "2026-12-21T23:26:18+08:00",
+  "tool": "lky-search v1.0.0",
+  "kind": "search",
+  "query": "language production frontal temporal network electrocorticography direct electrical stimulation",
+  "sources": [
+    "pubmed",
+    "europepmc",
+    "openalex",
+    "semanticscholar"
+  ],
+  "sort": "cited",
+  "filters": {
+    "year_from": 2012,
+    "year_to": null
+  },
+  "outputLayout": {
+    "notes": "*.md",
+    "pdfs": "PDFs/",
+    "data": "results.{csv,ris,bib,json}"
+  },
+  "fullTextPolicy": "本技能只判定 OA；付费与 CNKI 全文由 nature-downloader 获取",
+  "summary": {
+    "total": 19,
+    "with_doi": 19,
+    "open_access": 18
+  },
+  "errors": [],
+  "results": [
+    {
+      "index": 1,
+      "title": "Motor-language coupling: direct evidence from early Parkinson's disease and intracranial cortical recordings.",
+      "authors": "A. Ibáñez; J. Cardona; Yamil Vidal; A. Blenkmann; Pía Aravena; M. Roca; E. Hurtado; Mirna Nerguizian; L. Amoruso; G. Gómez-Arévalo; A. Chade; Alberto Dubrovsky; O. Gershanik; S. Kochen; Arthur M. Glenberg; F. Manes; T. Bekinschtein",
+      "journal": "Cortex; a journal devoted to the study of the nervous system and behavior",
+      "year": 2013,
+      "doi": "10.1016/j.cortex.2012.02.014",
+      "pmid": "22482695",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 159,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/607411c11bcc02571f69f8d7ee76e738661c13b8",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 2,
+      "title": "A lexical semantic hub for heteromodal naming in middle fusiform gyrus",
+      "authors": "K. Forseth; C. Kadipasaoglu; C. Conner; G. Hickok; R. Knight; N. Tandon",
+      "journal": "Brain : a journal of neurology",
+      "year": 2018,
+      "doi": "10.1093/brain/awy120",
+      "pmid": "29860298",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 145,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/f4084e4ec12f5c9651220cb839f33a53fa640cd9",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 3,
+      "title": "Functional maps of direct electrical stimulation-induced speech arrest and anomia: a multicentre retrospective study",
+      "authors": "Jun-Feng Lu; Ze-Hao Zhao; Jie Zhang; Bin Wu; Yan-Ming Zhu; E. Chang; Jin-Song Wu; H. Duffau; M. Berger",
+      "journal": "Brain : a journal of neurology",
+      "year": 2021,
+      "doi": "10.1093/brain/awab125",
+      "pmid": "33792674",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 95,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/215cd9fb6a57bb51a1642b92cfc46355f437702b",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 4,
+      "title": "Spatio-Temporal Progression of Cortical Activity Related to Continuous Overt and Covert Speech Production in a Reading Task",
+      "authors": "J. Brumberg; D. Krusienski; Shreya Chakrabarti; A. Gunduz; P. Brunner; A. Ritaccio; G. Schalk",
+      "journal": "PLoS ONE",
+      "year": 2016,
+      "doi": "10.1371/journal.pone.0166872",
+      "pmid": "27875590",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 81,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/d9e76ee968e3b117554865b9fe9f1cb4119dc0cc",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 5,
+      "title": "Common Fronto-temporal Effective Connectivity in Humans and Monkeys",
+      "authors": "Francesca Rocchi; H. Oya; F. Balezeau; Alexander J. Billig; Zsuzsanna Kocsis; R. Jenison; K. Nourski; Christopher K. Kovach; M. Steinschneider; Y. Kikuchi; Ariane E. Rhone; B. Dlouhy; H. Kawasaki; R. Adolphs; J. Greenlee; T. Griffiths; M. Howard; C. Petkov",
+      "journal": "bioRxiv",
+      "year": 2020,
+      "doi": "10.1101/2020.04.03.024042",
+      "pmid": "33482086",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 40,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/e9f81827faa8c1578f65908a2f4d425cd63a5733",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 6,
+      "title": "Roles of ventral versus dorsal pathways in language production: an awake language mapping study",
+      "authors": "S. Riès; V. Piai; D. Perry; S. Griffin; K. Jordan; R. Henry; R. Knight; M. S. Berger",
+      "journal": "Brain and Language",
+      "year": 2019,
+      "doi": "10.1016/j.bandl.2019.01.001",
+      "pmid": "30769167",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 39,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/9d65cf48910c81aa95e144221cce654c5828d576",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 7,
+      "title": "Whole-Brain Network Connectivity Underlying the Human Speech Articulation as Emerged Integrating Direct Electric Stimulation, Resting State fMRI and Tractography",
+      "authors": "D. Zacà; F. Corsini; U. Rozzanigo; Monica Dallabona; P. Avesani; L. Annicchiarico; L. Zigiotto; Giovanna Faraca; F. Chioffi; J. Jovicich; S. Sarubbo",
+      "journal": "Frontiers in Human Neuroscience",
+      "year": 2018,
+      "doi": "10.3389/fnhum.2018.00405",
+      "pmid": "30364298",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 37,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/59583c3e931a5b131eef01f40a0d0c89d0a3c8e8",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 8,
+      "title": "Neural correlates of sign language production revealed by electrocorticography.",
+      "authors": "Jennifer Shum; Lora Fanda; Patricia Dugan; Werner K Doyle; Orrin Devinsky; Adeen Flinker",
+      "journal": "Neurology",
+      "year": 2020,
+      "doi": "10.1212/wnl.0000000000010639",
+      "pmid": "32788249",
+      "pmcid": "PMC7734739",
+      "arxiv": "",
+      "citations": 36,
+      "openAccess": true,
+      "sources": [
+        "pubmed",
+        "openalex",
+        "semanticscholar"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32788249/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 9,
+      "title": "Six-dimensional dynamic tractography atlas of language connectivity in the developing brain.",
+      "authors": "M. Sonoda; Brian H. Silverstein; Jeong-Won Jeong; Ayaka Sugiura; Yasuo Nakai; Takumi Mitsuhashi; Robert D. Rothermel; A. Luat; Sandeep Sood; E. Asano",
+      "journal": "Brain : a journal of neurology",
+      "year": 2021,
+      "doi": "10.1093/brain/awab225",
+      "pmid": "34849596",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 35,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/3c7e2300aee34e6b69ac8bc3c0a79e0e820ef0ed",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 10,
+      "title": "Causal involvement of medial inferior frontal gyrus of non-dominant hemisphere in higher order auditory perception: A single case study.",
+      "authors": "Shin-ichiro Osawa; Kyoko Suzuki; E. Asano; Kazushi Ukishiro; D. Agari; Kazuo Kakinuma; Ryuzaburo Kochi; K. Jin; N. Nakasato; T. Tominaga",
+      "journal": "Cortex; a journal devoted to the study of the nervous system and behavior",
+      "year": 2023,
+      "doi": "10.1016/j.cortex.2023.02.007",
+      "pmid": "37060887",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 5,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/0e31d153d10a9998b94708feb6e76ce1b0e32312",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 11,
+      "title": "Motor or non-motor speech interference? A multimodal fMRI and direct cortical stimulation mapping study.",
+      "authors": "B. Tomasino; L. Weis; M. Maieron; G. Pauletto; L. Verriello; R. Budai; T. Ius; S. D'Agostini; L. Fadiga; M. Škrap",
+      "journal": "Neuropsychologia",
+      "year": 2024,
+      "doi": "10.1016/j.neuropsychologia.2024.108876",
+      "pmid": "38555064",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 3,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/0d5c5c3392abf0b7846ad804b0335b0d030c064a",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 12,
+      "title": "Author response: The Neurodata Without Borders ecosystem for neurophysiological data science",
+      "authors": "Oliver Rübel; Andrew J. Tritt; Ryan Ly; Ben Dichter; Satrajit S. Ghosh; Lawrence Niu; Pamela M. Baker; Iván Soltész; Lydia Ng; Karel Svoboda; Loren M. Frank; Kristofer E. Bouchard",
+      "journal": "eLife",
+      "year": 2022,
+      "doi": "10.7554/elife.78362.sa2",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 1,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.7554/elife.78362.sa2",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 13,
+      "title": "An advancement of intraoperative language mapping in awake craniotomy",
+      "authors": "Rhiannon Mackenzie-Phelan; F. McGlone; Samantha Brooks; D. Roberts",
+      "journal": "Neurocase",
+      "year": 2026,
+      "doi": "10.1080/13554794.2026.2666421",
+      "pmid": "42087473",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/a0596d562e1845f73aa43e42ea33023e42e7578b",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 14,
+      "title": "Role and Function of the Opercula.",
+      "authors": "L. Zigiotto; S. Sarubbo",
+      "journal": "Journal of clinical neurophysiology",
+      "year": 2026,
+      "doi": "10.1097/wnp.0000000000001283",
+      "pmid": "42690093",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/490c22c5edb617d311e7595d3b2e4956287f0fb3",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 15,
+      "title": "Abstract TP111: Multielectrode Network Stimulation (ME-NETS) with tDCS modulates connectivity between brain regions as demonstrated by concurrent tDCS and rs-fMRI – implications for facilitating stroke recovery",
+      "authors": "G. Schlaug; Anant B. Shinde",
+      "journal": "Stroke",
+      "year": 2025,
+      "doi": "10.1161/str.56.suppl_1.tp111",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/a8d42122de9235da47673321e9711e6d2c681823",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 16,
+      "title": "Editor's evaluation: The Neurodata Without Borders ecosystem for neurophysiological data science",
+      "authors": "Laura Lee Colgin",
+      "journal": "eLife",
+      "year": 2022,
+      "doi": "10.7554/elife.78362.sa0",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.7554/elife.78362.sa0",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 17,
+      "title": "Decision letter: The Neurodata Without Borders ecosystem for neurophysiological data science",
+      "authors": "",
+      "journal": "eLife",
+      "year": 2022,
+      "doi": "10.7554/elife.78362.sa1",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.7554/elife.78362.sa1",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 18,
+      "title": "OS10.7.A Localization patterns of language errors during direct electrical brain stimulation: a systematic review",
+      "authors": "E. Collée; A. Vincent; C. Dirven; D. Satoer",
+      "journal": "Neuro-Oncology",
+      "year": 2021,
+      "doi": "10.1093/neuonc/noab180.045",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "semanticscholar"
+      ],
+      "url": "https://www.semanticscholar.org/paper/ed259ab53a18e0bb257078630d2ce36b16f8881f",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 19,
+      "title": "The peri-Sylvian cortical network underlying single word repetition revealed by electrocortical stimulation and direct neural recordings.",
+      "authors": "Matthew K Leonard; Ruofan Cai; Miranda C Babiak; Angela Ren; Edward F Chang",
+      "journal": "Brain Lang",
+      "year": 2019,
+      "doi": "10.1016/j.bandl.2016.06.001",
+      "pmid": "27450996",
+      "pmcid": "PMC5790638",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27450996/",
+      "file": null,
+      "note": null
+    }
+  ]
+}

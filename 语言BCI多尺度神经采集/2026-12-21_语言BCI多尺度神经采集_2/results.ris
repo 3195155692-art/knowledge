@@ -1,0 +1,370 @@
+TY  - JOUR
+AU  - Kalman A Katlowitz
+AU  - Eric R Cole
+AU  - Elizabeth A Mickiewicz
+AU  - Shraddha Shah
+AU  - Melissa Franch
+AU  - Joshua A Adkinson
+AU  - James L Belanger
+AU  - Raissa K Mathura
+AU  - Domokos Meszéna
+AU  - Matthew McGinley
+AU  - William Muñoz
+AU  - Garrett P Banks
+AU  - Sydney S Cash
+AU  - Chih-Wei Hsu
+AU  - Angelique C Paulk
+AU  - Nicole R Provenza
+AU  - Andrew J Watrous
+AU  - Ziv Williams
+AU  - Alica M Goldman
+AU  - Vaishnav Krishnan
+AU  - Atul Maheshwari
+AU  - Sarah R Heilbronner
+AU  - Robert Kim
+AU  - Nuttida Rungratsameetaweemana
+AU  - Benjamin Y Hayden
+AU  - Sameer A Sheth
+TI  - Plasticity and language in the anaesthetized human hippocampus.
+JO  - Nature
+AB  - Consciousness is a fundamental component of cognition1, but the degree to which higher-order pattern recognition relies on it remains disputed2,3. Here we demonstrate the persistence of oddball discrimination, semantic processing and online prediction in individuals under general-anaesthesia-induced loss of consciousness4,5. Using high-density Neuropixels microelectrodes6 to record both single-unit and local-field-potential neural activity in the human hippocampus while playing a series of tones to anaesthetized patients, we found that hippocampal neurons and local oscillations retained some detection of oddball tones. This effect size grew over the course of the experiment (around 10 min), demonstrating representational plasticity. A biologically plausible recurrent neural network model showed that learning and oddball representation are an emergent property of flexible tone discrimination. Moreover, when we played language stimuli, single units and local field potentials carried information about the semantic and grammatical features of natural speech, even predicting semantic information about upcoming words. Together these results indicate that in the hippocampus, which is anatomically and functionally distant from primary sensory cortices7, complex processing of sensory stimuli occurs even in the unconscious state.
+PY  - 2026
+DA  - 2026-Jun
+VL  - 654
+IS  - 8119
+SP  - 714
+EP  - 723
+DO  - 10.1038/s41586-026-10448-0
+AN  - 42092132
+UR  - https://pubmed.ncbi.nlm.nih.gov/42092132/
+PB  - Nature Portfolio
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Itzhak Fried
+TI  - Human Lateral Temporal Cortical Single Neuron Activity during Language, Recent Memory, and Learning
+JO  - The MIT Press eBooks
+AB  - Findings from the author's studies utilizing intraoperative single neuron recording in lateral temporal cortex during epilepsy surgery to study changes in activity with language, recent verbal memory and verbal associative learning measures are reviewed. In an individual neuron these changes were often very specific to one function, even in only one modality. However, they were widely dispersed to either temporal lobe. Those lateralized to the language dominant hemisphere involved early and sustained changes; for language this often was inhibition of activity. Verbal memory and learning measures were characterized by increased activity in these and other neurons at memory encoding or when an association was learned, often “tonic” sustained changes. The relation of this activity to local field potentials suggests that the excitation is a local network effect, the inhibition, more distant inputs. Studies showing differential changes with implicit compared to explicit memory and recall compared to recognition memory retrieval for verbal material, and memory for spatial materials are also reviewed.
+PY  - 2014
+DA  - 2014-07-31
+SP  - 247
+EP  - 272
+DO  - 10.7551/mitpress/9780262027205.003.0014
+UR  - https://doi.org/10.7551/mitpress/9780262027205.003.0014
+PB  - The MIT Press
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Ariel Edward Hight
+AU  - Michele N Insanally
+AU  - Julia K Scarpa
+AU  - Yew-Song Cheng
+AU  - Michael Trumpis
+AU  - Jonathan Viventi
+AU  - Mario A Svirsky
+AU  - Robert C Froemke
+TI  - Distinct cortical encoding of acoustic and electrical cochlear stimulation.
+JO  - bioRxiv
+AB  - Cochlear implants are neuroprosthetic devices that restore hearing and speech comprehension to profoundly deaf humans, and represent an exemplar application of biomedical engineering and research to clinical conditions. However, the utility of these devices in many subjects is limited, largely due to lack of information about how neural circuits respond to implant stimulation. Recently we showed that deafened rats can use cochlear implants to recognize sounds, and that this training refined the responses of single neurons in the primary auditory cortex. Here we asked how local populations of cortical neurons represent acute implant stimuli, using electrode arrays we developed for cortical surface recordings for micro-electrocorticography (μECoG), a form of intracranial electroencephalography (iEEG). We found that there was a limited tonotopic organization across recording sites, relative to a clearer tonotopic spatial representation in normal-hearing rats. Single-trial iEEG responses to acoustic inputs were more reliable than responses to cochlear implant stimulation, although stimulus identity could be successfully decoded in both cases. However, the spatio-temporal response profiles to acoustic vs cochlear implant stimulation were substantially different. Decoders trained on acoustic responses showed essentially zero information transfer when tested on electrical stimulation responses in the same animals after deafening and cochlear implant stimulation. Thus while acute cochlear implant stimulation might activate the auditory cortex in a cochleotopic manner, the dynamics of network activity are quite distinct, suggesting that pitch percepts from acoustic and electrical stimulation are fundamentally different.
+PY  - 2025
+DA  - 2025-Aug-01
+DO  - 10.1101/2025.08.01.668170
+AN  - 40766385
+UR  - https://pubmed.ncbi.nlm.nih.gov/40766385/
+ER  - 
+
+TY  - JOUR
+AU  - Sergey D. Stavisky
+AU  - Paymon Garakani Rezaii
+AU  - Francis R. Willett
+AU  - Leigh R. Hochberg
+AU  - K.V. Shenoy
+AU  - Jaimie M. Henderson
+TI  - Decoding Speech from Intracortical Multielectrode Arrays in Dorsal “Arm/Hand Areas” of Human Motor Cortex
+JO  - Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)
+AB  - Neural prostheses are being developed to restore speech to people with neurological injury or disease. A key design consideration is where and how to access neural correlates of intended speech. Most prior work has examined cortical field potentials at a coarse resolution using electroencephalography (EEG) or medium resolution using electrocorticography (ECoG). The few studies of speech with single-neuron resolution recorded from ventral areas known to be part of the speech network. Here, we recorded from two 96- electrode arrays chronically implanted into the 'hand knob' area of motor cortex while a person with tetraplegia spoke. Despite being located in an area previously demonstrated to modulate during attempted arm movements, many electrodes' neuronal firing rates responded to speech production. In offline analyses, we could classify which of 9 phonemes (plus silence) was spoken with 81% single-trial accuracy using a combination of spike rate and local field potential (LFP) power. This suggests that high-fidelity speech prostheses may be possible using large-scale intracortical recordings in motor cortical areas involved in controlling speech articulators.
+PY  - 2018
+DA  - 2018-07-01
+VL  - 2018
+SP  - 93
+EP  - 97
+DO  - 10.1109/embc.2018.8512199
+AN  - 30440349
+UR  - https://doi.org/10.1109/embc.2018.8512199
+PB  - Institute of Electrical and Electronics Engineers
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Neha Joshi
+AU  - Yu Ng
+AU  - Karran Thakkar
+AU  - Daniel Duque
+AU  - Pingbo Yin
+AU  - Jonathan Fritz
+AU  - Mounya Elhilali
+AU  - Shihab Shamma
+TI  - Temporal Coherence Shapes Cortical Responses to Speech Mixtures in a Ferret Cocktail Party.
+JO  - bioRxiv
+AB  - Segregation of complex sounds such as speech, music and animal vocalizations as they simultaneously emanate from multiple sources (referred to as the "cocktail party problem") is a remarkable ability that is common in humans and animals alike. The neural underpinnings of this process have been extensively studied behaviorally and physiologically in non-human animals primarily with simplified sounds (tones and noise sequences). In humans, segregation experiments utilizing more complex speech mixtures are common; but physiological experiments have relied on EEG/MEG/ECoG recordings that sample activity from thousands of neurons, often obscuring the detailed processes that give rise to the observed segregation. The present study combines the insights from animal single-unit physiology with segregation of speech-like mixtures. Ferrets were trained to attend to a female voice and detect a target word, both in presence or absence of a concurrent, equally salient male voice. Single neuron recordings were obtained from primary and secondary ferret auditory cortical fields, as well as frontal cortex. During task performance, representation of the female words became more enhanced relative to those of the (distractor) male in all cortical regions, especially in the higher auditory cortical field. Analysis of the temporal and spectral response characteristics during task performance reveals how speech segregation gradually emerges in the auditory cortex. A computational model evaluated on the same voice mixtures replicates and extends these results to different attentional targets (attention to female or male voices). These findings are consistent with the temporal coherence theory whereby attention to a target voice anchors neural activity in cortical networks hence binding together channels that are coherently temporally-modulated with the target, and ultimately forming a common auditory stream.
+PY  - 2024
+DA  - 2024-Jun-11
+DO  - 10.1101/2024.05.21.595171
+AN  - 38915590
+UR  - https://pubmed.ncbi.nlm.nih.gov/38915590/
+ER  - 
+
+TY  - JOUR
+AU  - Abraham Dada
+AU  - Quinn Greicius
+AU  - Yuhan Hao
+AU  - Matilde Pittarello
+AU  - Saritha Krishna
+AU  - Stephanie Hu
+AU  - Cesar Gonzalez
+AU  - Aria Lin
+AU  - Emily Cunningham
+AU  - Sanjeev J. Herr
+AU  - Youssef Sibih
+AU  - Vardhaan Sai Ambati
+AU  - Paul McMillan
+AU  - Gray S. Umbach
+AU  - Alexander A. Aabedi
+AU  - Violeta Ubadiah
+AU  - Jacob Young
+AU  - David Brang
+AU  - Edward F. Chang
+AU  - Shawn L. Hervey‐Jumper
+TI  - Genomic and electrophysiological modeling of speech representations in the human cortex
+JO  - Neuro-Oncology
+AB  - Glioma-associated circuit remodeling is linked to hyperexcitability and cognitive dysfunction, yet how tumor-infiltrated eloquent cortex retains or loses information processing remains poorly understood. Here, we investigate why some glioma-infiltrated face-motor sites preserve speech computation while others exhibit degraded speech representations, identifying circuit and molecular features distinguishing these states. To model glioma-induced disruption of speech-circuit function, we used intraoperative electrocorticography during speech production, analyzing 9,806 trials over 9.5 hours across 2,728 electrodes in 62 glioma patients (1,297 from IDH-wildtype and 1,431 from IDH-mutant patients.) .Temporal receptive field models quantified speech encoding at each electrode. Tumor-infiltrated electrodes less frequently preserved speech representations than normal-appearing electrodes demonstrating tumor-associated disruption of speech computation. We then focused on tumor-infiltrated electrodes, comparing electrophysiologic features of preserved and degraded representation sites. Degraded electrodes showed flattening of the aperiodic spectral slope, a marker of cortical hyperexcitability. To identify cellular and regulatory programs underlying this hyperexcitable degraded state, we performed single-nucleus multiomic profiling of matched face-motor biopsies from annotated tumor-infiltrated sites (78,049 nuclei, 15 samples, 2 patients). Degraded sites showed expansion of upper-layer excitatory neurons and loss of activity-dependent chromatin accessibility, suggesting disruption of activity-regulated neuronal programs that support preserved speech computation. CellChat ligand-receptor analysis revealed degraded-specific signaling between MDK, a secreted growth factor, and PTPRZ1, a receptor tyrosine phosphatase implicated in glioma growth, nominating a tumor–neural communication axis enriched in degraded speech representation states. Together, these data suggest that degraded sites harbor tumor microenvironments biased toward neuronal hyperexcitability. To functionally validate the ECoG-derived hyperexcitability signature, we co-cultured primary mouse cortical neurons with patient-matched preserved- and degraded-site biopsies on 2D multi-electrode arrays. Consistent with reduced aperiodic spectral slope, degraded-site biopsies increased neuronal firing rates and synchrony. In summary, tumor-infiltrated face-motor cortex can retain speech computation, but degraded representations are associated with cortical hyperexcitability and glioma growth/invasion-associated tumor–neural communication. These findings identify a targetable circuit mechanism underlying functional decline in glioma patients
+PY  - 2026
+DA  - 2026-11-01
+VL  - 28
+IS  - Supplement_4
+SP  - noag189.203
+DO  - 10.1093/neuonc/noag189.203
+UR  - https://doi.org/10.1093/neuonc/noag189.203
+PB  - Oxford University Press
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Matthew K Leonard
+AU  - Laura Gwilliams
+AU  - Kristin K Sellers
+AU  - Jason E Chung
+AU  - Duo Xu
+AU  - Gavin Mischler
+AU  - Nima Mesgarani
+AU  - Marleen Welkenhuysen
+AU  - Barundeb Dutta
+AU  - Edward F Chang
+TI  - Large-scale single-neuron speech sound encoding across the depth of human cortex.
+JO  - Nature
+AB  - Understanding the neural basis of speech perception requires that we study the human brain both at the scale of the fundamental computational unit of neurons and in their organization across the depth of cortex. Here we used high-density Neuropixels arrays1-3 to record from 685 neurons across cortical layers at nine sites in a high-level auditory region that is critical for speech, the superior temporal gyrus4,5, while participants listened to spoken sentences. Single neurons encoded a wide range of speech sound cues, including features of consonants and vowels, relative vocal pitch, onsets, amplitude envelope and sequence statistics. Neurons at each cross-laminar recording exhibited dominant tuning to a primary speech feature while also containing a substantial proportion of neurons that encoded other features contributing to heterogeneous selectivity. Spatially, neurons at similar cortical depths tended to encode similar speech features. Activity across all cortical layers was predictive of high-frequency field potentials (electrocorticography), providing a neuronal origin for macroelectrode recordings from the cortical surface. Together, these results establish single-neuron tuning across the cortical laminae as an important dimension of speech encoding in human superior temporal gyrus.
+PY  - 2024
+DA  - 2024-Feb
+VL  - 626
+IS  - 7999
+SP  - 593
+EP  - 602
+DO  - 10.1038/s41586-023-06839-2
+AN  - 38093008
+UR  - https://pubmed.ncbi.nlm.nih.gov/38093008/
+PB  - Nature Portfolio
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Yanming Zhu
+AU  - Alan Bush
+AU  - Matteo Vissani
+AU  - Latané Bullock
+AU  - Robert Mark Richardson
+TI  - Human subthalamic neurons track speech features and couple with auditory cortex during preparatory listening
+JO  - Nature Communications
+AB  - The basal ganglia-thalamocortical loop is widely implicated in speech production, yet its role during listening remains underexplored. Here, using a listen-and-repeat syllable-triplet task during deep brain stimulation implantation, we show that human subthalamic nucleus (STN) single‑unit activity is modulated during auditory presentation, and that a subset of neurons encodes phonetic (consonant and vowel) and position features prior to overt speech onset. Using intraoperative microelectrode recordings, across 205 units, ~39% of units changed firing rate during listening. Within these, auditory-syllable units carried phonetic and/or position information, primarily in units also modulated during speech. Auditory presentation also elicited beta‑band desynchronization in STN local field potential (LFP) and revealed frequency‑specific spike‑phase coupling (SPC) with cortex: auditory‑specific units coupled predominantly with superior temporal gyrus (STG) in alpha, whereas units modulated during both auditory and speech epochs preferentially coupled with sensorimotor regions in beta. Together, these results indicate that auditory inputs can rapidly modulate human STN activity during a listen-and-repeat task, support a role for the STN in auditory-motor integration, and indicate frequency‑specific routing within human cortical-subcortical loops from listening to subsequent speech production.
+PY  - 2026
+DA  - 2026-11-02
+VL  - 17
+IS  - 1
+SP  - 12247
+DO  - 10.1038/s41467-026-78957-0
+AN  - 43145062
+UR  - https://doi.org/10.1038/s41467-026-78957-0
+PB  - Nature Portfolio
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Chandramouli Chandrasekaran
+AU  - Asif A Ghazanfar
+TI  - Different neural frequency bands integrate faces and voices differently in the superior temporal sulcus.
+JO  - J Neurophysiol
+AB  - The integration of auditory and visual information is required for the default mode of speech-face-to-face communication. As revealed by functional magnetic resonance imaging and electrophysiological studies, the regions in and around the superior temporal sulcus (STS) are implicated in this process. To provide greater insights into the network-level dynamics of the STS during audiovisual integration, we used a macaque model system to analyze the different frequency bands of local field potential (LFP) responses to the auditory and visual components of vocalizations. These vocalizations (like human speech) have a natural time delay between the onset of visible mouth movements and the onset of the voice (the "time-to-voice" or TTV). We show that the LFP responses to faces and voices elicit distinct bands of activity in the theta (4-8 Hz), alpha (8-14 Hz), and gamma (>40 Hz) frequency ranges. Along with single neuron responses, the gamma band activity was greater for face stimuli than voice stimuli. Surprisingly, the opposite was true for the low-frequency bands-auditory responses were of a greater magnitude. Furthermore, gamma band responses in STS were sustained for dynamic faces but not so for voices (the opposite is true for auditory cortex). These data suggest that visual and auditory stimuli are processed in fundamentally different ways in the STS. Finally, we show that the three bands integrate faces and voices differently: theta band activity showed weak multisensory behavior regardless of TTV, the alpha band activity was enhanced for calls with short TTVs but showed little integration for longer TTVs, and finally, the gamma band activity was consistently enhanced for all TTVs. These data demonstrate that LFP activity from the STS can be segregated into distinct frequency bands which integrate audiovisual communication signals in an independent manner. These different bands may reflect different spatial scales of network processing during face-to-face communication.
+PY  - 2009
+DA  - 2009-Feb
+VL  - 101
+IS  - 2
+SP  - 773
+EP  - 88
+DO  - 10.1152/jn.90843.2008
+AN  - 19036867
+UR  - https://pubmed.ncbi.nlm.nih.gov/19036867/
+ER  - 
+
+TY  - JOUR
+AU  - Daniel B. Rubin
+AU  - Tommy Hosman
+AU  - Anastasia Kapitonava
+AU  - John D. Simeral
+AU  - Sydney S. Cash
+AU  - Leigh R. Hochberg
+TI  - Decoding Speech from Human Motor Cortex Using an Intracortical Brain Computer Interface (P17-6.002)
+JO  - Neurology
+AB  - Objective: To understand the neural basis of speech encoding in human motor cortex and to develop algorithms to decode intended speech using an intracortical brain computer interface (iBCI). Background: For people with ALS, locked-in syndrome, and other conditions that cause quadriparesis and severe dysarthria/anarthria, the loss of fluent communication is highly disabling. Previously, iBCIs have allowed people with paralysis to type and write individual letters and decode phonemes; an ECoG BCI has also been used to decode a vocabulary of 50 spoken words. Here we describe our efforts to decode intended speech using an iBCI; with signals from populations of single neurons and local field potentials, we anticipate this approach will allow accurate and robust decoding. Design/Methods: Research is conducted with permission under an Investigational Device Exemption from US FDA and the MGH IRB. A 37-year-old with quadriplegia from a spinal cord injury enrolled in the BrainGate clinical trial had two 96-channel microelectrode arrays placed chronically in dominant precentral gyrus. During recording sessions at his home, the participant read pseudo-randomly presented words and sentences while neural activity was recorded. Results: Principal component analysis identified the 100-dimensional feature space capturing the greatest variance across the speech task. A support vector machine (SVM)-based decoder was used to distinguish between each spoken word and epochs of silence. In cross-validated analyses, the SVM correctly distinguished epochs of speech from silence in 96.6% of 2440ms epochs spanning 1176 spoken words over 3220 seconds of word reading. Individual articulatory elements of speech were also well discriminated, with clustering of words observed most strongly on initial consonant sound. Conclusions: In this preliminary study, iBCIs can be used to detect intended speech directly from motor cortex. Ongoing work is focused on enhancing and refining decoding algorithms to restore fluent speech-based communication to people with severe dysarthria and anarthria. Disclosure: Dr. Rubin has received personal compensation in the range of $10,000-$49,999 for serving on a Scientific Advisory or Data Safety Monitoring board for Celgene/BMS. The institution of Dr. Rubin has received research support from AAN. The institution of Dr. Rubin has received research support from NINDS. Dr. Rubin has received intellectual property interests from a discovery or technology relating to health care. Miss Kapitonava has nothing to disclose. Dr. Simeral has received research support from Office of Research and Development, Rehabilitation R&D Service, Department of Veterans Affairs. Dr. Simeral has received research support from National Institutes of Health (NIDCD, NINDS). Dr. Cash has received stock or an ownership interest from Beacon Biosignals. The institution of Dr. Hochberg has received research support from Paradromics, Synchron, and Neuralink through the MGH Translational Research Center. Dr. Hochberg has received intellectual property interests from a discovery or technology relating to health care.
+PY  - 2022
+DA  - 2022-05-03
+VL  - 98
+IS  - 18_supplement
+SP  - 3743
+DO  - 10.1212/wnl.98.18_supplement.3743
+UR  - http://dx.doi.org/10.1212/wnl.98.18_supplement.3743
+PB  - Lippincott Williams & Wilkins
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Martin G Bleichner
+AU  - Johan M Jansma
+AU  - Jim Sellmeijer
+AU  - Mathijs Raemaekers
+AU  - Nicolas F Ramsey
+TI  - Give me a sign: decoding complex coordinated hand movements using high-field fMRI.
+JO  - Brain Topogr
+AB  - Decoding movements from the human cortex has been a topic of great interest for controlling an artificial limb in non-human primates and severely paralyzed people. Here we investigate feasibility of decoding gestures from the sensorimotor cortex in humans, using 7 T fMRI. Twelve healthy volunteers performed four hand gestures from the American Sign Language Alphabet. These gestures were performed in a rapid event related design used to establish the classifier and a slow event-related design, used to test the classifier. Single trial patterns were classified using a pattern-correlation classifier. The four hand gestures could be classified with an average accuracy of 63 % (range 35–95 %), which was significantly above chance (25 %). The hand region was, as expected, the most active region, and the optimal volume for classification was on average about 200 voxels, although this varied considerably across individuals. Importantly, classification accuracy correlated significantly with consistency of gesture execution. The results of our study demonstrate that decoding gestures from the hand region of the sensorimotor cortex using 7 T fMRI can reach very high accuracy, provided that gestures are executed in a consistent manner. Our results further indicate that the neuronal representation of hand gestures is robust and highly reproducible. Given that the most active foci were located in the hand region, and that 7 T fMRI has been shown to agree with electrocorticography, our results suggest that this confined region could serve to decode sign language gestures for intracranial brain–computer interfacing using surface grids.
+PY  - 2014
+DA  - 2014-Mar
+VL  - 27
+IS  - 2
+SP  - 248
+EP  - 57
+DO  - 10.1007/s10548-013-0322-x
+AN  - 24122368
+UR  - https://pubmed.ncbi.nlm.nih.gov/24122368/
+ER  - 
+
+TY  - JOUR
+AU  - Asif A. Ghazanfar
+AU  - Chandramouli Chandrasekaran
+AU  - Ryan J. Morrill
+TI  - Dynamic, rhythmic facial expressions and the superior temporal sulcus of macaque monkeys: implications for the evolution of audiovisual speech
+JO  - European Journal of Neuroscience
+AB  - Audiovisual speech has a stereotypical rhythm that is between 2 and 7 Hz, and deviations from this frequency range in either modality reduce intelligibility. Understanding how audiovisual speech evolved requires investigating the origins of this rhythmic structure. One hypothesis is that the rhythm of speech evolved through the modification of some pre-existing cyclical jaw movements in a primate ancestor. We tested this hypothesis by investigating the temporal structure of lipsmacks and teeth-grinds of macaque monkeys and the neural responses to these facial gestures in the superior temporal sulcus (STS), a region implicated in the processing of audiovisual communication signals in both humans and monkeys. We found that both lipsmacks and teeth-grinds have consistent but distinct peak frequencies and that both fall well within the 2-7 Hz range of mouth movements associated with audiovisual speech. Single neurons and local field potentials of the STS of monkeys readily responded to such facial rhythms, but also responded just as robustly to yawns, a nonrhythmic but dynamic facial expression. All expressions elicited enhanced power in the delta (0-3Hz), theta (3-8Hz), alpha (8-14Hz) and gamma (> 60 Hz) frequency ranges, and suppressed power in the beta (20-40Hz) range. Thus, STS is sensitive to, but not selective for, rhythmic facial gestures. Taken together, these data provide support for the idea that that audiovisual speech evolved (at least in part) from the rhythmic facial gestures of an ancestral primate and that the STS was sensitive to and thus 'prepared' for the advent of rhythmic audiovisual communication.
+PY  - 2010
+DA  - 2010-05-01
+VL  - 31
+IS  - 10
+SP  - 1807
+EP  - 1817
+DO  - 10.1111/j.1460-9568.2010.07209.x
+AN  - 20584185
+UR  - https://doi.org/10.1111/j.1460-9568.2010.07209.x
+PB  - Wiley
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Kenji Ibayashi
+AU  - Naoto Kunii
+AU  - Takeshi Matsuo
+AU  - Yohei Ishishita
+AU  - Seijiro Shimada
+AU  - Kensuke Kawai
+AU  - Nobuhito Saito
+TI  - Decoding Speech With Integrated Hybrid Signals Recorded From the Human Ventral Motor Cortex.
+JO  - Front Neurosci
+AB  - Restoration of speech communication for locked-in patients by means of brain computer interfaces (BCIs) is currently an important area of active research. Among the neural signals obtained from intracranial recordings, single/multi-unit activity (SUA/MUA), local field potential (LFP), and electrocorticography (ECoG) are good candidates for an input signal for BCIs. However, the question of which signal or which combination of the three signal modalities is best suited for decoding speech production remains unverified. In order to record SUA, LFP, and ECoG simultaneously from a highly localized area of human ventral sensorimotor cortex (vSMC), we fabricated an electrode the size of which was 7 by 13 mm containing sparsely arranged microneedle and conventional macro contacts. We determined which signal modality is the most capable of decoding speech production, and tested if the combination of these signals could improve the decoding accuracy of spoken phonemes. Feature vectors were constructed from spike frequency obtained from SUAs and event-related spectral perturbation derived from ECoG and LFP signals, then input to the decoder. The results showed that the decoding accuracy for five spoken vowels was highest when features from multiple signals were combined and optimized for each subject, and reached 59% when averaged across all six subjects. This result suggests that multi-scale signals convey complementary information for speech articulation. The current study demonstrated that simultaneous recording of multi-scale neuronal activities could raise decoding accuracy even though the recording area is limited to a small portion of cortex, which is advantageous for future implementation of speech-assisting BCIs.
+PY  - 2018
+DA  - 2018
+VL  - 12
+SP  - 221
+DO  - 10.3389/fnins.2018.00221
+AN  - 29674950
+UR  - https://pubmed.ncbi.nlm.nih.gov/29674950/
+PB  - Frontiers Media
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Johanna Maria Rimmele
+AU  - Joachim Groß
+AU  - Sophie Molholm
+AU  - Anne Keitel
+TI  - Editorial: Brain Oscillations in Human Communication
+JO  - Frontiers in Human Neuroscience
+AB  - This Research Topic featured 15 articles from a wide range of research areas related to human communication. All contributions focus on rhythmic brain activity as opposed to, for example, event related potentials or functional imaging approaches. Rhythmic brain activity has been shown to be of immense importance for the temporal coordination of neural activity and, consequently, for all aspects of cognition and behaviour (Buzsaki & Draguhn, 2004; Wang, 2010). In this editorial, we summarise the research on rhythmic brain activity in language and communication that appeared in this research topic (see Table 1). Perception of spoken languageLow-frequency (delta, theta) neuronal oscillations (and the coupling with gamma-band oscillations) have been shown to have a crucial role in speech perception, particularly in the segmentation of the continuous acoustic stream into linguistically meaningful units (Ding, Melloni, Zhang, Tian, & Poeppel, 2016; Ding & Simon, 2014; Giraud & Poeppel, 2012; Keitel, Gross, & Kayser, 2017). By now, many studies have shown that low-frequency neuronal activity in auditory cortex tracks the slow energy fluctuations in the speech acoustics (Gross et al., 2013; Keitel, Ince, Gross, & Kayser, 2017; H. Luo & Poeppel, 2007; Rimmele, Zion Golumbic, Schroger, & Poeppel, 2015). The functional relevance of this neuronal phase alignment, however, and whether it actually reflects the entrainment of endogenous neuronal oscillations to a speech signal (as opposed to event related potentials) are controversial.O’Connell and colleagues (2015) shed light on the tonotopy of multiscale neuronal entrainment in auditory cortex (A1) by using single cell recordings in maquaces. They provide evidence for multiscale entrainment to clicks presented at regular intervals in the gamma and delta range. Particularly, neurons in the region of 11-16 kHz on the tonotopic maps of A1 aligned their excitability to the attended sounds, while the remaining part of A1 showed response suppression. The findings suggest a function of cortical entrainment to a rhythmic stimulation in the selection and processing of attended sounds (O'Connell, Barczak, Schroeder, & Lakatos, 2014), which might be at play in speech perception.A crucial question is which aspects of the speech signal trigger the low-frequency phase alignment to the speech acoustics that are involved in speech comprehension. Aubanel and colleagues (2016) investigated this by isochronously re-timing temporally distorted speech with anchor points either at syllable onsets (linguistic cues) or at amplitude envelope peaks (acoustic cues). They showed that speech comprehension benefits most from linguistically motivated cues, that is, a re-timing at stressed syllable onsets. The extent to which low-frequency neuronal phase alignment can be modulated by higher-level processes is controversial (Haegens & Golumbic, 2017; Teng, Tian, Doelling, & Poeppel, 2017). By reviewing previous literature, Zoefel & VanRullen (2015a) discuss the contribution of high-level processes to the cortical low-frequency entrainment to speech. Particularly, based on high-level modulations of speech processing, as well as the finding of entrainment in the absence of low-level rhythmical cues (Zoefel & VanRullen, 2015b, 2016) they suggest that the theta phase alignment indicates oscillatory entrainment and not mere resonance phenomena caused by a rhythmic stimulation. The authors discuss the functional role of cortical entrainment with respect to speech intelligibility and provide theoretical considerations to integrate stimulus driven effects and top-down modulations of speech processing into a unified model. Lewis and colleagues (2016) focus on a specific aspect of high-level processes in spoken language comprehension. They review current research on the role of beta-band oscillations in sentence processing. This research suggests a function either in sentence-level top-down predictions about the up-coming linguistic input, or in indicating the maintenance of the current processing mode, relevant for deriving the meaning of a sentence (Lewis & Bastiaansen, 2015; Lewis, Wang, & Bastiaansen, 2015). In this review, they additionally present preliminary magnetoencephalography (MEG) data, supporting the latter interpretation. Speech production and neuronal oscillationsAlthough cortical oscillations have been shown to be involved in sensorimotor coordination (Arnal & Giraud, 2012), which is vital for speech production, the exact function of oscillations in speech production is little understood. Jenson and colleagues (2015) investigated the temporal dynamics of alpha-band activity in the auditory posterior dorsal stream during speech production and perception, using a novel analysis method (combining independent component analysis and event related spectral perturbations) in the electroencephalogram (EEG). Together with previous findings by Jenson and colleagues (2014), these results show the temporal dynamics of the anterior and posterior dorsal stream during speech perception and production. In sum, their findings suggest a crucial role of alpha oscillations in sensorimotor interactions that allow monitoring the speech production through efference copies from the motor system. The ability to control our speech output and withhold planned speech is critical during communication, as we need to time the turn-taking of the interacting partners (Wilson & Wilson, 2005). In an MEG study, Piai and colleagues (2015) investigated neuronal activity during the withholding of planned speech. They provide evidence for a two-fold mechanism. First, alpha-band desynchronisation in occipital brain areas might indicate the task-specific allocation of attention during the withholding of speech. Second, increased frontal beta-band activity during the withholding of speech most likely indicates the maintenance of the current motor or cognitive state, i.e. maintaining the planned verbal response (Engel & Fries, 2010; Piai, Roelofs, Rommers, & Maris, 2015). Social cognition and communicationIn a more natural communication setting, Nourski and colleagues (2016) tested speech production and perception during a conversation between epilepsy patients and an instructor, using electrocorticography (EcoG) recordings. They found no difference in high gamma activity in the auditory core cortex when listening to self-produced speech versus the speech of others. However, gamma-activity was reduced in non-core areas when participants listened to their own speech. The findings indicate that signals from self-produced speech are differentiated from speech of others at higher non-core auditory processing areas, and high gamma oscillations play a role in these processes (Nourski, 2017). Tognoli & Kelso (2015) approach social cognition and communication beyond the individual brain, by pursuing the hypothesis that social interaction results in the phase-locking and coupling of neuronal activity across brains (e.g., Dumas, Nadel, Soussignan, Martinerie, & Garnero, 2010). They theoretically underpin a neuromarker approach to social cognition, review findings from dual-EEG recordings (Tognoli, Lagarde, DeGuzman, & Kelso, 2007; Tognoli, Magne, de Guzman, & Kelso, 2007), and discuss them in the context of previous research on social cognition. In sum, neuromarkers in the alpha, mu, kappa and phi bands seem to be differentially involved in simultaneous action and perception processes (e.g. tango dancing) and the alternating perception and production of social behaviour (e.g. imitating someone). Oscillations in non-verbal communicationFor successful interpersonal communication, it is crucial to detect and identify emotional expressions from auditory, visual, and audiovisual information (Jessen & Kotz, 2011; Kotz, Kalberlah, Bahlmann, Friederici, & Haynes, 2013). Here, Symons and colleagues (2016) review the available literature focussing on oscillatory mechanisms. They conclude that theta- and gamma-band synchronisation most consistently reflect the processing of emotional expressions across sensory modalities (e.g., Knyazev, 2007; Q. Luo et al., 2008). On the other hand, oscillations in the delta-, alpha-, and beta-bands have also been implied in the processing of other’s emotions, but their role is less consistent across modalities and tasks. Another important non-verbal aspect of speech is the use of gestures (Biau & Soto-Faraco, 2013; Hubbard, Wilson, Callan, & Dapretto, 2009). Based on the previous finding that hand gestures phase-reset ongoing neural oscillations (Biau, Torralba, Fuentemilla, de Diego Balaguer, & Soto-Faraco, 2015), Biau and colleagues (2015) discuss the role of beat gestures in audiovisual speech processing. They conclude that beat gestures promote a cross-modal phase reset at important word onsets, which might facilitate the segmentation of the speech stream. Pathological changes to communication in autism and schizophreniaMany psychological and neurological conditions also affect the production or perception of language (e.g., Uhlhaas & Singer, 2006). Jochaut and colleagues (2015) investigated the response to continuous speech in individuals with and without autism spectrum disorder (ASD), using concurrent EEG and fMRI. They report anomalies of theta and gamma oscillations in the left auditory cortex in ASD participants, as well as altered functional connectivity between auditory and other language cortices. Furthermore, the theta/gamma coupling predicted verbal impairment as well as ASD symptoms. Benítez-Burraco & Murphy (2016) take a different approach to language deficits in ASD. In their theoretical article, they propose to relate genetics to the pathophysiology of ASD by studying oscillatory mechanisms for language processing in the autistic brain. They note that candidate genes for ASD are overrepresented among the genes that played a role in the evolution of language and brain oscillations, thereby bringing together these different methodological approaches. In a second theoretical article, Murphy & Benítez-Burraco (2016a) take a similar approach towards understanding the relationship between genes and language deficits in schizophrenia. Here, they suggest that the language deficits in schizophrenia seem to be rooted in the evolutionary processes that brought about modern language. This evolutionary account and the common oscillatory profiles of language deficits in schizophrenia and ASD are further described in a recent article (Murphy & Benítez-Burraco, 2016b). Methodological considerations and innovationsThis Research Topic also featured predominantly methodological articles that could advance research into communication processes. Ruhnau and colleagues (2016) used a novel combination of concurrent transcranial alternating current stimulation (tACS) and frequency tagging. They carefully tease apart source-level tACS effects and steady-state responses (SSRs) in the MEG, by using a new method to reconstruct sources of SSRs that are unaffected by the strong tACS artifact (Neuling et al., 2015). Frequency tagging is a potentially fruitful approach for studying speech processing (Buiatti, Peña, & Dehaene-Lambertz, 2009), and this proof-of-principle study opens up new possibilities to combine frequency tagging, tACS, and MEG.Finally, Zhou and colleagues (2016) discuss the implications and limitations of the often used Fourier analysis to study low-frequency neural entrainment. They conclude that true low-frequency entrainment results in a peak in the power spectrum at the fundamental frequency (the lowest frequency produced by an oscillation), and describe how the phenomenon of higher harmonics can be interpreted. In conclusion, the studies included here review, highlight, and specify the role of distinct cortical oscillations in practically all processes related to human communication.
+PY  - 2018
+DA  - 2018-02-07
+VL  - 12
+SP  - 39
+EP  - 39
+DO  - 10.3389/fnhum.2018.00039
+AN  - 29467639
+UR  - https://doi.org/10.3389/fnhum.2018.00039
+PB  - Frontiers Media
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - F Pulvermüller
+AU  - N Birbaumer
+AU  - W Lutzenberger
+AU  - B Mohr
+TI  - High-frequency brain activity: its possible role in attention, perception and language processing.
+JO  - Prog Neurobiol
+AB  - Coherent high-frequency neuronal activity has been proposed as a physiological indicator of perceptual and higher cognitive processes. Some of these processes can only be investigated in humans and the use of non-invasive recording techniques appears to be a prerequisite for investigating their physiological substrate in the healthy human brain. After addressing methodological issues in the non-invasive recording of high-frequency responses, we summarize studies indicating co-occurrence of neuronal synchrony of single cells exhibiting rhythmic activity at high frequencies, oscillations in the local field potential and dynamics in high frequencies recorded using high-resolution electroencephalography (EEG) and magnetoencephalography (MEG). We then review EEG and MEG studies of attention, perception, and language processing in humans indicating that dynamics in the high-frequency range > 20 Hz reflect specific cognitive processes. Types of high-frequency (HF) activity can be distinguished according to their latency after stimulus onset, stimulus-locking, cortical topography and frequency. There appears to be a systematic relationship between specific cognitive processes and types of HF activity. The findings are related to recent theories about the generation of HF activity and their possible role in binding of stimulus features. Dynamics of HF cortical activity reflecting higher cognitive processes can be accounted for based on the assumption that the elements of cognitive processing, e.g. visual objects and words, are organized in the brain as distributed neuronal assemblies with defined cortical topographies generating well-timed spatio-temporal activity patterns.
+PY  - 1997
+DA  - 1997-Aug
+VL  - 52
+IS  - 5
+SP  - 427
+EP  - 45
+DO  - 10.1016/s0301-0082(97)00023-3
+AN  - 9304700
+UR  - https://pubmed.ncbi.nlm.nih.gov/9304700/
+ER  - 
+
+TY  - JOUR
+AU  - Christopher Holdgraf
+TI  - Predictive models of auditory perception in human electrophysiology
+JO  - eScholarship (California Digital Library)
+AB  - It has long been thought that sensory systems operate by representing information in a hierarchy of sensory features, and that these features build upon one another. From low-level information such as spectral content, to high-level information such as word content, the sensory system must rapidly extract all of these features from the world. However, the precise nature of these levels of representation, as well as how they interact with one another, is not well-understood. In audition, intermediate sensory representations are often studied in animals, using techniques that treat neurons as a linear filter for incoming sensory inputs. If those inputs are spectro-temporal features (e.g., a spectrogram), then the result is a Spectro Temporal Receptive Field (STRF). This describes how the neural unit in question (e.g., a neuron) will respond to patterns in spectro-temporal space. It has been a crucial tool in understanding sensory processing in low-level neural activity. Using this approach it is also possible to study how this neural representation changes under different experimental conditions. STRF plasticity has been shown in both reward- and context-modulated experiments in animals. In recent years, it has been suggested that similar techniques may work in modeling the activity of neural signals recorded from humans. As we cannot generally record from single unit activity in humans, this approach relies on proxies for neural activity – specifically in the high-frequency activity (HFA) of electrocorticography electrodes. This poses a unique opportunity for two reasons: First, human language is a natural stimulus set for studying hierarchical feature representations in the brain. There are many ways to decompose speech into both auditory and linguistic components, and each of these could serve as inputs to the modeling technique described above. Second, humans are especially skilled at using high-level context such as their experience and assumptions about the world in order to change their behavior. This poses a unique opportunity to study the plasticity of speech representations in the brain. This thesis reports several new approaches towards studying the sensory representation of speech in the human brain, as well as how these representations may change due to experience. It aims to bridge the literature in rodents and songbirds with ideas in human electrophysiology in order to pursue new approaches to studying perception in humans.
+PY  - 2017
+DA  - 2017-01-01
+UR  - https://escholarship.org/uc/item/41b351cn
+PB  - California Digital Library
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Lingyun Zhao
+AU  - Xiaoqin Wang
+TI  - Frontal cortex activity during the production of diverse social communication calls in marmoset monkeys
+JO  - Nature Communications
+AB  - Vocal communication is essential for social behaviors in humans and non-human primates. While the frontal cortex is crucial to human speech production, its role in vocal production in non-human primates has long been questioned. It is unclear whether activities in the frontal cortex represent diverse vocal signals used in non-human primate communication. Here we studied single neuron activities and local field potentials (LFP) in the frontal cortex of male marmoset monkeys while the animal engaged in vocal exchanges with conspecifics in a social environment. We found that both single neuron activities and LFP were modulated by the production of each of the four major call types. Moreover, neural activities showed distinct patterns for different call types and theta-band LFP oscillations showed phase-locking to the phrases of twitter calls, suggesting a neural representation of vocalization features. Our results suggest important functions of the marmoset frontal cortex in supporting the production of diverse vocalizations in communication.
+PY  - 2023
+DA  - 2023-10-19
+VL  - 14
+IS  - 1
+SP  - 6634
+EP  - 6634
+DO  - 10.1038/s41467-023-42052-5
+AN  - 37857618
+UR  - https://doi.org/10.1038/s41467-023-42052-5
+PB  - Nature Portfolio
+LA  - en
+ER  - 
