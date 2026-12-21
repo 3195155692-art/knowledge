@@ -1,0 +1,1036 @@
+TY  - JOUR
+AU  - Zhu Y
+AU  - Bush A
+AU  - Vissani M
+AU  - Bullock L
+AU  - Richardson RM
+TI  - Human subthalamic neurons track speech features and couple with auditory cortex during preparatory listening.
+JO  - Nature communications
+AB  - The basal ganglia-thalamocortical loop is widely implicated in speech production, yet its role during listening remains underexplored. Here, using a listen-and-repeat syllable-triplet task during deep brain stimulation implantation, we show that human subthalamic nucleus (STN) single‑unit activity is modulated during auditory presentation, and that a subset of neurons encodes phonetic (consonant and vowel) and position features prior to overt speech onset. Using intraoperative microelectrode recordings, across 205 units, ~39% of units changed firing rate during listening. Within these, auditory-syllable units carried phonetic and/or position information, primarily in units also modulated during speech. Auditory presentation also elicited beta‑band desynchronization in STN local field potential (LFP) and revealed frequency‑specific spike‑phase coupling (SPC) with cortex: auditory‑specific units coupled predominantly with superior temporal gyrus (STG) in alpha, whereas units modulated during both auditory and speech epochs preferentially coupled with sensorimotor regions in beta. Together, these results indicate that auditory inputs can rapidly modulate human STN activity during a listen-and-repeat task, support a role for the STN in auditory-motor integration, and indicate frequency‑specific routing within human cortical-subcortical loops from listening to subsequent speech production.
+PY  - 2026
+DA  - 2026-11-02
+VL  - 17
+IS  - 1
+SP  - 12247
+DO  - 10.1038/s41467-026-78957-0
+AN  - 43145062
+UR  - https://europepmc.org/article/MED/43145062
+LA  - eng
+ER  - 
+
+TY  - JOUR
+AU  - Tatyana O. Sharpee
+AU  - Alain Destexhe
+AU  - Mitsuo Kawato
+AU  - Vladislav Sekulić
+AU  - Frances K. Skinner
+AU  - Daniel K. Wójcik
+AU  - Chaitanya Chintaluri
+AU  - Dorottya Cserpán
+AU  - Zoltán Somogyvári
+AU  - Jae Kyoung Kim
+AU  - Zachary P. Kilpatrick
+AU  - Matthew R. Bennett
+AU  - Kresimir Josić
+AU  - Irene Elices
+AU  - David Arroyo
+AU  - Rafael Levi
+AU  - Francisco B. Rodriguez
+AU  - Pablo Varona
+AU  - Eunjin Hwang
+AU  - Bowon Kim
+AU  - Hio-Been Han
+AU  - Tae Kim
+AU  - James T. McKenna
+AU  - Ritchie E. Brown
+AU  - Robert W. McCarley
+AU  - Jee Hyun Choi
+AU  - James Rankin
+AU  - Pamela Osborn Popp
+AU  - John Rinzel
+AU  - Alejandro Tabas
+AU  - André Rupp
+AU  - Emili Balaguer-Ballester
+AU  - Matias I. Maturana
+AU  - David B. Grayden
+AU  - Shaun L. Cloherty
+AU  - Tatiana Kameneva
+AU  - Michael R. Ibbotson
+AU  - Hamish Meffin
+AU  - Veronika Koren
+AU  - Timm Lochmann
+AU  - Valentin Dragoi
+AU  - Klaus Obermayer
+AU  - Maria Psarrou
+AU  - Maria Schilstra
+AU  - Neil Davey
+AU  - Benjamin Torben-Nielsen
+AU  - Volker Steuber
+AU  - Huiwen Ju
+AU  - Jiao Yu
+AU  - Michael L. Hines
+AU  - Liang Chen
+AU  - Yuguo Yu
+AU  - Jimin Kim
+AU  - Will Leahy
+AU  - Eli Shlizerman
+AU  - Justas Birgiolas
+AU  - Richard C. Gerkin
+AU  - Sharon M. Crook
+AU  - Atthaphon Viriyopase
+AU  - Raoul-Martin Memmesheimer
+AU  - Stan Gielen
+AU  - Yuri Dabaghian
+AU  - Justin DeVito
+AU  - Luca Perotti
+AU  - Anmo J. Kim
+AU  - Lisa M. Fenk
+AU  - Cheng Cheng
+AU  - Gaby Maimon
+AU  - Chang Zhao
+AU  - Yves Widmer
+AU  - Simon Sprecher
+AU  - Walter Senn
+AU  - Geir Halnes
+AU  - Tuomo Mäki-Marttunen
+AU  - Daniel Keller
+AU  - Klas H. Pettersen
+AU  - Ole A. Andreassen
+AU  - Gaute T. Einevoll
+AU  - Yasunori Yamada
+AU  - Moira L. Steyn-Ross
+AU  - D. Alistair Steyn-Ross
+AU  - Jorge F. Mejias
+AU  - John D. Murray
+AU  - Henry Kennedy
+AU  - Xiao-Jing Wang
+AU  - Alexandra Kruscha
+AU  - Jan Grewe
+AU  - Jan Benda
+AU  - Benjamin Lindner
+AU  - Laurent Badel
+AU  - Kazumi Ohta
+AU  - Yoshiko Tsuchimoto
+AU  - Hokto Kazama
+AU  - B. Kahng
+AU  - Nicoladie D. Tam
+AU  - Luca Pollonini
+AU  - George Zouridakis
+AU  - Jaehyun Soh
+AU  - DaeEun Kim
+AU  - Minsu Yoo
+AU  - S. E. Palmer
+AU  - Viviana Culmone
+AU  - Ingo Bojak
+AU  - Andrea Ferrario
+AU  - Robert Merrison-Hort
+AU  - Roman Borisyuk
+AU  - Chang Sub Kim
+AU  - Taro Tezuka
+AU  - Pangyu Joo
+AU  - Young-Ah Rho
+AU  - Shawn D. Burton
+AU  - G. Bard Ermentrout
+AU  - Jaeseung Jeong
+AU  - Nathaniel N. Urban
+AU  - Petr Marsalek
+AU  - Hoon-Hee Kim
+AU  - Seok-hyun Moon
+AU  - Do-won Lee
+AU  - Sung-beom Lee
+AU  - Ji-yong Lee
+AU  - Yaroslav I. Molkov
+AU  - Khaldoun Hamade
+AU  - Wondimu Teka
+AU  - William H. Barnett
+AU  - Taegyo Kim
+AU  - Sergey Markin
+AU  - Ilya A. Rybak
+AU  - Csaba Forro
+AU  - Harald Dermutz
+AU  - László Demkó
+AU  - János Vörös
+AU  - Andrey Babichev
+AU  - Haiping Huang
+AU  - Sergio Verduzco-Flores
+AU  - Filipa Dos Santos
+AU  - Peter Andras
+AU  - Christoph Metzner
+AU  - Achim Schweikard
+AU  - Bartosz Zurowski
+AU  - James P. Roach
+AU  - Leonard M. Sander
+AU  - Michal R. Zochowski
+AU  - Quinton M. Skilling
+AU  - Nicolette Ognjanovski
+AU  - Sara J. Aton
+AU  - Michal Zochowski
+AU  - Sheng-Jun Wang
+AU  - Guang Ouyang
+AU  - Jing Guang
+AU  - Mingsha Zhang
+AU  - K. Y. Michael Wong
+AU  - Changsong Zhou
+AU  - Peter A. Robinson
+AU  - Paula Sanz-Leon
+AU  - Peter M. Drysdale
+AU  - Felix Fung
+AU  - Romesh G. Abeysuriya
+AU  - Chris J. Rennie
+AU  - Xuelong Zhao
+AU  - Yoonsuck Choe
+AU  - Huei-Fang Yang
+AU  - Yuanyuan Mi
+AU  - Xiaohan Lin
+AU  - Si Wu
+AU  - Joscha Liedtke
+AU  - Manuel Schottdorf
+AU  - Fred Wolf
+AU  - Yoriko Yamamura
+AU  - Jeffery R. Wickens
+AU  - Timothy Rumbell
+AU  - Julia Ramsey
+AU  - Amy Reyes
+AU  - Danel Draguljić
+AU  - Patrick R. Hof
+AU  - Jennifer Luebke
+AU  - Christina M. Weaver
+AU  - Hu He
+AU  - Xu Yang
+AU  - Hailin Ma
+AU  - Zhiheng Xu
+AU  - Yuzhe Wang
+AU  - Kwangyeol Baek
+AU  - Laurel S. Morris
+AU  - Prantik Kundu
+AU  - Valerie Voon
+AU  - Everton J. Agnes
+AU  - Tim P. Vogels
+AU  - William F. Podlaski
+AU  - Martin Giese
+AU  - Pradeep Kuravi
+AU  - Rufin Vogels
+AU  - Alexander Seeholzer
+AU  - William Podlaski
+AU  - Rajnish Ranjan
+AU  - Tim Vogels
+AU  - Joaquin J. Torres
+AU  - Fabiano Baroni
+AU  - Roberto Latorre
+AU  - Bart Gips
+AU  - Eric Lowet
+AU  - Mark J. Roberts
+AU  - Peter de Weerd
+AU  - Ole Jensen
+AU  - Jan van der Eerden
+AU  - Abdorreza Goodarzinick
+AU  - Mohammad D. Niry
+AU  - Alireza Valizadeh
+AU  - Aref Pariz
+AU  - Shervin S. Parsi
+AU  - Julia M. Warburton
+AU  - Lucia Marucci
+AU  - Francesco Tamagnini
+AU  - Jon Brown
+AU  - Krasimira Tsaneva-Atanasova
+AU  - Florence I. Kleberg
+AU  - Jochen Triesch
+AU  - Bahar Moezzi
+AU  - Nicolangelo Iannella
+AU  - Natalie Schaworonkow
+AU  - Lukas Plogmacher
+AU  - Mitchell R. Goldsworthy
+AU  - Brenton Hordacre
+AU  - Mark D. McDonnell
+AU  - Michael C. Ridding
+AU  - Martin Zapotocky
+AU  - Daniel Smit
+AU  - Coralie Fouquet
+AU  - Alain Trembleau
+AU  - Sakyasingha Dasgupta
+AU  - Isao Nishikawa
+AU  - Kazuyuki Aihara
+AU  - Taro Toyoizumi
+AU  - Daniel T. Robb
+AU  - Nick Mellen
+AU  - Natalia Toporikova
+AU  - Rongxiang Tang
+AU  - Yi-Yuan Tang
+AU  - Guangsheng Liang
+AU  - Seth A. Kiser
+AU  - James H. Howard
+AU  - Julia Goncharenko
+AU  - Sergej O. Voronenko
+AU  - Tosif Ahamed
+AU  - Greg Stephens
+AU  - Pierre Yger
+AU  - Baptiste Lefebvre
+AU  - Giulia Lia Beatrice Spampinato
+AU  - Elric Esposito
+AU  - Marcel Stimberg et Olivier Marre
+AU  - Hansol Choi
+AU  - Min-Ho Song
+AU  - SueYeon Chung
+AU  - Dan D. Lee
+AU  - Haim Sompolinsky
+AU  - Ryan S. Phillips
+AU  - Jeffrey Smith
+AU  - Alexandra Pierri Chatzikalymniou
+AU  - Katie Ferguson
+AU  - N. Alex Cayco Gajic
+AU  - Claudia Clopath
+AU  - R. Angus Silver
+AU  - Padraig Gleeson
+AU  - Boris Marin
+AU  - Sadra Sadeh
+AU  - Adrian Quintana
+AU  - Matteo Cantarelli
+AU  - Salvador Dura-Bernal
+AU  - William W. Lytton
+AU  - Andrew Davison
+AU  - Luozheng Li
+AU  - Wenhao Zhang
+AU  - Dahui Wang
+AU  - Youngjo Song
+AU  - Sol Park
+AU  - Ilhwan Choi
+AU  - Hee-sup Shin
+AU  - Hannah Choi
+AU  - Anitha Pasupathy
+AU  - Eric Shea-Brown
+AU  - Dongsung Huh
+AU  - Terrence J. Sejnowski
+AU  - Simon M. Vogt
+AU  - Arvind Kumar
+AU  - Robert Schmidt
+AU  - Stephen Van Wert
+AU  - Steven J. Schiff
+AU  - Richard Veale
+AU  - Matthias Scheutz
+AU  - Sang Wan Lee
+AU  - Júlia Gallinaro
+AU  - Stefan Rotter
+AU  - Leonid L. Rubchinsky
+AU  - Chung Ching Cheung
+AU  - Shivakeshavan Ratnadurai-Giridharan
+AU  - Safura Rashid Shomali
+AU  - Majid Nili Ahmadabadi
+AU  - Hideaki Shimazaki
+AU  - S. Nader Rasuli
+AU  - Xiaochen Zhao
+AU  - Malte J. Rasch
+AU  - Jens Wilting
+AU  - Viola Priesemann
+AU  - Anna Levina
+AU  - Lucas Rudelt
+AU  - Joseph T. Lizier
+AU  - Richard E. Spinney
+AU  - Mikail Rubinov
+AU  - Michael Wibral
+AU  - Ji Hyun Bak
+AU  - Jonathan Pillow
+AU  - Yuan Zaho
+AU  - Il Memming Park
+AU  - Jiyoung Kang
+AU  - Hae-Jeong Park
+AU  - Jaeson Jang
+AU  - Se-Bum Paik
+AU  - Woochul Choi
+AU  - Changju Lee
+AU  - Min Song
+AU  - Hyeonsu Lee
+AU  - Youngjin Park
+AU  - Ergin Yilmaz
+AU  - Veli Baysal
+AU  - Mahmut Ozer
+AU  - Daniel Saska
+AU  - Thomas Nowotny
+AU  - Ho Ka Chan
+AU  - Alan Diamond
+AU  - Christoph S. Herrmann
+AU  - Micah M. Murray
+AU  - Silvio Ionta
+AU  - Axel Hutt
+AU  - Jérémie Lefebvre
+AU  - Philipp Weidel
+AU  - Renato Duarte
+AU  - Abigail Morrison
+AU  - Jung H. Lee
+AU  - Ramakrishnan Iyer
+AU  - Stefan Mihalas
+AU  - Christof Koch
+AU  - Mihai A. Petrovici
+AU  - Luziwei Leng
+AU  - Oliver Breitwieser
+AU  - David Stöckel
+AU  - Ilja Bytschok
+AU  - Roman Martel
+AU  - Johannes Bill
+AU  - Johannes Schemmel
+AU  - Karlheinz Meier
+AU  - Timothy B. Esler
+AU  - Anthony N. Burkitt
+AU  - Robert R. Kerr
+AU  - Bahman Tahayori
+AU  - Max Nolte
+AU  - Michael W. Reimann
+AU  - Eilif Muller
+AU  - Henry Markram
+AU  - Antonio Parziale
+AU  - Rosa Senatore
+AU  - Angelo Marcelli
+AU  - K. Skiker
+AU  - M. Maouene
+AU  - Samuel A. Neymotin
+AU  - Alexandra Seidenstein
+AU  - Peter Lakatos
+AU  - Terence D. Sanger
+AU  - Rosemary J. Menzies
+AU  - Campbell McLauchlan
+AU  - Sacha J. van Albada
+AU  - David J. Kedziora
+AU  - Samuel Neymotin
+AU  - Cliff C. Kerr
+AU  - Benjamin A. Suter
+AU  - Gordon M. G. Shepherd
+AU  - Juhyoung Ryu
+AU  - Sang-Hun Lee
+AU  - Joonwon Lee
+AU  - Hyang Jung Lee
+AU  - Daeseob Lim
+AU  - Jisung Wang
+AU  - Heonsoo Lee
+AU  - Nam Jung
+AU  - Le Anh Quang
+AU  - Seung Eun Maeng
+AU  - Tae Ho Lee
+AU  - Jae Woo Lee
+AU  - Chang-hyun Park
+AU  - Sora Ahn
+AU  - Jangsup Moon
+AU  - Yun Seo Choi
+AU  - Juhee Kim
+AU  - Sang Beom Jun
+AU  - Seungjun Lee
+AU  - Hyang Woon Lee
+AU  - Sumin Jo
+AU  - Eunji Jun
+AU  - Suin Yu
+AU  - Felix Goetze
+AU  - Pik-Yin Lai
+AU  - Seonghyun Kim
+AU  - Jeehyun Kwag
+AU  - Hyun Jae Jang
+AU  - Marko Filipović
+AU  - Ramon Reig
+AU  - Ad Aertsen
+AU  - Gilad Silberberg
+AU  - Claudia Bachmann
+AU  - Simone Buttler
+AU  - Heidi Jacobs
+AU  - Kim Dillen
+AU  - Gereon R. Fink
+AU  - Juraj Kukolja
+AU  - Daniel Kepple
+AU  - Hamza Giaffar
+AU  - Dima Rinberg
+AU  - Steven Shea
+AU  - Alex Koulakov
+AU  - Jyotika Bahuguna
+AU  - Tom Tetzlaff
+AU  - Jeanette Hellgren Kotaleski
+AU  - Tim Kunze
+AU  - Andre Peterson
+AU  - Thomas Knösche
+AU  - Minjung Kim
+AU  - Hojeong Kim
+AU  - Ji Sung Park
+AU  - Ji Won Yeon
+AU  - Sung-Phil Kim
+AU  - Jae-Hwan Kang
+AU  - Chungho Lee
+AU  - Andreas Spiegler
+AU  - Spase Petkoski
+AU  - Matias J. Palva
+AU  - Viktor K. Jirsa
+AU  - Maria L. Saggio
+AU  - Silvan F. Siep
+AU  - William C. Stacey
+AU  - Christophe Bernar
+AU  - Oh-hyeon Choung
+AU  - Yong Jeong
+AU  - Yong-il Lee
+AU  - Su Hyun Kim
+AU  - Mir Jeong
+AU  - Jeungmin Lee
+AU  - Jaehyung Kwon
+AU  - Jerald D. Kralik
+AU  - Jaehwan Jahng
+AU  - Dong-Uk Hwang
+AU  - Jae-Hyung Kwon
+AU  - Sang-Min Park
+AU  - Seongkyun Kim
+AU  - Hyoungkyu Kim
+AU  - Pyeong Soo Kim
+AU  - Sangsup Yoon
+AU  - Sewoong Lim
+AU  - Choongseok Park
+AU  - Thomas Miller
+AU  - Katie Clements
+AU  - Sungwoo Ahn
+AU  - Eoon Hye Ji
+AU  - Fadi A. Issa
+AU  - JeongHun Baek
+AU  - Shigeyuki Oba
+AU  - Junichiro Yoshimoto
+AU  - Kenji Doya
+AU  - Shin Ishii
+AU  - Thiago S. Mosqueiro
+AU  - Martin F. Strube-Bloss
+AU  - Brian Smith
+AU  - Ramon Huerta
+AU  - Michal Hadrava
+AU  - Jaroslav Hlinka
+AU  - Hannah Bos
+AU  - Moritz Helias
+AU  - Charles M. Welzig
+AU  - Zachary J. Harper
+AU  - Won Sup Kim
+AU  - In-Seob Shin
+AU  - Hyeon-Man Baek
+AU  - Seung Kee Han
+AU  - René Richter
+AU  - Julien Vitay
+AU  - Frederick Beuth
+AU  - Fred H. Hamker
+AU  - Kelly Toppin
+AU  - Yixin Guo
+AU  - Bruce P. Graham
+AU  - Penelope J. Kale
+AU  - Leonardo L. Gollo
+AU  - Merav Stern
+AU  - L. F. Abbott
+AU  - Leonid A. Fedorov
+AU  - Martin A. Giese
+AU  - Mohammad Hovaidi Ardestani
+AU  - Mohammad Javad Faraji
+AU  - Kerstin Preuschoff
+AU  - Wulfram Gerstner
+AU  - Margriet J. van Gendt
+AU  - Jeroen J. Briaire
+AU  - Randy K. Kalkman
+AU  - Johan H. M. Frijns
+AU  - Won Hee Lee
+AU  - Sophia Frangou
+AU  - Ben D. Fulcher
+AU  - Patricia H. P. Tran
+AU  - Alex Fornito
+AU  - Stephen V. Gliske
+AU  - Eugene Lim
+AU  - Katherine A. Holman
+AU  - Christian G. Fink
+AU  - Jinseop S. Kim
+AU  - Shang Mu
+AU  - Kevin L. Briggman
+AU  - H. Sebastian Seung
+AU  - the EyeWirers
+AU  - Detlef Wegener
+AU  - Lisa Bohnenkamp
+AU  - Udo A. Ernst
+AU  - Anna Devor
+AU  - Anders M. Dale
+AU  - Glenn T. Lines
+AU  - Andy Edwards
+AU  - Aslak Tveito
+AU  - Espen Hagen
+AU  - Johanna Senk
+AU  - Markus Diesmann
+AU  - Maximilian Schmidt
+AU  - Rembrandt Bakker
+AU  - Kelly Shen
+AU  - Gleb Bezgin
+AU  - Claus-Christian Hilgetag
+AU  - Sacha Jennifer van Albada
+AU  - Haoqi Sun
+AU  - Olga Sourina
+AU  - Guang-Bin Huang
+AU  - Felix Klanner
+AU  - Cornelia Denk
+AU  - Katharina Glomb
+AU  - Adrián Ponce-Alvarez
+AU  - Matthieu Gilson
+AU  - Petra Ritter
+AU  - Gustavo Deco
+AU  - Maria A. G. Witek
+AU  - Eric F. Clarke
+AU  - Mads Hansen
+AU  - Mikkel Wallentin
+AU  - Morten L. Kringelbach
+AU  - Peter Vuust
+AU  - Guido Klingbeil
+AU  - Erik De Schutter
+AU  - Weiliang Chen
+AU  - Yunliang Zang
+AU  - Sungho Hong
+AU  - Akira Takashima
+AU  - Criseida Zamora
+AU  - Andrew R. Gallimore
+AU  - Dennis Goldschmidt
+AU  - Poramate Manoonpong
+AU  - Philippa J. Karoly
+AU  - Dean R. Freestone
+AU  - Daniel Soundry
+AU  - Levin Kuhlmann
+AU  - Liam Paninski
+AU  - Mark Cook
+AU  - Jaejin Lee
+AU  - Yonatan I. Fishman
+AU  - Yale E. Cohen
+AU  - James A. Roberts
+AU  - Luca Cocchi
+AU  - Yann Sweeney
+AU  - Soohyun Lee
+AU  - Woo-Sung Jung
+AU  - Youngsoo Kim
+AU  - Younginha Jung
+AU  - Yoon-Kyu Song
+AU  - Frédéric Chavane
+AU  - Karthik Soman
+AU  - Vignesh Muralidharan
+AU  - V. Srinivasa Chakravarthy
+AU  - Sabyasachi Shivkumar
+AU  - Alekhya Mandali
+AU  - B. Pragathi Priyadharsini
+AU  - Hima Mehta
+AU  - Catherine E. Davey
+AU  - Braden A. W. Brinkman
+AU  - Tyler Kekona
+AU  - Fred Rieke
+AU  - Michael Buice
+AU  - Maurizio De Pittà
+AU  - Hugues Berry
+AU  - Nicolas Brunel
+AU  - Michael Breakspear
+AU  - Gary Marsat
+AU  - Jordan Drew
+AU  - Phillip D. Chapman
+AU  - Kevin C. Daly
+AU  - Samual P. Bradle
+AU  - Sat Byul Seo
+AU  - Jianzhong Su
+AU  - Ege T. Kavalali
+AU  - Justin Blackwell
+AU  - LieJune Shiau
+AU  - Laure Buhry
+AU  - Kanishka Basnayake
+AU  - Sue-Hyun Lee
+AU  - Brandon A. Levy
+AU  - Chris I. Baker
+AU  - Timothée Leleu
+AU  - Ryan T. Philips
+AU  - Karishma Chhabria
+TI  - 25th Annual Computational Neuroscience Meeting: CNS-2016.
+JO  - BMC Neurosci
+AB  - A1 Functional advantages of cell-type heterogeneity in neural circuits Tatyana O. Sharpee A2 Mesoscopic modeling of propagating waves in visual cortex Alain Destexhe A3 Dynamics and biomarkers of mental disorders Mitsuo Kawato F1 Precise recruitment of spiking output at theta frequencies requires dendritic h-channels in multi-compartment models of oriens-lacunosum/moleculare hippocampal interneurons Vladislav Sekulić, Frances K. Skinner F2 Kernel methods in reconstruction of current sources from extracellular potentials for single cells and the whole brains Daniel K. Wójcik, Chaitanya Chintaluri, Dorottya Cserpán, Zoltán Somogyvári F3 The synchronized periods depend on intracellular transcriptional repression mechanisms in circadian clocks. Jae Kyoung Kim, Zachary P. Kilpatrick, Matthew R. Bennett, Kresimir Josić O1 Assessing irregularity and coordination of spiking-bursting rhythms in central pattern generators Irene Elices, David Arroyo, Rafael Levi, Francisco B. Rodriguez, Pablo Varona O2 Regulation of top-down processing by cortically-projecting parvalbumin positive neurons in basal forebrain Eunjin Hwang, Bowon Kim, Hio-Been Han, Tae Kim, James T. McKenna, Ritchie E. Brown, Robert W. McCarley, Jee Hyun Choi O3 Modeling auditory stream segregation, build-up and bistability James Rankin, Pamela Osborn Popp, John Rinzel O4 Strong competition between tonotopic neural ensembles explains pitch-related dynamics of auditory cortex evoked fields Alejandro Tabas, André Rupp, Emili Balaguer-Ballester O5 A simple model of retinal response to multi-electrode stimulation Matias I. Maturana, David B. Grayden, Shaun L. Cloherty, Tatiana Kameneva, Michael R. Ibbotson, Hamish Meffin O6 Noise correlations in V4 area correlate with behavioral performance in visual discrimination task Veronika Koren, Timm Lochmann, Valentin Dragoi, Klaus Obermayer O7 Input-location dependent gain modulation in cerebellar nucleus neurons Maria Psarrou, Maria Schilstra, Neil Davey, Benjamin Torben-Nielsen, Volker Steuber O8 Analytic solution of cable energy function for cortical axons and dendrites Huiwen Ju, Jiao Yu, Michael L. Hines, Liang Chen, Yuguo Yu O9 C. elegans interactome: interactive visualization of Caenorhabditis elegans worm neuronal network Jimin Kim, Will Leahy, Eli Shlizerman O10 Is the model any good? Objective criteria for computational neuroscience model selection Justas Birgiolas, Richard C. Gerkin, Sharon M. Crook O11 Cooperation and competition of gamma oscillation mechanisms Atthaphon Viriyopase, Raoul-Martin Memmesheimer, Stan Gielen O12 A discrete structure of the brain waves Yuri Dabaghian, Justin DeVito, Luca Perotti O13 Direction-specific silencing of the Drosophila gaze stabilization system Anmo J. Kim, Lisa M. Fenk, Cheng Lyu, Gaby Maimon O14 What does the fruit fly think about values? A model of olfactory associative learning Chang Zhao, Yves Widmer, Simon Sprecher,Walter Senn O15 Effects of ionic diffusion on power spectra of local field potentials (LFP) Geir Halnes, Tuomo Mäki-Marttunen, Daniel Keller, Klas H. Pettersen,Ole A. Andreassen, Gaute T. Einevoll O16 Large-scale cortical models towards understanding relationship between brain structure abnormalities and cognitive deficits Yasunori Yamada O17 Spatial coarse-graining the brain: origin of minicolumns Moira L. Steyn-Ross, D. Alistair Steyn-Ross O18 Modeling large-scale cortical networks with laminar structure Jorge F. Mejias, John D. Murray, Henry Kennedy, Xiao-Jing Wang O19 Information filtering by partial synchronous spikes in a neural population Alexandra Kruscha, Jan Grewe, Jan Benda, Benjamin Lindner O20 Decoding context-dependent olfactory valence in Drosophila Laurent Badel, Kazumi Ohta, Yoshiko Tsuchimoto, Hokto Kazama P1 Neural network as a scale-free network: the role of a hub B. Kahng P2 Hemodynamic responses to emotions and decisions using near-infrared spectroscopy optical imaging Nicoladie D. Tam P3 Phase space analysis of hemodynamic responses to intentional movement directions using functional near-infrared spectroscopy (fNIRS) optical imaging technique Nicoladie D.Tam, Luca Pollonini, George Zouridakis P4 Modeling jamming avoidance of weakly electric fish Jaehyun Soh, DaeEun Kim P5 Synergy and redundancy of retinal ganglion cells in prediction Minsu Yoo, S. E. Palmer P6 A neural field model with a third dimension representing cortical depth Viviana Culmone, Ingo Bojak P7 Network analysis of a probabilistic connectivity model of the Xenopus tadpole spinal cord Andrea Ferrario, Robert Merrison-Hort, Roman Borisyuk P8 The recognition dynamics in the brain Chang Sub Kim P9 Multivariate spike train analysis using a positive definite kernel Taro Tezuka P10 Synchronization of burst periods may govern slow brain dynamics during general anesthesia Pangyu Joo P11 The ionic basis of heterogeneity affects stochastic synchrony Young-Ah Rho, Shawn D. Burton, G. Bard Ermentrout, Jaeseung Jeong, Nathaniel N. Urban P12 Circular statistics of noise in spike trains with a periodic component Petr Marsalek P14 Representations of directions in EEG-BCI using Gaussian readouts Hoon-Hee Kim, Seok-hyun Moon, Do-won Lee, Sung-beom Lee, Ji-yong Lee, Jaeseung Jeong P15 Action selection and reinforcement learning in basal ganglia during reaching movements Yaroslav I. Molkov, Khaldoun Hamade, Wondimu Teka, William H. Barnett, Taegyo Kim, Sergey Markin, Ilya A. Rybak P17 Axon guidance: modeling axonal growth in T-Junction assay Csaba Forro, Harald Dermutz, László Demkó, János Vörös P19 Transient cell assembly networks encode persistent spatial memories Yuri Dabaghian, Andrey Babichev P20 Theory of population coupling and applications to describe high order correlations in large populations of interacting neurons Haiping Huang P21 Design of biologically-realistic simulations for motor control Sergio Verduzco-Flores P22 Towards understanding the functional impact of the behavioural variability of neurons Filipa Dos Santos, Peter Andras P23 Different oscillatory dynamics underlying gamma entrainment deficits in schizophrenia Christoph Metzner, Achim Schweikard, Bartosz Zurowski P24 Memory recall and spike frequency adaptation James P. Roach, Leonard M. Sander, Michal R. Zochowski P25 Stability of neural networks and memory consolidation preferentially occur near criticality Quinton M. Skilling, Nicolette Ognjanovski, Sara J. Aton, Michal Zochowski P26 Stochastic Oscillation in Self-Organized Critical States of Small Systems: Sensitive Resting State in Neural Systems Sheng-Jun Wang, Guang Ouyang, Jing Guang, Mingsha Zhang, K. Y. Michael Wong, Changsong Zhou P27 Neurofield: a C++ library for fast simulation of 2D neural field models Peter A. Robinson, Paula Sanz-Leon, Peter M. Drysdale, Felix Fung, Romesh G. Abeysuriya, Chris J. Rennie, Xuelong Zhao P28 Action-based grounding: Beyond encoding/decoding in neural code Yoonsuck Choe, Huei-Fang Yang P29 Neural computation in a dynamical system with multiple time scales Yuanyuan Mi, Xiaohan Lin, Si Wu P30 Maximum entropy models for 3D layouts of orientation selectivity Joscha Liedtke, Manuel Schottdorf, Fred Wolf P31 A behavioral assay for probing computations underlying curiosity in rodents Yoriko Yamamura, Jeffery R. Wickens P32 Using statistical sampling to balance error function contributions to optimization of conductance-based models Timothy Rumbell, Julia Ramsey, Amy Reyes, Danel Draguljić, Patrick R. Hof, Jennifer Luebke, Christina M. Weaver P33 Exploration and implementation of a self-growing and self-organizing neuron network building algorithm Hu He, Xu Yang, Hailin Ma, Zhiheng Xu, Yuzhe Wang P34 Disrupted resting state brain network in obese subjects: a data-driven graph theory analysis Kwangyeol Baek, Laurel S. Morris, Prantik Kundu, Valerie Voon P35 Dynamics of cooperative excitatory and inhibitory plasticity Everton J. Agnes, Tim P. Vogels P36 Frequency-dependent oscillatory signal gating in feed-forward networks of integrate-and-fire neurons William F. Podlaski, Tim P. Vogels P37 Phenomenological neural model for adaptation of neurons in area IT Martin Giese, Pradeep Kuravi, Rufin Vogels P38 ICGenealogy: towards a common topology of neuronal ion channel function and genealogy in model and experiment Alexander Seeholzer, William Podlaski, Rajnish Ranjan, Tim Vogels P39 Temporal input discrimination from the interaction between dynamic synapses and neural subthreshold oscillations Joaquin J. Torres, Fabiano Baroni, Roberto Latorre, Pablo Varona P40 Different roles for transient and sustained activity during active visual processing Bart Gips, Eric Lowet, Mark J. Roberts, Peter de Weerd, Ole Jensen, Jan van der Eerden P41 Scale-free functional networks of 2D Ising model are highly robust against structural defects: neuroscience implications Abdorreza Goodarzinick, Mohammad D. Niry, Alireza Valizadeh P42 High frequency neuron can facilitate propagation of signal in neural networks Aref Pariz, Shervin S. Parsi, Alireza Valizadeh P43 Investigating the effect of Alzheimer’s disease related amyloidopathy on gamma oscillations in the CA1 region of the hippocampus Julia M. Warburton, Lucia Marucci, Francesco Tamagnini, Jon Brown, Krasimira Tsaneva-Atanasova P44 Long-tailed distributions of inhibitory and excitatory weights in a balanced network with eSTDP and iSTDP Florence I. Kleberg, Jochen Triesch P45 Simulation of EMG recording from hand muscle due to TMS of motor cortex Bahar Moezzi, Nicolangelo Iannella, Natalie Schaworonkow, Lukas Plogmacher, Mitchell R. Goldsworthy, Brenton Hordacre, Mark D. McDonnell, Michael C. Ridding, Jochen Triesch P46 Structure and dynamics of axon network formed in primary cell culture Martin Zapotocky, Daniel Smit, Coralie Fouquet, Alain Trembleau P47 Efficient signal processing and sampling in random networks that generate variability Sakyasingha Dasgupta, Isao Nishikawa, Kazuyuki Aihara, Taro Toyoizumi P48 Modeling the effect of riluzole on bursting in respiratory neural networks Daniel T. Robb, Nick Mellen, Natalia Toporikova P49 Mapping relaxation training using effective connectivity analysis Rongxiang Tang, Yi-Yuan Tang P50 Modeling neuron oscillation of implicit sequence learning Guangsheng Liang, Seth A. Kiser, James H. Howard, Jr., Yi-Yuan Tang P51 The role of cerebellar short-term synaptic plasticity in the pathology and medication of downbeat nystagmus Julia Goncharenko, Neil Davey, Maria Schilstra, Volker Steuber P52 Nonlinear response of noisy neurons Sergej O. Voronenko, Benjamin Lindner P53 Behavioral embedding suggests multiple chaotic dimensions underlie C. elegans locomotion Tosif Ahamed, Greg Stephens P54 Fast and scalable spike sorting for large and dense multi-electrodes recordings Pierre Yger, Baptiste Lefebvre, Giulia Lia Beatrice Spampinato, Elric Esposito, Marcel Stimberg et Olivier Marre P55 Sufficient sampling rates for fast hand motion tracking Hansol Choi, Min-Ho Song P56 Linear readout of object manifolds SueYeon Chung, Dan D. Lee, Haim Sompolinsky P57 Differentiating models of intrinsic bursting and rhythm generation of the respiratory pre-Bötzinger complex using phase response curves Ryan S. Phillips, Jeffrey Smith P58 The effect of inhibitory cell network interactions during theta rhythms on extracellular field potentials in CA1 hippocampus Alexandra Pierri Chatzikalymniou, Katie Ferguson, Frances K. Skinner P59 Expansion recoding through sparse sampling in the cerebellar input layer speeds learning N. Alex Cayco Gajic, Claudia Clopath, R. Angus Silver P60 A set of curated cortical models at multiple scales on Open Source Brain Padraig Gleeson, Boris Marin, Sadra Sadeh, Adrian Quintana, Matteo Cantarelli, Salvador Dura-Bernal, William W. Lytton, Andrew Davison, R. Angus Silver P61 A synaptic story of dynamical information encoding in neural adaptation Luozheng Li, Wenhao Zhang, Yuanyuan Mi, Dahui Wang, Si Wu P62 Physical modeling of rule-observant rodent behavior Youngjo Song, Sol Park, Ilhwan Choi, Jaeseung Jeong, Hee-sup Shin P64 Predictive coding in area V4 and prefrontal cortex explains dynamic discrimination of partially occluded shapes Hannah Choi, Anitha Pasupathy, Eric Shea-Brown P65 Stability of FORCE learning on spiking and rate-based networks Dongsung Huh, Terrence J. Sejnowski P66 Stabilising STDP in striatal neurons for reliable fast state recognition in noisy environments Simon M. Vogt, Arvind Kumar, Robert Schmidt P67 Electrodiffusion in one- and two-compartment neuron models for characterizing cellular effects of electrical stimulation Stephen Van Wert, Steven J. Schiff P68 STDP improves speech recognition capabilities in spiking recurrent circuits parameterized via differential evolution Markov Chain Monte Carlo Richard Veale, Matthias Scheutz P69 Bidirectional transformation between dominant cortical neural activities and phase difference distributions Sang Wan Lee P70 Maturation of sensory networks through homeostatic structural plasticity Júlia Gallinaro, Stefan Rotter P71 Corticothalamic dynamics: structure, number of solutions and stability of steady-state solutions in the space of synaptic couplings Paula Sanz-Leon, Peter A. Robinson P72 Optogenetic versus electrical stimulation of the parkinsonian basal ganglia. Computational study Leonid L. Rubchinsky, Chung Ching Cheung, Shivakeshavan Ratnadurai-Giridharan P73 Exact spike-timing distribution reveals higher-order interactions of neurons Safura Rashid Shomali, Majid Nili Ahmadabadi, Hideaki Shimazaki, S. Nader Rasuli P74 Neural mechanism of visual perceptual learning using a multi-layered neural network Xiaochen Zhao, Malte J. Rasch P75 Inferring collective spiking dynamics from mostly unobserved systems Jens Wilting, Viola Priesemann P76 How to infer distributions in the brain from subsampled observations Anna Levina, Viola Priesemann P77 Influences of embedding and estimation strategies on the inferred memory of single spiking neurons Lucas Rudelt, Joseph T. Lizier, Viola Priesemann P78 A nearest-neighbours based estimator for transfer entropy between spike trains Joseph T. Lizier, Richard E. Spinney, Mikail Rubinov, Michael Wibral, Viola Priesemann P79 Active learning of psychometric functions with multinomial logistic models Ji Hyun Bak, Jonathan Pillow P81 Inferring low-dimensional network dynamics with variational latent Gaussian process Yuan Zaho, Il Memming Park P82 Computational investigation of energy landscapes in the resting state subcortical brain network Jiyoung Kang, Hae-Jeong Park P83 Local repulsive interaction between retinal ganglion cells can generate a consistent spatial periodicity of orientation map Jaeson Jang, Se-Bum Paik P84 Phase duration of bistable perception reveals intrinsic time scale of perceptual decision under noisy condition Woochul Choi, Se-Bum Paik P85 Feedforward convergence between retina and primary visual cortex can determine the structure of orientation map Changju Lee, Jaeson Jang, Se-Bum Paik P86 Computational method classifying neural network activity patterns for imaging data Min Song, Hyeonsu Lee, Se-Bum Paik P87 Symmetry of spike-timing-dependent-plasticity kernels regulates volatility of memory Youngjin Park, Woochul Choi, Se-Bum Paik P88 Effects of time-periodic coupling strength on the first-spike latency dynamics of a scale-free network of stochastic Hodgkin-Huxley neurons Ergin Yilmaz, Veli Baysal, Mahmut Ozer P89 Spectral properties of spiking responses in V1 and V4 change within the trial and are highly relevant for behavioral performance Veronika Koren, Klaus Obermayer P90 Methods for building accurate models of individual neurons Daniel Saska, Thomas Nowotny P91 A full size mathematical model of the early olfactory system of honeybees Ho Ka Chan, Alan Diamond, Thomas Nowotny P92 Stimulation-induced tuning of ongoing oscillations in spiking neural networks Christoph S. Herrmann, Micah M. Murray, Silvio Ionta, Axel Hutt, Jérémie Lefebvre P93 Decision-specific sequences of neural activity in balanced random networks driven by structured sensory input Philipp Weidel, Renato Duarte, Abigail Morrison P94 Modulation of tuning induced by abrupt reduction of SST cell activity Jung H. Lee, Ramakrishnan Iyer, Stefan Mihalas P95 The functional role of VIP cell activation during locomotion Jung H. Lee, Ramakrishnan Iyer, Christof Koch, Stefan Mihalas P96 Stochastic inference with spiking neural networks Mihai A. Petrovici, Luziwei Leng, Oliver Breitwieser, David Stöckel, Ilja Bytschok, Roman Martel, Johannes Bill, Johannes Schemmel, Karlheinz Meier P97 Modeling orientation-selective electrical stimulation with retinal prostheses Timothy B. Esler, Anthony N. Burkitt, David B. Grayden, Robert R. Kerr, Bahman Tahayori, Hamish Meffin P98 Ion channel noise can explain firing correlation in auditory nerves Bahar Moezzi, Nicolangelo Iannella, Mark D. McDonnell P99 Limits of temporal encoding of thalamocortical inputs in a neocortical microcircuit Max Nolte, Michael W. Reimann, Eilif Muller, Henry Markram P100 On the representation of arm reaching movements: a computational model Antonio Parziale, Rosa Senatore, Angelo Marcelli P101 A computational model for investigating the role of cerebellum in acquisition and retention of motor behavior Rosa Senatore, Antonio Parziale, Angelo Marcelli P102 The emergence of semantic categories from a large-scale brain network of semantic knowledge K. Skiker, M. Maouene P103 Multiscale modeling of M1 multitarget pharmacotherapy for dystonia Samuel A. Neymotin, Salvador Dura-Bernal, Alexandra Seidenstein, Peter Lakatos, Terence D. Sanger, William W. Lytton P104 Effect of network size on computational capacity Salvador Dura-Bernal, Rosemary J. Menzies, Campbell McLauchlan, Sacha J. van Albada, David J. Kedziora, Samuel Neymotin, William W. Lytton, Cliff C. Kerr P105 NetPyNE: a Python package for NEURON to facilitate development and parallel simulation of biological neuronal networks Salvador Dura-Bernal, Benjamin A. Suter, Samuel A. Neymotin, Cliff C. Kerr, Adrian Quintana, Padraig Gleeson, Gordon M. G. Shepherd, William W. Lytton P107 Inter-areal and inter-regional inhomogeneity in co-axial anisotropy of Cortical Point Spread in human visual areas Juhyoung Ryu, Sang-Hun Lee P108 Two bayesian quanta of uncertainty explain the temporal dynamics of cortical activity in the non-sensory areas during bistable perception Joonwon Lee, Sang-Hun Lee P109 Optimal and suboptimal integration of sensory and value information in perceptual decision making Hyang Jung Lee, Sang-Hun Lee P110 A Bayesian algorithm for phoneme Perception and its neural implementation Daeseob Lim, Sang-Hun Lee P111 Complexity of EEG signals is reduced during unconsciousness induced by ketamine and propofol Jisung Wang, Heonsoo Lee P112 Self-organized criticality of neural avalanche in a neural model on complex networks Nam Jung, Le Anh Quang, Seung Eun Maeng, Tae Ho Lee, Jae Woo Lee P113 Dynamic alterations in connection topology of the hippocampal network during ictal-like epileptiform activity in an in vitro rat model Chang-hyun Park, Sora Ahn, Jangsup Moon, Yun Seo Choi, Juhee Kim, Sang Beom Jun, Seungjun Lee, Hyang Woon Lee P114 Computational model to replicate seizure suppression effect by electrical stimulation Sora Ahn, Sumin Jo, Eunji Jun, Suin Yu, Hyang Woon Lee, Sang Beom Jun, Seungjun Lee P115 Identifying excitatory and inhibitory synapses in neuronal networks from spike trains using sorted local transfer entropy Felix Goetze, Pik-Yin Lai P116 Neural network model for obstacle avoidance based on neuromorphic computational model of boundary vector cell and head direction cell Seonghyun Kim, Jeehyun Kwag P117 Dynamic gating of spike pattern propagation by Hebbian and anti-Hebbian spike timing-dependent plasticity in excitatory feedforward network model Hyun Jae Jang, Jeehyun Kwag P118 Inferring characteristics of input correlations of cells exhibiting up-down state transitions in the rat striatum Marko Filipović, Ramon Reig, Ad Aertsen, Gilad Silberberg, Arvind Kumar P119 Graph properties of the functional connected brain under the influence of Alzheimer’s disease Claudia Bachmann, Simone Buttler, Heidi Jacobs, Kim Dillen, Gereon R. Fink, Juraj Kukolja, Abigail Morrison P120 Learning sparse representations in the olfactory bulb Daniel Kepple, Hamza Giaffar, Dima Rinberg, Steven Shea, Alex Koulakov P121 Functional classification of homologous basal-ganglia networks Jyotika Bahuguna,Tom Tetzlaff, Abigail Morrison, Arvind Kumar, Jeanette Hellgren Kotaleski P122 Short term memory based on multistability Tim Kunze, Andre Peterson, Thomas Knösche P123 A physiologically plausible, computationally efficient model and simulation software for mammalian motor units Minjung Kim, Hojeong Kim P125 Decoding laser-induced somatosensory information from EEG Ji Sung Park, Ji Won Yeon, Sung-Phil Kim P126 Phase synchronization of alpha activity for EEG-based personal authentication Jae-Hwan Kang, Chungho Lee, Sung-Phil Kim P129 Investigating phase-lags in sEEG data using spatially distributed time delays in a large-scale brain network model Andreas Spiegler, Spase Petkoski, Matias J. Palva, Viktor K. Jirsa P130 Epileptic seizures in the unfolding of a codimension-3 singularity Maria L. Saggio, Silvan F. Siep, Andreas Spiegler, William C. Stacey, Christophe Bernard, Viktor K. Jirsa P131 Incremental dimensional exploratory reasoning under multi-dimensional environment Oh-hyeon Choung, Yong Jeong P132 A low-cost model of eye movements and memory in personal visual cognition Yong-il Lee, Jaeseung Jeong P133 Complex network analysis of structural connectome of autism spectrum disorder patients Su Hyun Kim, Mir Jeong, Jaeseung Jeong P134 Cognitive motives and the neural correlates underlying human social information transmission, gossip Jeungmin Lee, Jaehyung Kwon, Jerald D. Kralik, Jaeseung Jeong P135 EEG hyperscanning detects neural oscillation for the social interaction during the economic decision-making Jaehwan Jahng, Dong-Uk Hwang, Jaeseung Jeong P136 Detecting purchase decision based on hyperfrontality of the EEG Jae-Hyung Kwon, Sang-Min Park, Jaeseung Jeong P137 Vulnerability-based critical neurons, synapses, and pathways in the Caenorhabditis elegans connectome Seongkyun Kim, Hyoungkyu Kim, Jerald D. Kralik, Jaeseung Jeong P138 Motif analysis reveals functionally asymmetrical neurons in C. elegans Pyeong Soo Kim, Seongkyun Kim, Hyoungkyu Kim, Jaeseung Jeong P139 Computational approach to preference-based serial decision dynamics: do temporal discounting and working memory affect it? Sangsup Yoon, Jaehyung Kwon, Sewoong Lim, Jaeseung Jeong P141 Social stress induced neural network reconfiguration affects decision making and learning in zebrafish Choongseok Park, Thomas Miller, Katie Clements, Sungwoo Ahn, Eoon Hye Ji, Fadi A. Issa P142 Descriptive, generative, and hybrid approaches for neural connectivity inference from neural activity data JeongHun Baek, Shigeyuki Oba, Junichiro Yoshimoto, Kenji Doya, Shin Ishii P145 Divergent-convergent synaptic connectivities accelerate coding in multilayered sensory systems Thiago S. Mosqueiro, Martin F. Strube-Bloss, Brian Smith, Ramon Huerta P146 Swinging networks Michal Hadrava, Jaroslav Hlinka P147 Inferring dynamically relevant motifs from oscillatory stimuli: challenges, pitfalls, and solutions Hannah Bos, Moritz Helias P148 Spatiotemporal mapping of brain network dynamics during cognitive tasks using magnetoencephalography and deep learning Charles M. Welzig, Zachary J. Harper P149 Multiscale complexity analysis for the segmentation of MRI images Won Sup Kim, In-Seob Shin, Hyeon-Man Baek, Seung Kee Han P150 A neuro-computational model of emotional attention René Richter, Julien Vitay, Frederick Beuth, Fred H. Hamker P151 Multi-site delayed feedback stimulation in parkinsonian networks Kelly Toppin, Yixin Guo P152 Bistability in Hodgkin–Huxley-type equations Tatiana Kameneva, Hamish Meffin, Anthony N. Burkitt, David B. Grayden P153 Phase changes in postsynaptic spiking due to synaptic connectivity and short term plasticity: mathematical analysis of frequency dependency Mark D. McDonnell, Bruce P. Graham P154 Quantifying resilience patterns in brain networks: the importance of directionality Penelope J. Kale, Leonardo L. Gollo P155 Dynamics of rate-model networks with separate excitatory and inhibitory populations Merav Stern, L. F. Abbott P156 A model for multi-stable dynamics in action recognition modulated by integration of silhouette and shading cues Leonid A. Fedorov, Martin A. Giese P157 Spiking model for the interaction between action recognition and action execution Mohammad Hovaidi Ardestani, Martin Giese P158 Surprise-modulated belief update: how to learn within changing environments? Mohammad Javad Faraji, Kerstin Preuschoff, Wulfram Gerstner P159 A fast, stochastic and adaptive model of auditory nerve responses to cochlear implant stimulation Margriet J. van Gendt, Jeroen J. Briaire, Randy K. Kalkman, Johan H. M. Frijns P160 Quantitative comparison of graph theoretical measures of simulated and empirical functional brain networks Won Hee Lee, Sophia Frangou P161 Determining discriminative properties of fMRI signals in schizophrenia using highly comparative time-series analysis Ben D. Fulcher, Patricia H. P. Tran, Alex Fornito P162 Emergence of narrowband LFP oscillations from completely asynchronous activity during seizures and high-frequency oscillations Stephen V. Gliske, William C. Stacey, Eugene Lim, Katherine A. Holman, Christian G. Fink P163 Neuronal diversity in structure and function: cross-validation of anatomical and physiological classification of retinal ganglion cells in the mouse Jinseop S. Kim, Shang Mu, Kevin L. Briggman, H. Sebastian Seung, the EyeWirers P164 Analysis and modelling of transient firing rate changes in area MT in response to rapid stimulus feature changes Detlef Wegener, Lisa Bohnenkamp, Udo A. Ernst P165 Step-wise model fitting accounting for high-resolution spatial measurements: construction of a layer V pyramidal cell model with reduced morphology Tuomo Mäki-Marttunen, Geir Halnes, Anna Devor, Christoph Metzner, Anders M. Dale, Ole A. Andreassen, Gaute T. Einevoll P166 Contributions of schizophrenia-associated genes to neuron firing and cardiac pacemaking: a polygenic modeling approach Tuomo Mäki-Marttunen, Glenn T. Lines, Andy Edwards, Aslak Tveito, Anders M. Dale, Gaute T. Einevoll, Ole A. Andreassen P167 Local field potentials in a 4 × 4 mm2 multi-layered network model Espen Hagen, Johanna Senk, Sacha J. van Albada, Markus Diesmann P168 A spiking network model explains multi-scale properties of cortical dynamics Maximilian Schmidt, Rembrandt Bakker, Kelly Shen, Gleb Bezgin, Claus-Christian Hilgetag, Markus Diesmann, Sacha Jennifer van Albada P169 Using joint weight-delay spike-timing dependent plasticity to find polychronous neuronal groups Haoqi Sun, Olga Sourina, Guang-Bin Huang, Felix Klanner, Cornelia Denk P170 Tensor decomposition reveals RSNs in simulated resting state fMRI Katharina Glomb, Adrián Ponce-Alvarez, Matthieu Gilson, Petra Ritter, Gustavo Deco P171 Getting in the groove: testing a new model-based method for comparing task-evoked vs resting-state activity in fMRI data on music listening Matthieu Gilson, Maria AG Witek, Eric F. Clarke, Mads Hansen, Mikkel Wallentin, Gustavo Deco, Morten L. Kringelbach, Peter Vuust P172 STochastic engine for pathway simulation (STEPS) on massively parallel processors Guido Klingbeil, Erik De Schutter P173 Toolkit support for complex parallel spatial stochastic reaction–diffusion simulation in STEPS Weiliang Chen, Erik De Schutter P174 Modeling the generation and propagation of Purkinje cell dendritic spikes caused by parallel fiber synaptic input Yunliang Zang, Erik De Schutter P175 Dendritic morphology determines how dendrites are organized into functional subunits Sungho Hong, Akira Takashima, Erik De Schutter P176 A model of Ca2+/calmodulin-dependent protein kinase II activity in long term depression at Purkinje cells Criseida Zamora, Andrew R. Gallimore, Erik De Schutter P177 Reward-modulated learning of population-encoded vectors for insect-like navigation in embodied agents Dennis Goldschmidt, Poramate Manoonpong, Sakyasingha Dasgupta P178 Data-driven neural models part II: connectivity patterns of human seizures Philippa J. Karoly, Dean R. Freestone, Daniel Soundry, Levin Kuhlmann, Liam Paninski, Mark Cook P179 Data-driven neural models part I: state and parameter estimation Dean R. Freestone, Philippa J. Karoly, Daniel Soundry, Levin Kuhlmann, Mark Cook P180 Spectral and spatial information processing in human auditory streaming Jaejin Lee, Yonatan I. Fishman, Yale E. Cohen P181 A tuning curve for the global effects of local perturbations in neural activity: Mapping the systems-level susceptibility of the brain Leonardo L. Gollo, James A. Roberts, Luca Cocchi P182 Diverse homeostatic responses to visual deprivation mediated by neural ensembles Yann Sweeney, Claudia Clopath P183 Opto-EEG: a novel method for investigating functional connectome in mouse brain based on optogenetics and high density electroencephalography Soohyun Lee, Woo-Sung Jung, Jee Hyun Choi P184 Biphasic responses of frontal gamma network to repetitive sleep deprivation during REM sleep Bowon Kim, Youngsoo Kim, Eunjin Hwang, Jee Hyun Choi P185 Brain-state correlate and cortical connectivity for frontal gamma oscillations in top-down fashion assessed by auditory steady-state response Younginha Jung, Eunjin Hwang, Yoon-Kyu Song, Jee Hyun Choi P186 Neural field model of localized orientation selective activation in V1 James Rankin, Frédéric Chavane P187 An oscillatory network model of Head direction and Grid cells using locomotor inputs Karthik Soman, Vignesh Muralidharan, V. Srinivasa Chakravarthy P188 A computational model of hippocampus inspired by the functional architecture of basal ganglia Karthik Soman, Vignesh Muralidharan, V. Srinivasa Chakravarthy P189 A computational architecture to model the microanatomy of the striatum and its functional properties Sabyasachi Shivkumar, Vignesh Muralidharan, V. Srinivasa Chakravarthy P190 A scalable cortico-basal ganglia model to understand the neural dynamics of targeted reaching Vignesh Muralidharan, Alekhya Mandali, B. Pragathi Priyadharsini, Hima Mehta, V. Srinivasa Chakravarthy P191 Emergence of radial orientation selectivity from synaptic plasticity Catherine E. Davey, David B. Grayden, Anthony N. Burkitt P192 How do hidden units shape effective connections between neurons? Braden A. W. Brinkman, Tyler Kekona, Fred Rieke, Eric Shea-Brown, Michael Buice P193 Characterization of neural firing in the presence of astrocyte-synapse signaling Maurizio De Pittà, Hugues Berry, Nicolas Brunel P194 Metastability of spatiotemporal patterns in a large-scale network model of brain dynamics James A. Roberts, Leonardo L. Gollo, Michael Breakspear P195 Comparison of three methods to quantify detection and discrimination capacity estimated from neural population recordings Gary Marsat, Jordan Drew, Phillip D. Chapman, Kevin C. Daly, Samual P. Bradley P196 Quantifying the constraints for independent evoked and spontaneous NMDA receptor mediated synaptic transmission at individual synapses Sat Byul Seo, Jianzhong Su, Ege T. Kavalali, Justin Blackwell P199 Gamma oscillation via adaptive exponential integrate-and-fire neurons LieJune Shiau, Laure Buhry, Kanishka Basnayake P200 Visual face representations during memory retrieval compared to perception Sue-Hyun Lee, Brandon A. Levy, Chris I. Baker P201 Top-down modulation of sequential activity within packets modeled using avalanche dynamics Timothée Leleu, Kazuyuki Aihara Q28 An auto-encoder network realizes sparse features under the influence of desynchronized vascular dynamics Ryan T. Philips, Karishma Chhabria, V. Srinivasa Chakravarthy
+PY  - 2016
+DA  - 2016-Aug-18
+VL  - 17 Suppl 1
+IS  - Suppl 1
+SP  - 54
+DO  - 10.1186/s12868-016-0283-6
+AN  - 27534393
+UR  - https://pubmed.ncbi.nlm.nih.gov/27534393/
+ER  - 
+
+TY  - JOUR
+AU  - Gustavo Deco
+AU  - Viktor K. Jirsa
+AU  - Peter A. Robinson
+AU  - Michael J Breakspear
+AU  - Karl John Friston
+TI  - The Dynamic Brain: From Spiking Neurons to Neural Masses and Cortical Fields
+JO  - PLoS Computational Biology
+AB  - The cortex is a complex system, characterized by its dynamics and architecture, which underlie many functions such as action, perception, learning, language, and cognition. Its structural architecture has been studied for more than a hundred years; however, its dynamics have been addressed much less thoroughly. In this paper, we review and integrate, in a unifying framework, a variety of computational approaches that have been used to characterize the dynamics of the cortex, as evidenced at different levels of measurement. Computational models at different space-time scales help us understand the fundamental mechanisms that underpin neural processes and relate these processes to neuroscience data. Modeling at the single neuron level is necessary because this is the level at which information is exchanged between the computing elements of the brain; the neurons. Mesoscopic models tell us how neural elements interact to yield emergent behavior at the level of microcolumns and cortical columns. Macroscopic models can inform us about whole brain dynamics and interactions between large-scale neural systems such as cortical regions, the thalamus, and brain stem. Each level of description relates uniquely to neuroscience data, from single-unit recordings, through local field potentials to functional magnetic resonance imaging (fMRI), electroencephalogram (EEG), and magnetoencephalogram (MEG). Models of the cortex can establish which types of large-scale neuronal networks can perform computations and characterize their emergent properties. Mean-field and related formulations of dynamics also play an essential and complementary role as forward models that can be inverted given empirical data. This makes dynamic models critical in integrating theory and experiments. We argue that elaborating principled and informed models is a prerequisite for grounding empirical neuroscience in a cogent theoretical framework, commensurate with the achievements in the physical sciences.
+PY  - 2008
+DA  - 2008-08-29
+VL  - 4
+IS  - 8
+SP  - e1000092
+EP  - e1000092
+DO  - 10.1371/journal.pcbi.1000092
+AN  - 18769680
+UR  - https://doi.org/10.1371/journal.pcbi.1000092
+PB  - Public Library of Science
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Kay L
+TI  - Reconciling dynamics and information: the case from olfaction
+JO  - Cognitive neurodynamics
+PY  - 2026
+DA  - 2026-12-16
+UR  - https://europepmc.org/article/PMC/PMC13877776
+LA  - eng
+ER  - 
+
+TY  - JOUR
+AU  - Dengyu Wang
+AU  - Witold J Lipski
+AU  - Alan Bush
+AU  - Anna Chrabaszcz
+AU  - Christina A Dastolfo-Hromack
+AU  - Michael Dickey
+AU  - Julie A Fiez
+AU  - R Mark Richardson
+TI  - Lateralized and Region-Specific Thalamic Processing of Lexical Status during Reading Aloud.
+JO  - J Neurosci
+AB  - To explore whether the thalamus participates in lexical status (word vs nonword) processing during spoken word production, we recorded local field potentials from the ventral lateral thalamus in 11 essential tremor patients (three females) undergoing thalamic deep-brain stimulation lead implantation during a visually cued word and nonword reading-aloud task. We observed task-related beta (12-30 Hz) activity decreases that were preferentially time locked to stimulus presentation, and broadband gamma (70-150 Hz) activity increases, which are thought to index increased multiunit spiking activity, occurring shortly before and predominantly time locked to speech onset. We further found that thalamic beta activity decreases bilaterally were greater when nonwords were read, demonstrating bilateral sensitivity to lexical status that likely reflects the tracking of task effort; in contrast, greater nonword-related increases in broadband gamma activity were observed only on the left, demonstrating lateralization of thalamic broadband gamma selectivity for lexical status. In addition, this lateralized lexicality effect on broadband gamma activity was strongest in more anterior thalamic locations, regions which are more likely to receive basal ganglia than cerebellar afferents and have extensive connections with prefrontal cortex including Brodmann's areas 44 and 45, regions consistently associated with grapheme-to-phoneme conversions. These results demonstrate active thalamic participation in reading aloud and provide direct evidence from intracranial thalamic recordings for the lateralization and topography of subcortical lexical status processing.SIGNIFICANCE STATEMENT Despite the corticocentric focus of most experimental work and accompanying models, there is increasing recognition of the role of subcortical structures in speech and language. Using local field potential recordings in neurosurgical patients, we demonstrated that the thalamus participates in lexical status (word vs nonword) processing during spoken word production, in a lateralized and region-specific manner. These results provide direct evidence from intracranial thalamic recordings for the lateralization and topography of subcortical lexical status processing.
+PY  - 2022
+DA  - 2022-Apr-13
+VL  - 42
+IS  - 15
+SP  - 3228
+EP  - 3240
+DO  - 10.1523/jneurosci.1332-21.2022
+AN  - 35232766
+UR  - https://pubmed.ncbi.nlm.nih.gov/35232766/
+ER  - 
+
+TY  - JOUR
+AU  - Alberto Mazzoni
+AU  - Stefano Panzeri
+AU  - Nikos K. Logothetis
+AU  - Nicolas Brunel
+TI  - Encoding of Naturalistic Stimuli by Local Field Potential Spectra in Networks of Excitatory and Inhibitory Neurons
+JO  - PLoS Computational Biology
+AB  - Recordings of local field potentials (LFPs) reveal that the sensory cortex displays rhythmic activity and fluctuations over a wide range of frequencies and amplitudes. Yet, the role of this kind of activity in encoding sensory information remains largely unknown. To understand the rules of translation between the structure of sensory stimuli and the fluctuations of cortical responses, we simulated a sparsely connected network of excitatory and inhibitory neurons modeling a local cortical population, and we determined how the LFPs generated by the network encode information about input stimuli. We first considered simple static and periodic stimuli and then naturalistic input stimuli based on electrophysiological recordings from the thalamus of anesthetized monkeys watching natural movie scenes. We found that the simulated network produced stimulus-related LFP changes that were in striking agreement with the LFPs obtained from the primary visual cortex. Moreover, our results demonstrate that the network encoded static input spike rates into gamma-range oscillations generated by inhibitory-excitatory neural interactions and encoded slow dynamic features of the input into slow LFP fluctuations mediated by stimulus-neural interactions. The model cortical network processed dynamic stimuli with naturalistic temporal structure by using low and high response frequencies as independent communication channels, again in agreement with recent reports from visual cortex responses to naturalistic movies. One potential function of this frequency decomposition into independent information channels operated by the cortical network may be that of enhancing the capacity of the cortical column to encode our complex sensory environment.
+PY  - 2008
+DA  - 2008-12-12
+VL  - 4
+IS  - 12
+SP  - e1000239
+EP  - e1000239
+DO  - 10.1371/journal.pcbi.1000239
+AN  - 19079571
+UR  - https://doi.org/10.1371/journal.pcbi.1000239
+PB  - Public Library of Science
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Bullock L
+AU  - Vissani M
+AU  - Bush A
+AU  - Kim JS
+AU  - Holt LL
+AU  - Fiez J
+AU  - Turner RS
+AU  - Herrington TM
+AU  - Schweitzer JS
+AU  - Guenther FH
+AU  - Richardson RM
+TI  - Independent basal ganglia neural populations encode speech production and ambient-noise levels.
+JO  - Nature communications
+AB  - The basal ganglia's (BG) contribution to motor control is thought to involve invigorating movement based on environmental constraints, yet this has primarily been studied in the limb system. We hypothesized that the BG similarly regulate the respiratory and articulatory systems during speech. We recorded local field potentials and single-unit activity from the subthalamic nucleus (STN) and globus pallidus (GP) in humans during a speech task where the Lombard Effect was used to modulate environmental constraints. GP and STN exhibited distinct temporal profiles during speech production. Neither region robustly encoded produced speech intensity. Instead, neural populations tracked ambient background noise levels, even during baseline, with high decoding accuracy. The ambient-noise-modulated sites were an independent population from speech-modulated sites. We theorize that the code is leveraged in downstream BG-cortical loop nodes to invigorate speech oro-motor gestures and co-speech manual limb gestures, both of which respond to ambient noise levels to maintain high-fidelity communication.
+PY  - 2026
+DA  - 2026-09-25
+VL  - 17
+IS  - 1
+SP  - 11142
+DO  - 10.1038/s41467-026-77937-8
+AN  - 42934249
+UR  - https://europepmc.org/article/MED/42934249
+LA  - eng
+ER  - 
+
+TY  - JOUR
+AU  - Sergey D Stavisky
+AU  - Paymon Rezaii
+AU  - Francis R Willett
+AU  - Leigh R Hochberg
+AU  - Krishna V Shenoy
+AU  - Jaimie M Henderson
+TI  - Decoding Speech from Intracortical Multielectrode Arrays in Dorsal "Arm/Hand Areas" of Human Motor Cortex.
+JO  - Annu Int Conf IEEE Eng Med Biol Soc
+AB  - Neural prostheses are being developed to restore speech to people with neurological injury or disease. A key design consideration is where and how to access neural correlates of intended speech. Most prior work has examined cortical field potentials at a coarse resolution using electroencephalography (EEG) or medium resolution using electrocorticography (ECoG). The few studies of speech with single-neuron resolution recorded from ventral areas known to be part of the speech network. Here, we recorded from two 96- electrode arrays chronically implanted into the 'hand knob' area of motor cortex while a person with tetraplegia spoke. Despite being located in an area previously demonstrated to modulate during attempted arm movements, many electrodes' neuronal firing rates responded to speech production. In offline analyses, we could classify which of 9 phonemes (plus silence) was spoken with 81% single-trial accuracy using a combination of spike rate and local field potential (LFP) power. This suggests that high-fidelity speech prostheses may be possible using large-scale intracortical recordings in motor cortical areas involved in controlling speech articulators.
+PY  - 2018
+DA  - 2018-Jul
+VL  - 2018
+SP  - 93
+EP  - 97
+DO  - 10.1109/embc.2018.8512199
+AN  - 30440349
+UR  - https://pubmed.ncbi.nlm.nih.gov/30440349/
+ER  - 
+
+TY  - JOUR
+AU  - Nur Ahmadi
+AU  - Timothy G. Constandinou
+AU  - Christos-Savvas Bouganis
+TI  - Inferring entire spiking activity from local field potentials
+JO  - Scientific Reports
+AB  - Extracellular recordings are typically analysed by separating them into two distinct signals: local field potentials (LFPs) and spikes. Previous studies have shown that spikes, in the form of single-unit activity (SUA) or multiunit activity (MUA), can be inferred solely from LFPs with moderately good accuracy. SUA and MUA are typically extracted via threshold-based technique which may not be reliable when the recordings exhibit a low signal-to-noise ratio (SNR). Another type of spiking activity, referred to as entire spiking activity (ESA), can be extracted by a threshold-less, fast, and automated technique and has led to better performance in several tasks. However, its relationship with the LFPs has not been investigated. In this study, we aim to address this issue by inferring ESA from LFPs intracortically recorded from the motor cortex area of three monkeys performing different tasks. Results from long-term recording sessions and across subjects revealed that ESA can be inferred from LFPs with good accuracy. On average, the inference performance of ESA was consistently and significantly higher than those of SUA and MUA. In addition, local motor potential (LMP) was found to be the most predictive feature. The overall results indicate that LFPs contain substantial information about spiking activity, particularly ESA. This could be useful for understanding LFP-spike relationship and for the development of LFP-based BMIs.
+PY  - 2021
+DA  - 2021-09-24
+VL  - 11
+IS  - 1
+SP  - 19045
+EP  - 19045
+DO  - 10.1038/s41598-021-98021-9
+AN  - 34561480
+UR  - https://doi.org/10.1038/s41598-021-98021-9
+PB  - Nature Portfolio
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Li Z
+AU  - Cao T
+AU  - Wang J
+AU  - Zhu S
+AU  - Jia Y
+AU  - Wan K
+AU  - Li C
+AU  - Yang Y
+TI  - Advances in local field potential research in prolonged disorders of consciousness: a narrative review.
+JO  - Chinese neurosurgical journal
+AB  - Prolonged disorders of consciousness (pDOC)-including coma, vegetative state/unresponsive wakefulness syndrome (VS/UWS), and minimally conscious state (MCS)-remain diagnostically and therapeutically challenging. Even with validated instruments such as the Coma Recovery Scale-Revised (CRS-R), behavioral assessment yields misdiagnosis rates approaching 40%, as fluctuating arousal, motor impairment, and sedation can mask preserved cognition. Because the VS/UWS-MCS distinction directly shapes prognostic counseling, rehabilitation, and decisions about life-sustaining treatment, and because the circuit-level pathophysiology of pDOC is still incompletely mapped, objective physiology-based biomarkers are urgently needed to complement bedside examination. This narrative review, informed by a structured search of PubMed, Embase, MEDLINE, and Web of Science, focuses on studies directly reporting intracranial electrophysiology-particularly local field potential (LFP) recordings from the central thalamus-in patients with pDOC. Indirect evidence from anesthesia paradigms, animal models, and related neuromodulation settings is invoked only to clarify mechanism or methodology. We group current findings into four complementary signal domains: oscillatory activity (slow oscillations and burst suppression through theta, alpha, beta, and gamma rhythms); thalamocortical and corticostriatal functional connectivity; aperiodic/scale-free dynamics reflecting excitation-inhibition balance; and nonlinear complexity measures indexing information integration. Single-unit firing, cross-frequency coupling (CFC), and evoked or perturbational responses are considered alongside these. All four are interpreted within a unifying mesocircuit-and-criticality framework, in which impaired consciousness reflects reduced arousal gain, degraded thalamocortical integration, and departure from the critical dynamical regime sustaining conscious-capable dynamics. Intracranial LFP recordings thus offer a rare mechanistic window onto thalamocortical dysfunction in pDOC and may eventually inform patient stratification, target selection, and mechanism-guided neuromodulation. The evidence base remains limited; however, small samples, etiological heterogeneity, variable recording conditions, sparse direct human data, and a predominance of group- rather than individual-level analyses constrain current inference. Translation is further complicated by unresolved ethical issues around surrogate consent, equitable access, and disclosure of diagnostic uncertainty. Meaningful progress will depend less on technical novelty than on standardized protocols, multicenter validation, and rigorous ethical frameworks.
+PY  - 2026
+DA  - 2026-07-13
+SP  - 22
+DO  - 10.1186/s41016-026-00441-x
+AN  - 42444018
+UR  - https://europepmc.org/article/MED/42444018
+LA  - eng
+ER  - 
+
+TY  - JOUR
+AU  - Kenji Ibayashi
+AU  - Naoto Kunii
+AU  - Takeshi Matsuo
+AU  - Yohei Ishishita
+AU  - Seijiro Shimada
+AU  - Kensuke Kawai
+AU  - Nobuhito Saito
+TI  - Decoding Speech With Integrated Hybrid Signals Recorded From the Human Ventral Motor Cortex.
+JO  - Front Neurosci
+AB  - Restoration of speech communication for locked-in patients by means of brain computer interfaces (BCIs) is currently an important area of active research. Among the neural signals obtained from intracranial recordings, single/multi-unit activity (SUA/MUA), local field potential (LFP), and electrocorticography (ECoG) are good candidates for an input signal for BCIs. However, the question of which signal or which combination of the three signal modalities is best suited for decoding speech production remains unverified. In order to record SUA, LFP, and ECoG simultaneously from a highly localized area of human ventral sensorimotor cortex (vSMC), we fabricated an electrode the size of which was 7 by 13 mm containing sparsely arranged microneedle and conventional macro contacts. We determined which signal modality is the most capable of decoding speech production, and tested if the combination of these signals could improve the decoding accuracy of spoken phonemes. Feature vectors were constructed from spike frequency obtained from SUAs and event-related spectral perturbation derived from ECoG and LFP signals, then input to the decoder. The results showed that the decoding accuracy for five spoken vowels was highest when features from multiple signals were combined and optimized for each subject, and reached 59% when averaged across all six subjects. This result suggests that multi-scale signals convey complementary information for speech articulation. The current study demonstrated that simultaneous recording of multi-scale neuronal activities could raise decoding accuracy even though the recording area is limited to a small portion of cortex, which is advantageous for future implementation of speech-assisting BCIs.
+PY  - 2018
+DA  - 2018
+VL  - 12
+SP  - 221
+DO  - 10.3389/fnins.2018.00221
+AN  - 29674950
+UR  - https://pubmed.ncbi.nlm.nih.gov/29674950/
+ER  - 
+
+TY  - JOUR
+AU  - Spencer Sterling Kellis
+AU  - Kai Joshua Miller
+AU  - Kyle E. Thomson
+AU  - Richard B. Brown
+AU  - Paul A. House
+AU  - Bradley E. Greger
+TI  - Decoding spoken words using local field potentials recorded from the cortical surface
+JO  - Journal of Neural Engineering
+AB  - Pathological conditions such as amyotrophic lateral sclerosis or damage to the brainstem can leave patients severely paralyzed but fully aware, in a condition known as 'locked-in syndrome'. Communication in this state is often reduced to selecting individual letters or words by arduous residual movements. More intuitive and rapid communication may be restored by directly interfacing with language areas of the cerebral cortex. We used a grid of closely spaced, nonpenetrating micro-electrodes to record local field potentials (LFPs) from the surface of face motor cortex and Wernicke's area. From these LFPs we were successful in classifying a small set of words on a trial-by-trial basis at levels well above chance. We found that the pattern of electrodes with the highest accuracy changed for each word, which supports the idea that closely spaced micro-electrodes are capable of capturing neural signals from independent neural processing assemblies. These results further support using cortical surface potentials (electrocorticography) in brain-computer interfaces. These results also show that LFPs recorded from the cortical surface (micro-electrocorticography) of language areas can be used to classify speech-related cortical rhythms and potentially restore communication to locked-in patients.
+PY  - 2010
+DA  - 2010-09-01
+VL  - 7
+IS  - 5
+SP  - 056007
+EP  - 056007
+DO  - 10.1088/1741-2560/7/5/056007
+AN  - 20811093
+UR  - https://doi.org/10.1088/1741-2560/7/5/056007
+PB  - IOP Publishing
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Ahmadi A
+AU  - Robotka H
+AU  - Gahr M
+AU  - Theunissen F
+TI  - Synchronous Activity in the Auditory Forebrain Represents Temporal Landmarks in Vocal Communication Signals.
+JO  - The Journal of neuroscience : the official journal of the Society for Neuroscience
+AB  - Precise temporal segmentation of sound is critical for identifying and interpreting complex acoustic signals such as human speech (Pisoni and Luce, 1987) and bird song (Gentner, 2008). Using the zebra finch model system, we investigated the neural coding of the songs' temporal features. We recorded neural activity from avian primary and secondary auditory cortex-like brain areas using electrode arrays in awake birds (four males and three females) exposed to conspecific songs. By applying a deep-learning approach with bidirectional long short-term memory networks (Daly, 2023), we demonstrate that not only the amplitude envelope of song stimuli but also discrete, time-locked envelope landmarks can be decoded from multichannel neuronal responses to songs. The times of envelope peak amplitude and peak slope were decoded with average accuracies of 40% and maximum accuracies of 70% at 20 ms timescales. The decoding of these landmarks enabled the segmentation of song into syllables with maximum accuracy of 90% at 10 ms timescales. Decoding accuracy for temporal events was greater in the primary auditory than in the secondary auditory area, suggesting a serial processing of the segmentation and identification operation. These findings reveal that neural entrainment to salient temporal events in vocal communication signals is a ubiquitous, specialized feature of the vertebrate primary auditory forebrain (Mesgarani et al., 2009; Heelan et al., 2019) providing a mechanism for segmenting continuous acoustic streams into behaviorally relevant units for higher-order processing.
+PY  - 2026
+DA  - 2026-10-28
+SP  - e2108252026
+DO  - 10.1523/jneurosci.2108-25.2026
+AN  - 42810968
+UR  - https://europepmc.org/article/MED/42810968
+LA  - eng
+ER  - 
+
+TY  - JOUR
+AU  - Dion Khodagholy
+AU  - Jennifer N. Gelinas
+AU  - Thomas Thesen
+AU  - Werner Doyle
+AU  - Orrin Devinsky
+AU  - George G. Malliaras
+AU  - György Buzsáki
+TI  - NeuroGrid: recording action potentials from the surface of the brain
+JO  - Nature Neuroscience
+PY  - 2014
+DA  - 2014-12-22
+VL  - 18
+IS  - 2
+SP  - 310
+EP  - 315
+DO  - 10.1038/nn.3905
+AN  - 25531570
+UR  - https://doi.org/10.1038/nn.3905
+PB  - Nature Portfolio
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Cai J
+AU  - Kfir Y
+AU  - Jamali M
+AU  - Huang H
+AU  - Kim YJ
+AU  - Cash SS
+AU  - Williams ZM
+TI  - Mapping the neuronal building blocks of human language with language models.
+JO  - Nature
+AB  - Humans can convey new and highly diverse information through language. This ability to form and combine words into elaborate phrases and sentences enables us to express inexhaustible meanings and is fundamental to human cognition1-5. However, understanding the microscopic cellular building blocks and cortical landscape that precisely underlie human language has remained a challenge. Here we used wide-scale single-neuronal recordings combined with natural language processing models to identify fine-grained linguistic representations across the human frontotemporal cortex during language production. We find that, whereas certain neurons represented the detailed grammatical relationships between words or their parts of speech, others tracked the sentences' higher-order syntactic structure, their phrase transitions and sequence. Collectively, these neurons reliably captured the words' syntactic and semantic properties but also dynamically incorporated their specific sentence contexts, therefore enabling them to encode information combinatorially and at highly granular levels of detail. We show how these cell populations were locally organized and how their microscale representations differed from that of their wider field potential patterns. We also show how these neurons were distributed broadly across the frontotemporal cortex, but how their ability to encode linguistic information was left-lateralized and varied between cortical regions. Together, these findings identify some of the most basic cellular building blocks by which linguistic information is encoded in humans and begin to define the cortical landscape of language at a combined micro (cellular), meso (local population) and macro (regional) scale.
+PY  - 2026
+DA  - 2026-06-17
+SP  - 425
+EP  - 433
+DO  - 10.1038/s41586-026-10691-5
+AN  - 42310453
+UR  - https://europepmc.org/article/MED/42310453
+LA  - eng
+ER  - 
+
+TY  - JOUR
+AU  - Supratim Ray
+AU  - Nathan Earl Crone
+AU  - Ernst Niebur
+AU  - Piotr J. Franaszczuk
+AU  - Steven S. Hsiao
+TI  - Neural Correlates of High-Gamma Oscillations (60–200 Hz) in Macaque Local Field Potentials and Their Potential Implications in Electrocorticography
+JO  - Journal of Neuroscience
+AB  - Recent studies using electrocorticographic (ECoG) recordings in humans have shown that functional activation of cortex is associated with an increase in power in the high-gamma frequency range ( approximately 60-200 Hz). Here we investigate the neural correlates of this high-gamma activity in local field potential (LFP). Single units and LFP were recorded with microelectrodes from the hand region of macaque secondary somatosensory cortex while vibrotactile stimuli of varying intensities were presented to the hand. We found that high-gamma power in the LFP was strongly correlated with the average firing rate recorded by the microelectrodes, both temporally and on a trial-by-trial basis. In comparison, the correlation between firing rate and low-gamma power (40-80 Hz) was much smaller. To explore the potential effects of neuronal firing on ECoG, we developed a model to estimate ECoG power generated by different firing patterns of the underlying cortical population and studied how ECoG power varies with changes in firing rate versus the degree of synchronous firing between neurons in the population. Both an increase in firing rate and neuronal synchrony increased high-gamma power in the simulated ECoG data. However, ECoG high-gamma activity was much more sensitive to increases in neuronal synchrony than firing rate.
+PY  - 2008
+DA  - 2008-11-05
+VL  - 28
+IS  - 45
+SP  - 11526
+EP  - 11536
+DO  - 10.1523/jneurosci.2848-08.2008
+AN  - 18987189
+UR  - https://doi.org/10.1523/jneurosci.2848-08.2008
+PB  - Society for Neuroscience
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Orepić P
+AU  - Truccolo W
+AU  - Halgren E
+AU  - Cash SS
+AU  - Giraud AL
+AU  - Proix T
+TI  - Top-down semantic predictions align phonetic neuronal dynamics in human superior temporal gyrus.
+JO  - Nature communications
+AB  - Speech processing involves a hierarchy of cognitive layers from low-level phonetic to high-level semantic representations. However, interactions are not only feed-forward; feedback mechanisms are crucial for real-time, accurate speech recognition. Yet how distant levels interface during speech processing remains unclear. Here, we analyzed intracortical recordings from 624 neurons across three human participants implanted with microelectrode arrays in the anterior superior temporal gyrus during an auditory semantic categorization task and natural speech perception. We identified distinct neural subspaces, or manifolds, for lexico-semantic and phonetic features, with a functional separation of the corresponding low-dimensional dynamics. We contrasted a bottom-up cumulative and a top-down semantic hypothesis on phonetic-semantic temporal alignment, and found phonetic alignment to word-level semantic representations, signaling top-down prediction. These effects were consistent across participants at the spiking level, and remained undetected in adjacent ECoG recordings. These findings demonstrate the reorganization of neuronal population dynamics supporting phonetic representations during semantic prediction.
+PY  - 2026
+DA  - 2026-10-03
+SP  - 11313
+DO  - 10.1038/s41467-026-77942-x
+AN  - 42967905
+UR  - https://europepmc.org/article/MED/42967905
+LA  - eng
+ER  - 
+
+TY  - JOUR
+AU  - Junmo An
+AU  - Taruna Yadav
+AU  - John P. Hessburg
+AU  - Joseph Thachil Francis
+TI  - Reward Expectation Modulates Local Field Potentials, Spiking Activity and Spike-Field Coherence in the Primary Motor Cortex
+JO  - eNeuro
+AB  - Reward modulation (M1) could be exploited in developing an autonomously updating brain-computer interface (BCI) based on a reinforcement learning (RL) architecture. For an autonomously updating RL-based BCI system, we would need a reward prediction error, or a state-value representation from the user's neural activity, which the RL-BCI agent could use to update its BCI decoder. In order to understand the multifaceted effects of reward on M1 activity, we investigated how neural spiking, oscillatory activities and their functional interactions are modulated by conditioned stimuli related reward expectation. To do so, local field potentials (LFPs) and single/multi-unit activities were recorded simultaneously and bilaterally from M1 cortices while four non-human primates (NHPs) performed cued center-out reaching or grip force tasks either manually using their right arm/hand or observed passively. We found that reward expectation influenced the strength of α (8-14 Hz) power, α-γ comodulation, α spike-field coherence (SFC), and firing rates (FRs) in general in M1. Furthermore, we found that an increase in α-band power was correlated with a decrease in neural spiking activity, that FRs were highest at the trough of the α-band cycle and lowest at the peak of its cycle. These findings imply that α oscillations modulated by reward expectation have an influence on spike FR and spike timing during both reaching and grasping tasks in M1. These LFP, spike, and spike-field interactions could be used to follow the M1 neural state in order to enhance BCI decoding (An et al., 2018; Zhao et al., 2018).
+PY  - 2019
+DA  - 2019-05-01
+VL  - 6
+IS  - 3
+SP  - ENEURO.0178
+EP  - 19.2019
+DO  - 10.1523/eneuro.0178-19.2019
+AN  - 31171607
+UR  - https://doi.org/10.1523/eneuro.0178-19.2019
+PB  - Society for Neuroscience
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Katlowitz KA
+AU  - Cole ER
+AU  - Mickiewicz EA
+AU  - Shah S
+AU  - Franch M
+AU  - Adkinson JA
+AU  - Belanger JL
+AU  - Mathura RK
+AU  - Meszéna D
+AU  - McGinley M
+AU  - Muñoz W
+AU  - Banks GP
+AU  - Cash SS
+AU  - Hsu CW
+AU  - Paulk AC
+AU  - Provenza NR
+AU  - Watrous AJ
+AU  - Williams Z
+AU  - Goldman AM
+AU  - Krishnan V
+AU  - Maheshwari A
+AU  - Heilbronner SR
+AU  - Kim R
+AU  - Rungratsameetaweemana N
+AU  - Hayden BY
+AU  - Sheth SA
+TI  - Plasticity and language in the anaesthetized human hippocampus.
+JO  - Nature
+AB  - Consciousness is a fundamental component of cognition1, but the degree to which higher-order pattern recognition relies on it remains disputed2,3. Here we demonstrate the persistence of oddball discrimination, semantic processing and online prediction in individuals under general-anaesthesia-induced loss of consciousness4,5. Using high-density Neuropixels microelectrodes6 to record both single-unit and local-field-potential neural activity in the human hippocampus while playing a series of tones to anaesthetized patients, we found that hippocampal neurons and local oscillations retained some detection of oddball tones. This effect size grew over the course of the experiment (around 10 min), demonstrating representational plasticity. A biologically plausible recurrent neural network model showed that learning and oddball representation are an emergent property of flexible tone discrimination. Moreover, when we played language stimuli, single units and local field potentials carried information about the semantic and grammatical features of natural speech, even predicting semantic information about upcoming words. Together these results indicate that in the hippocampus, which is anatomically and functionally distant from primary sensory cortices7, complex processing of sensory stimuli occurs even in the unconscious state.
+PY  - 2026
+DA  - 2026-05-06
+VL  - 654
+IS  - 8119
+SP  - 714
+EP  - 723
+DO  - 10.1038/s41586-026-10448-0
+AN  - 42092132
+UR  - https://europepmc.org/article/MED/42092132
+LA  - eng
+ER  - 
+
+TY  - JOUR
+AU  - Andrei Belitski
+AU  - Stefano Panzeri
+AU  - Cesare Magri
+AU  - Nikos K. Logothetis
+AU  - Christoph Kayser
+TI  - Sensory information in local field potentials and spikes from visual and auditory cortices: time scales and frequency bands
+JO  - Journal of Computational Neuroscience
+AB  - Studies analyzing sensory cortical processing or trying to decode brain activity often rely on a combination of different electrophysiological signals, such as local field potentials (LFPs) and spiking activity. Understanding the relation between these signals and sensory stimuli and between different components of these signals is hence of great interest. We here provide an analysis of LFPs and spiking activity recorded from visual and auditory cortex during stimulation with natural stimuli. In particular, we focus on the time scales on which different components of these signals are informative about the stimulus, and on the dependencies between different components of these signals. Addressing the first question, we find that stimulus information in low frequency bands (<12 Hz) is high, regardless of whether their energy is computed at the scale of milliseconds or seconds. Stimulus information in higher bands (>50 Hz), in contrast, is scale dependent, and is larger when the energy is averaged over several hundreds of milliseconds. Indeed, combined analysis of signal reliability and information revealed that the energy of slow LFP fluctuations is well related to the stimulus even when considering individual or few cycles, while the energy of fast LFP oscillations carries information only when averaged over many cycles. Addressing the second question, we find that stimulus information in different LFP bands, and in different LFP bands and spiking activity, is largely independent regardless of time scale or sensory system. Taken together, these findings suggest that different LFP bands represent dynamic natural stimuli on distinct time scales and together provide a potentially rich source of information for sensory processing or decoding brain activity.
+PY  - 2010
+DA  - 2010-03-16
+VL  - 29
+IS  - 3
+SP  - 533
+EP  - 545
+DO  - 10.1007/s10827-010-0230-y
+AN  - 20232128
+UR  - https://doi.org/10.1007/s10827-010-0230-y
+PB  - Springer Science+Business Media
+LA  - en
+ER  - 

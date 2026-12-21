@@ -1,0 +1,113 @@
+{
+  "project": "语言BCI多尺度神经采集/2026-12-21_语言BCI多尺度神经采集_12",
+  "generatedAt": "2026-12-21T23:27:13+08:00",
+  "tool": "lky-search v1.0.0",
+  "kind": "search",
+  "query": "(\"Broca\" OR \"inferior frontal\") AND speech AND (\"electrocorticography\" OR intracranial OR \"electrical stimulation\") AND (planning OR sequencing OR production OR connectivity)",
+  "sources": [
+    "pubmed",
+    "europepmc",
+    "openalex",
+    "semanticscholar"
+  ],
+  "sort": "cited",
+  "filters": {
+    "year_from": 2010,
+    "year_to": null
+  },
+  "outputLayout": {
+    "notes": "*.md",
+    "pdfs": "PDFs/",
+    "data": "results.{csv,ris,bib,json}"
+  },
+  "fullTextPolicy": "本技能只判定 OA；付费与 CNKI 全文由 nature-downloader 获取",
+  "summary": {
+    "total": 4,
+    "with_doi": 4,
+    "open_access": 2
+  },
+  "errors": [
+    {
+      "source": "semanticscholar",
+      "error": "HTTP 429 (https://api.semanticscholar.org/graph/v1/paper/search?query=%28%22Broca%22+OR+%22inferior…)"
+    }
+  ],
+  "results": [
+    {
+      "index": 1,
+      "title": "A Neurosurgical Functional Dissection of the Middle Precentral Gyrus during Speech Production",
+      "authors": "Alexander B. Silva; Jessie R. Liu; Lingyun Zhao; Deborah F. Levy; Terri L. Scott; Edward F. Chang",
+      "journal": "Journal of Neuroscience",
+      "year": 2022,
+      "doi": "10.1523/jneurosci.1614-22.2022",
+      "pmid": "36351829",
+      "pmcid": "9665919",
+      "arxiv": "",
+      "citations": 122,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1523/jneurosci.1614-22.2022",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 2,
+      "title": "The anatomo-functional connectivity of word repetition: insights provided by awake brain tumor surgery",
+      "authors": "Sylvie Moritz‐Gasser; Hugues Duffau",
+      "journal": "Frontiers in Human Neuroscience",
+      "year": 2013,
+      "doi": "10.3389/fnhum.2013.00405",
+      "pmid": "23908617",
+      "pmcid": "3725408",
+      "arxiv": "",
+      "citations": 73,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.3389/fnhum.2013.00405",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 3,
+      "title": "A speech planning network for interactive language use.",
+      "authors": "Gregg A Castellucci; Christopher K Kovach; Matthew A Howard; Jeremy D W Greenlee; Michael A Long",
+      "journal": "Nature",
+      "year": 2022,
+      "doi": "10.1038/s41586-021-04270-z",
+      "pmid": "34987226",
+      "pmcid": "PMC9990513",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34987226/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 4,
+      "title": "Chronic ambulatory electrocorticography from human speech cortex.",
+      "authors": "Vikram R Rao; Matthew K Leonard; Jonathan K Kleen; Ben A Lucas; Emily A Mirro; Edward F Chang",
+      "journal": "Neuroimage",
+      "year": 2017,
+      "doi": "10.1016/j.neuroimage.2017.04.008",
+      "pmid": "28396294",
+      "pmcid": "PMC5482367",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28396294/",
+      "file": null,
+      "note": null
+    }
+  ]
+}

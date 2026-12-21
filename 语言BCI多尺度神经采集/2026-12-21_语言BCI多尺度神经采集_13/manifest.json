@@ -1,0 +1,420 @@
+{
+  "project": "语言BCI多尺度神经采集/2026-12-21_语言BCI多尺度神经采集_13",
+  "generatedAt": "2026-12-21T23:27:14+08:00",
+  "tool": "lky-search v1.0.0",
+  "kind": "search",
+  "query": "(\"local field potential\" OR LFP) AND (\"single-unit\" OR spikes OR \"spike\") AND (\"speech\" OR language) AND human AND (cortex OR cortical)",
+  "sources": [
+    "pubmed",
+    "europepmc",
+    "openalex",
+    "semanticscholar"
+  ],
+  "sort": "relevance",
+  "filters": {
+    "year_from": null,
+    "year_to": null
+  },
+  "outputLayout": {
+    "notes": "*.md",
+    "pdfs": "PDFs/",
+    "data": "results.{csv,ris,bib,json}"
+  },
+  "fullTextPolicy": "本技能只判定 OA；付费与 CNKI 全文由 nature-downloader 获取",
+  "summary": {
+    "total": 20,
+    "with_doi": 19,
+    "open_access": 16
+  },
+  "errors": [
+    {
+      "source": "semanticscholar",
+      "error": "HTTP 429 (https://api.semanticscholar.org/graph/v1/paper/search?query=%28%22local+field+potential%2…)"
+    }
+  ],
+  "results": [
+    {
+      "index": 1,
+      "title": "Human subthalamic neurons track speech features and couple with auditory cortex during preparatory listening.",
+      "authors": "Zhu Y; Bush A; Vissani M; Bullock L; Richardson RM",
+      "journal": "Nature communications",
+      "year": 2026,
+      "doi": "10.1038/s41467-026-78957-0",
+      "pmid": "43145062",
+      "pmcid": "PMC13841922",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "url": "https://europepmc.org/article/MED/43145062",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 2,
+      "title": "25th Annual Computational Neuroscience Meeting: CNS-2016.",
+      "authors": "Tatyana O. Sharpee; Alain Destexhe; Mitsuo Kawato; Vladislav Sekulić; Frances K. Skinner; Daniel K. Wójcik; Chaitanya Chintaluri; Dorottya Cserpán; Zoltán Somogyvári; Jae Kyoung Kim; Zachary P. Kilpatrick; Matthew R. Bennett; Kresimir Josić; Irene Elices; David Arroyo; Rafael Levi; Francisco B. Rodriguez; Pablo Varona; Eunjin Hwang; Bowon Kim; Hio-Been Han; Tae Kim; James T. McKenna; Ritchie E. Brown; Robert W. McCarley; Jee Hyun Choi; James Rankin; Pamela Osborn Popp; John Rinzel; Alejandro Tabas; André Rupp; Emili Balaguer-Ballester; Matias I. Maturana; David B. Grayden; Shaun L. Cloherty; Tatiana Kameneva; Michael R. Ibbotson; Hamish Meffin; Veronika Koren; Timm Lochmann; Valentin Dragoi; Klaus Obermayer; Maria Psarrou; Maria Schilstra; Neil Davey; Benjamin Torben-Nielsen; Volker Steuber; Huiwen Ju; Jiao Yu; Michael L. Hines; Liang Chen; Yuguo Yu; Jimin Kim; Will Leahy; Eli Shlizerman; Justas Birgiolas; Richard C. Gerkin; Sharon M. Crook; Atthaphon Viriyopase; Raoul-Martin Memmesheimer; Stan Gielen; Yuri Dabaghian; Justin DeVito; Luca Perotti; Anmo J. Kim; Lisa M. Fenk; Cheng Cheng; Gaby Maimon; Chang Zhao; Yves Widmer; Simon Sprecher; Walter Senn; Geir Halnes; Tuomo Mäki-Marttunen; Daniel Keller; Klas H. Pettersen; Ole A. Andreassen; Gaute T. Einevoll; Yasunori Yamada; Moira L. Steyn-Ross; D. Alistair Steyn-Ross; Jorge F. Mejias; John D. Murray; Henry Kennedy; Xiao-Jing Wang; Alexandra Kruscha; Jan Grewe; Jan Benda; Benjamin Lindner; Laurent Badel; Kazumi Ohta; Yoshiko Tsuchimoto; Hokto Kazama; B. Kahng; Nicoladie D. Tam; Luca Pollonini; George Zouridakis; Jaehyun Soh; DaeEun Kim; Minsu Yoo; S. E. Palmer; Viviana Culmone; Ingo Bojak; Andrea Ferrario; Robert Merrison-Hort; Roman Borisyuk; Chang Sub Kim; Taro Tezuka; Pangyu Joo; Young-Ah Rho; Shawn D. Burton; G. Bard Ermentrout; Jaeseung Jeong; Nathaniel N. Urban; Petr Marsalek; Hoon-Hee Kim; Seok-hyun Moon; Do-won Lee; Sung-beom Lee; Ji-yong Lee; Yaroslav I. Molkov; Khaldoun Hamade; Wondimu Teka; William H. Barnett; Taegyo Kim; Sergey Markin; Ilya A. Rybak; Csaba Forro; Harald Dermutz; László Demkó; János Vörös; Andrey Babichev; Haiping Huang; Sergio Verduzco-Flores; Filipa Dos Santos; Peter Andras; Christoph Metzner; Achim Schweikard; Bartosz Zurowski; James P. Roach; Leonard M. Sander; Michal R. Zochowski; Quinton M. Skilling; Nicolette Ognjanovski; Sara J. Aton; Michal Zochowski; Sheng-Jun Wang; Guang Ouyang; Jing Guang; Mingsha Zhang; K. Y. Michael Wong; Changsong Zhou; Peter A. Robinson; Paula Sanz-Leon; Peter M. Drysdale; Felix Fung; Romesh G. Abeysuriya; Chris J. Rennie; Xuelong Zhao; Yoonsuck Choe; Huei-Fang Yang; Yuanyuan Mi; Xiaohan Lin; Si Wu; Joscha Liedtke; Manuel Schottdorf; Fred Wolf; Yoriko Yamamura; Jeffery R. Wickens; Timothy Rumbell; Julia Ramsey; Amy Reyes; Danel Draguljić; Patrick R. Hof; Jennifer Luebke; Christina M. Weaver; Hu He; Xu Yang; Hailin Ma; Zhiheng Xu; Yuzhe Wang; Kwangyeol Baek; Laurel S. Morris; Prantik Kundu; Valerie Voon; Everton J. Agnes; Tim P. Vogels; William F. Podlaski; Martin Giese; Pradeep Kuravi; Rufin Vogels; Alexander Seeholzer; William Podlaski; Rajnish Ranjan; Tim Vogels; Joaquin J. Torres; Fabiano Baroni; Roberto Latorre; Bart Gips; Eric Lowet; Mark J. Roberts; Peter de Weerd; Ole Jensen; Jan van der Eerden; Abdorreza Goodarzinick; Mohammad D. Niry; Alireza Valizadeh; Aref Pariz; Shervin S. Parsi; Julia M. Warburton; Lucia Marucci; Francesco Tamagnini; Jon Brown; Krasimira Tsaneva-Atanasova; Florence I. Kleberg; Jochen Triesch; Bahar Moezzi; Nicolangelo Iannella; Natalie Schaworonkow; Lukas Plogmacher; Mitchell R. Goldsworthy; Brenton Hordacre; Mark D. McDonnell; Michael C. Ridding; Martin Zapotocky; Daniel Smit; Coralie Fouquet; Alain Trembleau; Sakyasingha Dasgupta; Isao Nishikawa; Kazuyuki Aihara; Taro Toyoizumi; Daniel T. Robb; Nick Mellen; Natalia Toporikova; Rongxiang Tang; Yi-Yuan Tang; Guangsheng Liang; Seth A. Kiser; James H. Howard; Julia Goncharenko; Sergej O. Voronenko; Tosif Ahamed; Greg Stephens; Pierre Yger; Baptiste Lefebvre; Giulia Lia Beatrice Spampinato; Elric Esposito; Marcel Stimberg et Olivier Marre; Hansol Choi; Min-Ho Song; SueYeon Chung; Dan D. Lee; Haim Sompolinsky; Ryan S. Phillips; Jeffrey Smith; Alexandra Pierri Chatzikalymniou; Katie Ferguson; N. Alex Cayco Gajic; Claudia Clopath; R. Angus Silver; Padraig Gleeson; Boris Marin; Sadra Sadeh; Adrian Quintana; Matteo Cantarelli; Salvador Dura-Bernal; William W. Lytton; Andrew Davison; Luozheng Li; Wenhao Zhang; Dahui Wang; Youngjo Song; Sol Park; Ilhwan Choi; Hee-sup Shin; Hannah Choi; Anitha Pasupathy; Eric Shea-Brown; Dongsung Huh; Terrence J. Sejnowski; Simon M. Vogt; Arvind Kumar; Robert Schmidt; Stephen Van Wert; Steven J. Schiff; Richard Veale; Matthias Scheutz; Sang Wan Lee; Júlia Gallinaro; Stefan Rotter; Leonid L. Rubchinsky; Chung Ching Cheung; Shivakeshavan Ratnadurai-Giridharan; Safura Rashid Shomali; Majid Nili Ahmadabadi; Hideaki Shimazaki; S. Nader Rasuli; Xiaochen Zhao; Malte J. Rasch; Jens Wilting; Viola Priesemann; Anna Levina; Lucas Rudelt; Joseph T. Lizier; Richard E. Spinney; Mikail Rubinov; Michael Wibral; Ji Hyun Bak; Jonathan Pillow; Yuan Zaho; Il Memming Park; Jiyoung Kang; Hae-Jeong Park; Jaeson Jang; Se-Bum Paik; Woochul Choi; Changju Lee; Min Song; Hyeonsu Lee; Youngjin Park; Ergin Yilmaz; Veli Baysal; Mahmut Ozer; Daniel Saska; Thomas Nowotny; Ho Ka Chan; Alan Diamond; Christoph S. Herrmann; Micah M. Murray; Silvio Ionta; Axel Hutt; Jérémie Lefebvre; Philipp Weidel; Renato Duarte; Abigail Morrison; Jung H. Lee; Ramakrishnan Iyer; Stefan Mihalas; Christof Koch; Mihai A. Petrovici; Luziwei Leng; Oliver Breitwieser; David Stöckel; Ilja Bytschok; Roman Martel; Johannes Bill; Johannes Schemmel; Karlheinz Meier; Timothy B. Esler; Anthony N. Burkitt; Robert R. Kerr; Bahman Tahayori; Max Nolte; Michael W. Reimann; Eilif Muller; Henry Markram; Antonio Parziale; Rosa Senatore; Angelo Marcelli; K. Skiker; M. Maouene; Samuel A. Neymotin; Alexandra Seidenstein; Peter Lakatos; Terence D. Sanger; Rosemary J. Menzies; Campbell McLauchlan; Sacha J. van Albada; David J. Kedziora; Samuel Neymotin; Cliff C. Kerr; Benjamin A. Suter; Gordon M. G. Shepherd; Juhyoung Ryu; Sang-Hun Lee; Joonwon Lee; Hyang Jung Lee; Daeseob Lim; Jisung Wang; Heonsoo Lee; Nam Jung; Le Anh Quang; Seung Eun Maeng; Tae Ho Lee; Jae Woo Lee; Chang-hyun Park; Sora Ahn; Jangsup Moon; Yun Seo Choi; Juhee Kim; Sang Beom Jun; Seungjun Lee; Hyang Woon Lee; Sumin Jo; Eunji Jun; Suin Yu; Felix Goetze; Pik-Yin Lai; Seonghyun Kim; Jeehyun Kwag; Hyun Jae Jang; Marko Filipović; Ramon Reig; Ad Aertsen; Gilad Silberberg; Claudia Bachmann; Simone Buttler; Heidi Jacobs; Kim Dillen; Gereon R. Fink; Juraj Kukolja; Daniel Kepple; Hamza Giaffar; Dima Rinberg; Steven Shea; Alex Koulakov; Jyotika Bahuguna; Tom Tetzlaff; Jeanette Hellgren Kotaleski; Tim Kunze; Andre Peterson; Thomas Knösche; Minjung Kim; Hojeong Kim; Ji Sung Park; Ji Won Yeon; Sung-Phil Kim; Jae-Hwan Kang; Chungho Lee; Andreas Spiegler; Spase Petkoski; Matias J. Palva; Viktor K. Jirsa; Maria L. Saggio; Silvan F. Siep; William C. Stacey; Christophe Bernar; Oh-hyeon Choung; Yong Jeong; Yong-il Lee; Su Hyun Kim; Mir Jeong; Jeungmin Lee; Jaehyung Kwon; Jerald D. Kralik; Jaehwan Jahng; Dong-Uk Hwang; Jae-Hyung Kwon; Sang-Min Park; Seongkyun Kim; Hyoungkyu Kim; Pyeong Soo Kim; Sangsup Yoon; Sewoong Lim; Choongseok Park; Thomas Miller; Katie Clements; Sungwoo Ahn; Eoon Hye Ji; Fadi A. Issa; JeongHun Baek; Shigeyuki Oba; Junichiro Yoshimoto; Kenji Doya; Shin Ishii; Thiago S. Mosqueiro; Martin F. Strube-Bloss; Brian Smith; Ramon Huerta; Michal Hadrava; Jaroslav Hlinka; Hannah Bos; Moritz Helias; Charles M. Welzig; Zachary J. Harper; Won Sup Kim; In-Seob Shin; Hyeon-Man Baek; Seung Kee Han; René Richter; Julien Vitay; Frederick Beuth; Fred H. Hamker; Kelly Toppin; Yixin Guo; Bruce P. Graham; Penelope J. Kale; Leonardo L. Gollo; Merav Stern; L. F. Abbott; Leonid A. Fedorov; Martin A. Giese; Mohammad Hovaidi Ardestani; Mohammad Javad Faraji; Kerstin Preuschoff; Wulfram Gerstner; Margriet J. van Gendt; Jeroen J. Briaire; Randy K. Kalkman; Johan H. M. Frijns; Won Hee Lee; Sophia Frangou; Ben D. Fulcher; Patricia H. P. Tran; Alex Fornito; Stephen V. Gliske; Eugene Lim; Katherine A. Holman; Christian G. Fink; Jinseop S. Kim; Shang Mu; Kevin L. Briggman; H. Sebastian Seung; the EyeWirers; Detlef Wegener; Lisa Bohnenkamp; Udo A. Ernst; Anna Devor; Anders M. Dale; Glenn T. Lines; Andy Edwards; Aslak Tveito; Espen Hagen; Johanna Senk; Markus Diesmann; Maximilian Schmidt; Rembrandt Bakker; Kelly Shen; Gleb Bezgin; Claus-Christian Hilgetag; Sacha Jennifer van Albada; Haoqi Sun; Olga Sourina; Guang-Bin Huang; Felix Klanner; Cornelia Denk; Katharina Glomb; Adrián Ponce-Alvarez; Matthieu Gilson; Petra Ritter; Gustavo Deco; Maria A. G. Witek; Eric F. Clarke; Mads Hansen; Mikkel Wallentin; Morten L. Kringelbach; Peter Vuust; Guido Klingbeil; Erik De Schutter; Weiliang Chen; Yunliang Zang; Sungho Hong; Akira Takashima; Criseida Zamora; Andrew R. Gallimore; Dennis Goldschmidt; Poramate Manoonpong; Philippa J. Karoly; Dean R. Freestone; Daniel Soundry; Levin Kuhlmann; Liam Paninski; Mark Cook; Jaejin Lee; Yonatan I. Fishman; Yale E. Cohen; James A. Roberts; Luca Cocchi; Yann Sweeney; Soohyun Lee; Woo-Sung Jung; Youngsoo Kim; Younginha Jung; Yoon-Kyu Song; Frédéric Chavane; Karthik Soman; Vignesh Muralidharan; V. Srinivasa Chakravarthy; Sabyasachi Shivkumar; Alekhya Mandali; B. Pragathi Priyadharsini; Hima Mehta; Catherine E. Davey; Braden A. W. Brinkman; Tyler Kekona; Fred Rieke; Michael Buice; Maurizio De Pittà; Hugues Berry; Nicolas Brunel; Michael Breakspear; Gary Marsat; Jordan Drew; Phillip D. Chapman; Kevin C. Daly; Samual P. Bradle; Sat Byul Seo; Jianzhong Su; Ege T. Kavalali; Justin Blackwell; LieJune Shiau; Laure Buhry; Kanishka Basnayake; Sue-Hyun Lee; Brandon A. Levy; Chris I. Baker; Timothée Leleu; Ryan T. Philips; Karishma Chhabria",
+      "journal": "BMC Neurosci",
+      "year": 2016,
+      "doi": "10.1186/s12868-016-0283-6",
+      "pmid": "27534393",
+      "pmcid": "PMC5001212",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27534393/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 3,
+      "title": "The Dynamic Brain: From Spiking Neurons to Neural Masses and Cortical Fields",
+      "authors": "Gustavo Deco; Viktor K. Jirsa; Peter A. Robinson; Michael J Breakspear; Karl John Friston",
+      "journal": "PLoS Computational Biology",
+      "year": 2008,
+      "doi": "10.1371/journal.pcbi.1000092",
+      "pmid": "18769680",
+      "pmcid": "2519166",
+      "arxiv": "",
+      "citations": 1259,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1371/journal.pcbi.1000092",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 4,
+      "title": "Reconciling dynamics and information: the case from olfaction",
+      "authors": "Kay L",
+      "journal": "Cognitive neurodynamics",
+      "year": 2026,
+      "doi": "",
+      "pmid": "",
+      "pmcid": "PMC13877776",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "europepmc"
+      ],
+      "url": "https://europepmc.org/article/PMC/PMC13877776",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 5,
+      "title": "Lateralized and Region-Specific Thalamic Processing of Lexical Status during Reading Aloud.",
+      "authors": "Dengyu Wang; Witold J Lipski; Alan Bush; Anna Chrabaszcz; Christina A Dastolfo-Hromack; Michael Dickey; Julie A Fiez; R Mark Richardson",
+      "journal": "J Neurosci",
+      "year": 2022,
+      "doi": "10.1523/jneurosci.1332-21.2022",
+      "pmid": "35232766",
+      "pmcid": "PMC8994537",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35232766/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 6,
+      "title": "Encoding of Naturalistic Stimuli by Local Field Potential Spectra in Networks of Excitatory and Inhibitory Neurons",
+      "authors": "Alberto Mazzoni; Stefano Panzeri; Nikos K. Logothetis; Nicolas Brunel",
+      "journal": "PLoS Computational Biology",
+      "year": 2008,
+      "doi": "10.1371/journal.pcbi.1000239",
+      "pmid": "19079571",
+      "pmcid": "2585056",
+      "arxiv": "",
+      "citations": 323,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1371/journal.pcbi.1000239",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 7,
+      "title": "Independent basal ganglia neural populations encode speech production and ambient-noise levels.",
+      "authors": "Bullock L; Vissani M; Bush A; Kim JS; Holt LL; Fiez J; Turner RS; Herrington TM; Schweitzer JS; Guenther FH; Richardson RM",
+      "journal": "Nature communications",
+      "year": 2026,
+      "doi": "10.1038/s41467-026-77937-8",
+      "pmid": "42934249",
+      "pmcid": "PMC13710957",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "url": "https://europepmc.org/article/MED/42934249",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 8,
+      "title": "Decoding Speech from Intracortical Multielectrode Arrays in Dorsal \"Arm/Hand Areas\" of Human Motor Cortex.",
+      "authors": "Sergey D Stavisky; Paymon Rezaii; Francis R Willett; Leigh R Hochberg; Krishna V Shenoy; Jaimie M Henderson",
+      "journal": "Annu Int Conf IEEE Eng Med Biol Soc",
+      "year": 2018,
+      "doi": "10.1109/embc.2018.8512199",
+      "pmid": "30440349",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30440349/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 9,
+      "title": "Inferring entire spiking activity from local field potentials",
+      "authors": "Nur Ahmadi; Timothy G. Constandinou; Christos-Savvas Bouganis",
+      "journal": "Scientific Reports",
+      "year": 2021,
+      "doi": "10.1038/s41598-021-98021-9",
+      "pmid": "34561480",
+      "pmcid": "8463692",
+      "arxiv": "",
+      "citations": 55,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1038/s41598-021-98021-9",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 10,
+      "title": "Advances in local field potential research in prolonged disorders of consciousness: a narrative review.",
+      "authors": "Li Z; Cao T; Wang J; Zhu S; Jia Y; Wan K; Li C; Yang Y",
+      "journal": "Chinese neurosurgical journal",
+      "year": 2026,
+      "doi": "10.1186/s41016-026-00441-x",
+      "pmid": "42444018",
+      "pmcid": "PMC13359722",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "europepmc"
+      ],
+      "url": "https://europepmc.org/article/MED/42444018",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 11,
+      "title": "Decoding Speech With Integrated Hybrid Signals Recorded From the Human Ventral Motor Cortex.",
+      "authors": "Kenji Ibayashi; Naoto Kunii; Takeshi Matsuo; Yohei Ishishita; Seijiro Shimada; Kensuke Kawai; Nobuhito Saito",
+      "journal": "Front Neurosci",
+      "year": 2018,
+      "doi": "10.3389/fnins.2018.00221",
+      "pmid": "29674950",
+      "pmcid": "PMC5895763",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29674950/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 12,
+      "title": "Decoding spoken words using local field potentials recorded from the cortical surface",
+      "authors": "Spencer Sterling Kellis; Kai Joshua Miller; Kyle E. Thomson; Richard B. Brown; Paul A. House; Bradley E. Greger",
+      "journal": "Journal of Neural Engineering",
+      "year": 2010,
+      "doi": "10.1088/1741-2560/7/5/056007",
+      "pmid": "20811093",
+      "pmcid": "2970568",
+      "arxiv": "",
+      "citations": 284,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1088/1741-2560/7/5/056007",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 13,
+      "title": "Synchronous Activity in the Auditory Forebrain Represents Temporal Landmarks in Vocal Communication Signals.",
+      "authors": "Ahmadi A; Robotka H; Gahr M; Theunissen F",
+      "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+      "year": 2026,
+      "doi": "10.1523/jneurosci.2108-25.2026",
+      "pmid": "42810968",
+      "pmcid": "PMC13717546",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": true,
+      "sources": [
+        "europepmc"
+      ],
+      "url": "https://europepmc.org/article/MED/42810968",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 14,
+      "title": "NeuroGrid: recording action potentials from the surface of the brain",
+      "authors": "Dion Khodagholy; Jennifer N. Gelinas; Thomas Thesen; Werner Doyle; Orrin Devinsky; George G. Malliaras; György Buzsáki",
+      "journal": "Nature Neuroscience",
+      "year": 2014,
+      "doi": "10.1038/nn.3905",
+      "pmid": "25531570",
+      "pmcid": "4308485",
+      "arxiv": "",
+      "citations": 1049,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1038/nn.3905",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 15,
+      "title": "Mapping the neuronal building blocks of human language with language models.",
+      "authors": "Cai J; Kfir Y; Jamali M; Huang H; Kim YJ; Cash SS; Williams ZM",
+      "journal": "Nature",
+      "year": 2026,
+      "doi": "10.1038/s41586-026-10691-5",
+      "pmid": "42310453",
+      "pmcid": "PMC13468166",
+      "arxiv": "",
+      "citations": 3,
+      "openAccess": true,
+      "sources": [
+        "europepmc"
+      ],
+      "url": "https://europepmc.org/article/MED/42310453",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 16,
+      "title": "Neural Correlates of High-Gamma Oscillations (60–200 Hz) in Macaque Local Field Potentials and Their Potential Implications in Electrocorticography",
+      "authors": "Supratim Ray; Nathan Earl Crone; Ernst Niebur; Piotr J. Franaszczuk; Steven S. Hsiao",
+      "journal": "Journal of Neuroscience",
+      "year": 2008,
+      "doi": "10.1523/jneurosci.2848-08.2008",
+      "pmid": "18987189",
+      "pmcid": "2715840",
+      "arxiv": "",
+      "citations": 776,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1523/jneurosci.2848-08.2008",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 17,
+      "title": "Top-down semantic predictions align phonetic neuronal dynamics in human superior temporal gyrus.",
+      "authors": "Orepić P; Truccolo W; Halgren E; Cash SS; Giraud AL; Proix T",
+      "journal": "Nature communications",
+      "year": 2026,
+      "doi": "10.1038/s41467-026-77942-x",
+      "pmid": "42967905",
+      "pmcid": "PMC13724739",
+      "arxiv": "",
+      "citations": 2,
+      "openAccess": true,
+      "sources": [
+        "europepmc"
+      ],
+      "url": "https://europepmc.org/article/MED/42967905",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 18,
+      "title": "Reward Expectation Modulates Local Field Potentials, Spiking Activity and Spike-Field Coherence in the Primary Motor Cortex",
+      "authors": "Junmo An; Taruna Yadav; John P. Hessburg; Joseph Thachil Francis",
+      "journal": "eNeuro",
+      "year": 2019,
+      "doi": "10.1523/eneuro.0178-19.2019",
+      "pmid": "31171607",
+      "pmcid": "6595440",
+      "arxiv": "",
+      "citations": 34,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1523/eneuro.0178-19.2019",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 19,
+      "title": "Plasticity and language in the anaesthetized human hippocampus.",
+      "authors": "Katlowitz KA; Cole ER; Mickiewicz EA; Shah S; Franch M; Adkinson JA; Belanger JL; Mathura RK; Meszéna D; McGinley M; Muñoz W; Banks GP; Cash SS; Hsu CW; Paulk AC; Provenza NR; Watrous AJ; Williams Z; Goldman AM; Krishnan V; Maheshwari A; Heilbronner SR; Kim R; Rungratsameetaweemana N; Hayden BY; Sheth SA",
+      "journal": "Nature",
+      "year": 2026,
+      "doi": "10.1038/s41586-026-10448-0",
+      "pmid": "42092132",
+      "pmcid": "PMC13275293",
+      "arxiv": "",
+      "citations": 10,
+      "openAccess": true,
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "url": "https://europepmc.org/article/MED/42092132",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 20,
+      "title": "Sensory information in local field potentials and spikes from visual and auditory cortices: time scales and frequency bands",
+      "authors": "Andrei Belitski; Stefano Panzeri; Cesare Magri; Nikos K. Logothetis; Christoph Kayser",
+      "journal": "Journal of Computational Neuroscience",
+      "year": 2010,
+      "doi": "10.1007/s10827-010-0230-y",
+      "pmid": "20232128",
+      "pmcid": "2978898",
+      "arxiv": "",
+      "citations": 89,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1007/s10827-010-0230-y",
+      "file": null,
+      "note": null
+    }
+  ]
+}

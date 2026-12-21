@@ -1,0 +1,298 @@
+{
+  "project": "语言BCI多尺度神经采集/2026-12-21_语言BCI多尺度神经采集_10",
+  "generatedAt": "2026-12-21T23:27:02+08:00",
+  "tool": "lky-search v1.0.0",
+  "kind": "search",
+  "query": "(\"Ojemann\" OR \"Fried\") AND human AND temporal cortex AND (language OR naming OR speech) AND (neuron OR single-unit)",
+  "sources": [
+    "pubmed",
+    "europepmc",
+    "openalex",
+    "semanticscholar"
+  ],
+  "sort": "cited",
+  "filters": {
+    "year_from": null,
+    "year_to": null
+  },
+  "outputLayout": {
+    "notes": "*.md",
+    "pdfs": "PDFs/",
+    "data": "results.{csv,ris,bib,json}"
+  },
+  "fullTextPolicy": "本技能只判定 OA；付费与 CNKI 全文由 nature-downloader 获取",
+  "summary": {
+    "total": 14,
+    "with_doi": 14,
+    "open_access": 1
+  },
+  "errors": [],
+  "results": [
+    {
+      "index": 1,
+      "title": "Editorial: Brain Oscillations in Human Communication",
+      "authors": "Johanna Maria Rimmele; Joachim Groß; Sophie Molholm; Anne Keitel",
+      "journal": "Frontiers in Human Neuroscience",
+      "year": 2018,
+      "doi": "10.3389/fnhum.2018.00039",
+      "pmid": "29467639",
+      "pmcid": "5808291",
+      "arxiv": "",
+      "citations": 20,
+      "openAccess": true,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.3389/fnhum.2018.00039",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 2,
+      "title": "Cognitive mapping through electrophysiology",
+      "authors": "George A. Ojemann",
+      "journal": "Epilepsia",
+      "year": 2010,
+      "doi": "10.1111/j.1528-1167.2009.02453.x",
+      "pmid": "20331723",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 11,
+      "openAccess": false,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1111/j.1528-1167.2009.02453.x",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 3,
+      "title": "Auditory Brain Development in Children With Hearing Loss – Part One",
+      "authors": "Jace Wolfe; Joanna T. Smith",
+      "journal": "The Hearing Journal",
+      "year": 2016,
+      "doi": "10.1097/01.hj.0000503459.97846.5d",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 4,
+      "openAccess": false,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1097/01.hj.0000503459.97846.5d",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 4,
+      "title": "The neuronal representation of information in the human brain",
+      "authors": "Edmund T. Rolls",
+      "journal": "Brain",
+      "year": 2015,
+      "doi": "10.1093/brain/awv242",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 4,
+      "openAccess": false,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1093/brain/awv242",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 5,
+      "title": "fMRI and Normal Speech Production",
+      "authors": "Linda Shuster",
+      "journal": "Perspectives on Neurophysiology and Neurogenic Speech and Language Disorders",
+      "year": 2003,
+      "doi": "10.1044/nnsld13.3.16",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 3,
+      "openAccess": false,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1044/nnsld13.3.16",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 6,
+      "title": "Human temporal cortical single neuron activity during working memory maintenance.",
+      "authors": "Leona Zamora; David Corina; George Ojemann",
+      "journal": "Neuropsychologia",
+      "year": 2016,
+      "doi": "10.1016/j.neuropsychologia.2016.04.004",
+      "pmid": "27059210",
+      "pmcid": "PMC4899132",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27059210/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 7,
+      "title": "Epileptiform Activity and Discontinuities in Language Acquisition",
+      "authors": "Merlin L. Taylor",
+      "journal": "Perspectives on Neurophysiology and Neurogenic Speech and Language Disorders",
+      "year": 2006,
+      "doi": "10.1044/nnsld16.1.4",
+      "pmid": "",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": 0,
+      "openAccess": false,
+      "sources": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1044/nnsld16.1.4",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 8,
+      "title": "Neuronal activity in human right lateral temporal cortex related to visuospatial memory and perception.",
+      "authors": "M D Holmes; G A Ojemann; E Lettich",
+      "journal": "Brain Res",
+      "year": 1996,
+      "doi": "10.1016/0006-8993(95)01351-2",
+      "pmid": "8680873",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8680873/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 9,
+      "title": "Cerebral lateralization of neuronal activity during naming, reading and line-matching.",
+      "authors": "T H Schwartz; G A Ojemann; M M Haglund; E Lettich",
+      "journal": "Brain Res Cogn Brain Res",
+      "year": 1996,
+      "doi": "10.1016/s0926-6410(96)00062-6",
+      "pmid": "8957567",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8957567/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 10,
+      "title": "Neuronal activity in human lateral temporal cortex during serial retrieval from short-term memory.",
+      "authors": "M M Haglund; G A Ojemann; T W Schwartz; E Lettich",
+      "journal": "J Neurosci",
+      "year": 1994,
+      "doi": "10.1523/jneurosci.14-03-01507.1994",
+      "pmid": "8126552",
+      "pmcid": "PMC6577536",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8126552/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 11,
+      "title": "Neuronal activity related to faces and matching in human right nondominant temporal cortex.",
+      "authors": "J G Ojemann; G A Ojemann; E Lettich",
+      "journal": "Brain",
+      "year": 1992,
+      "doi": "10.1093/brain/115.1.1",
+      "pmid": "1559147",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1559147/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 12,
+      "title": "Neuronal activity in the human lateral temporal lobe. I. Responses to speech.",
+      "authors": "O Creutzfeldt; G Ojemann; E Lettich",
+      "journal": "Exp Brain Res",
+      "year": 1989,
+      "doi": "10.1007/bf00249600",
+      "pmid": "2806441",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2806441/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 13,
+      "title": "Neuronal activity in the human lateral temporal lobe. II. Responses to the subjects own voice.",
+      "authors": "O Creutzfeldt; G Ojemann; E Lettich",
+      "journal": "Exp Brain Res",
+      "year": 1989,
+      "doi": "10.1007/bf00249601",
+      "pmid": "2806442",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2806442/",
+      "file": null,
+      "note": null
+    },
+    {
+      "index": 14,
+      "title": "Neuronal activity in human lateral temporal cortex related to short-term verbal memory, naming and reading.",
+      "authors": "G A Ojemann; O Creutzfeldt; E Lettich; M M Haglund",
+      "journal": "Brain",
+      "year": 1988,
+      "doi": "10.1093/brain/111.6.1383",
+      "pmid": "3208062",
+      "pmcid": "",
+      "arxiv": "",
+      "citations": null,
+      "openAccess": null,
+      "sources": [
+        "pubmed"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3208062/",
+      "file": null,
+      "note": null
+    }
+  ]
+}
